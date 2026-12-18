@@ -1,0 +1,141 @@
+FM26.3 DECODER - CURRENT ROLE WEIGHTS / SCORE FACTORS
+Source: fm26-personality-decoder-updated.html (active script).
+
+ROLE FIT
+  Listed role weights are raw, unnormalized script weights; vectors are the final
+  profiles used by roleScore(). Identical vectors are grouped. Missing attrs default
+  to 10. Score = clamp( SUM(weight * attrQ * 10) / SUM(weight) + leagueDelta, 0, 10).
+  GK attrQ is linear: (value-1)/19. Other attrs use the segmented curve below when
+  present; all remaining attrs are linear. Displayed weights use 7 significant digits.
+
+PROFILE WEIGHTS (attr-code=weight)
+P01 GK Goalkeeper / GK No-Nonsense Goalkeeper
+    Agi=66 Ref=60 AR=24 Con=18 Acc=10 Ant=10 CoA=9 Tea=9 1v1=6 Han=6
+P02 GK Ball-Playing Goalkeeper
+    Agi=66 Ref=60 AR=20 Con=18 Acc=16 Ant=14 CoA=7 Tea=7 1v1=6 Han=6 Kic=3 Pas=3
+P03 CB Centre-Back
+    JR=53.291 Acc=47.19 Pac=36.1425 Ant=14.49 Sta=13.275 Str=11.585 Con=10.808 Bal=6.354
+    Bra=4.188 Pos=4.188 Tea=4.188 WR=4.188 Hea=2.374 Mar=2.374 Tac=2.374
+P04 CB No-Nonsense Centre-Back
+    JR=61.28465 Acc=47.19 Pac=36.1425 Str=15.0605 Ant=14.49 Sta=13.275 Con=10.808 Bal=6.354
+    Bra=4.188 Pos=4.188 Tea=4.188 WR=4.188 Hea=2.374 Mar=2.374 Tac=2.374
+P05 CB Ball-Playing Centre-Back
+    JR=53.291 Acc=47.19 Pac=32.52825 Ant=14.49 Sta=13.275 Str=11.585 Con=10.808 Bal=6.354
+    Bra=4.188 Pos=4.188 Tea=4.188 Vis=4.188 WR=4.188 Dri=3.0862 Hea=3.0862 Mar=3.0862
+    Pas=3.0862 Tac=3.0862
+P06 CB Advanced Centre-Back
+    JR=61.28465 Acc=47.19 Pac=36.1425 Str=15.0605 Ant=14.49 Sta=13.275 Con=10.808 Bal=6.354
+    Bra=4.188 Pos=4.188 Tea=4.188 Vis=4.188 WR=4.188 Dri=2.374 Hea=2.374 Mar=2.374 Pas=2.374
+    Tac=2.374
+P07 FB Full Back
+    Pac=48.19 Acc=40.1115 Sta=26.55 JR=23.17 Ant=16.56 Str=11.585 Mar=9.496 Tac=9.496
+    WR=9.423 Bra=6.176 Pos=6.176 Tea=6.176 Dri=4.748 Hea=4.748
+P08 FB Playmaking Wing-Back
+    Pac=43.371 Acc=40.1115 Sta=31.86 JR=23.17 Ant=16.56 WR=13.1922 Mar=12.3448 Tac=12.3448
+    Str=11.585 Bra=6.176 Pos=6.176 Tea=6.176 Dri=6.1724 Hea=6.1724
+P09 FB Wing Back
+    Pac=48.19 Acc=40.1115 Sta=31.86 JR=23.17 Ant=16.56 WR=13.1922 Str=11.585 Mar=9.496
+    Tac=9.496 Bra=6.176 Pos=6.176 Tea=6.176 Dri=4.748 Hea=4.748
+P10 WB Wing Back / WB Advanced Wing-Back
+    Pac=50.5995 Acc=44.8305 Sta=39.825 JR=18.536 Ant=14.49 WR=13.1922 Str=11.585 Cro=10.683
+    Dri=10.683 Mar=10.683 Pas=10.683 Tac=10.683 Tec=5.3415 Bra=4.632 Fla=4.632 OTB=4.632
+    Pos=4.632 Tea=4.632
+P11 WB Inside Wing-Back / WB Playmaking Wing-Back
+    Pac=45.53955 Acc=44.8305 Sta=39.825 JR=18.536 Ant=14.49 Cro=13.8879 Dri=13.8879
+    Mar=13.8879 Pas=13.8879 Tac=13.8879 WR=13.1922 Str=11.585 Tec=6.94395 Bra=4.632
+    Fla=4.632 OTB=4.632 Pos=4.632 Tea=4.632
+P12 DM Defensive Midfielder
+    Acc=42.471 Pac=33.733 Sta=23.895 Ant=20.7 Str=14.895 Con=12.352 JR=11.585 Bra=8.376
+    Dec=8.376 Pos=8.376 Tea=8.376 WR=8.376 Hea=5.935 Mar=5.935 Tac=5.935 Pas=2.9675
+P13 DM Deep-Lying Playmaker
+    Acc=42.471 Pac=30.3597 Sta=23.895 Ant=20.7 Str=14.895 Con=12.352 JR=11.585 Bra=8.376
+    Dec=8.376 Pos=8.376 Tea=8.376 WR=8.376 Hea=7.7155 Mar=7.7155 Tac=7.7155 Pas=3.85775
+P14 DM Box-to-Box Playmaker
+    Acc=42.471 Pac=30.3597 Sta=28.674 Ant=20.7 Str=14.895 Con=12.352 Bra=11.7264 Dec=11.7264
+    Pos=11.7264 Tea=11.7264 WR=11.7264 JR=11.585 Hea=7.7155 Mar=7.7155 Tac=7.7155
+    Pas=3.85775
+P15 CM Central Midfielder / CM Attacking Midfielder
+    Pac=38.552 Acc=33.033 Ant=24.84 Sta=21.24 Str=13.24 Dri=10.683 JR=9.268 Con=9.264
+    Dec=8.376 Fla=8.376 Tea=8.376 Vis=8.376 WR=8.376 Pas=1.059 Tec=1.059
+P16 CM Midfield Playmaker / CM Advanced Playmaker
+    Pac=34.6968 Acc=33.033 Ant=24.84 Sta=21.24 Dri=13.8879 Str=13.24 JR=9.268 Con=9.264
+    Dec=8.376 Fla=8.376 Tea=8.376 Vis=8.376 WR=8.376 Pas=1.059 Tec=1.059
+P17 CM Channel Midfielder
+    Pac=38.552 Acc=33.033 Sta=25.488 Ant=24.84 Str=13.24 WR=11.7264 Dri=10.683 JR=9.268
+    Dec=9.264 Fla=9.264 Tea=9.264 Vis=9.264 Pas=1.059 Tec=1.059
+P18 AM Attacking Midfielder
+    Pac=43.371 Acc=33.033 Sta=21.24 Str=19.86 Ant=16.56 Dri=14.244 Fin=8.472 Con=7.72
+    Cmp=5.235 Fla=5.235 OTB=5.235 Tea=5.235 WR=5.235 Pas=4.236 Tec=4.236 Vis=2.6175 LS=2.118
+P19 AM Second Striker
+    Pac=47.7081 Acc=33.033 Sta=21.24 Ant=16.56 Str=15.888 Dri=14.244 Fin=11.0136 Con=7.72
+    Pas=5.5068 Tec=5.5068 Cmp=5.235 Fla=5.235 OTB=5.235 Tea=5.235 WR=5.235 LS=2.7534
+    Vis=2.6175
+P20 AM Channel Midfielder
+    Pac=43.371 Acc=33.033 Sta=25.488 Str=19.86 Ant=16.56 Dri=14.244 Fin=8.472 Con=7.72
+    Cmp=7.329 Fla=7.329 OTB=7.329 Tea=7.329 WR=7.329 Pas=4.236 Tec=4.236 Vis=3.6645 LS=2.118
+P21 AM Advanced Playmaker / AM Free Role
+    Pac=39.0339 Acc=33.033 Sta=21.24 Str=19.86 Dri=18.5172 Ant=16.56 Fin=8.472 Con=7.72
+    Cmp=5.235 Fla=5.235 OTB=5.235 Tea=5.235 WR=5.235 Pas=4.236 Tec=4.236 Vis=2.6175 LS=2.118
+P22 WG Winger / WG Wide Forward
+    Acc=51.909 Pac=43.371 JR=23.17 Sta=21.24 Dri=15.431 Ant=14.49 Str=13.24 Cro=7.413
+    Fin=7.413 Tec=7.413 WR=5.235 Fla=4.632 OTB=4.632 Tea=4.632 LS=3.7065 Agi=3.536
+    Pas=1.85325 Vis=1.158
+P23 WG Inside Forward / WG Inside Winger / WG Playmaking Winger
+    Acc=51.909 Pac=39.0339 JR=23.17 Sta=21.24 Dri=20.0603 Ant=14.49 Str=13.24 Cro=7.413
+    Fin=7.413 Tec=7.413 WR=5.235 Fla=4.632 OTB=4.632 Tea=4.632 LS=3.7065 Agi=3.536
+    Pas=1.85325 Vis=1.158
+P24 ST Centre Forward
+    Pac=62.647 JR=46.34 Acc=44.8305 Fin=19.062 Ant=16.56 Sta=15.93 Str=13.24 Con=6.176
+    Dri=5.935 Hea=5.935 Tec=5.935 Cmp=4.188 Fla=4.188 OTB=4.188 Tea=4.188 WR=4.188 FT=2.9675
+    Pas=1.48375
+P25 ST Poacher / ST Channel Forward
+    Pac=68.9117 JR=46.34 Acc=44.8305 Fin=24.7806 Ant=16.56 Sta=15.93 Str=10.592 Con=6.176
+    Dri=5.935 Tec=5.935 Cmp=4.188 Fla=4.188 OTB=4.188 Tea=4.188 WR=4.188 FT=2.9675
+    Pas=1.48375
+P26 ST Target Forward
+    Pac=62.647 JR=53.291 Acc=44.8305 Fin=19.062 Str=17.212 Ant=16.56 Sta=15.93 Con=6.176
+    Dri=5.935 Hea=5.935 Tec=5.935 Cmp=4.188 Fla=4.188 OTB=4.188 Tea=4.188 WR=4.188 FT=2.9675
+    Pas=1.48375
+P27 ST Deep-Lying Forward / ST False Nine
+    Pac=56.3823 JR=46.34 Acc=44.8305 Fin=19.062 Ant=16.56 Sta=15.93 Str=13.24 Dri=7.7155
+    Tec=7.7155 Cmp=4.188 Fla=4.188 OTB=4.188 Tea=4.188 WR=4.188 FT=3.85775 Pas=1.928875
+
+ATTRIBUTE CODES
+  1v1=One on Ones; Acc=Acceleration; Agi=Agility; Ant=Anticipation; AR=Aerial Reach; Bal=Balance;
+  Bra=Bravery; Cmp=Composure; CoA=Command of Area; Con=Concentration; Cro=Crossing; Dec=Decisions;
+  Dri=Dribbling; Fin=Finishing; Fla=Flair; FT=First Touch; Han=Handling; Hea=Heading; JR=Jumping
+  Reach; Kic=Kicking; LS=Long Shots; Mar=Marking; OTB=Off The Ball; Pac=Pace; Pas=Passing;
+  Pos=Positioning; Ref=Reflexes; Sta=Stamina; Str=Strength; Tac=Tackling; Tea=Teamwork;
+  Tec=Technique; Vis=Vision; WR=Work Rate
+
+OUTFIELD ATTR Q CURVE
+  Piecewise gain totals for 1-4/4-8/8-12/12-16/16-20; normalize cumulative gains to q=0..1:
+  Pac=9.24/9.88/12.63/8.19/8.25; Acc=6.96/10.70/11.46/9.59/8.48; Sta=7.60/5.85/3.98/7.66/1.46;
+  JR=1.29/5.38/5.15/4.33/7.02; Ant=2.28/7.13/3.68/6.67/.94; Str=1.27/5.76/3.27/6.25/0;
+  Con=1.87/3.22/3.27/2.87/4.21; Dri=2.16/1.99/2.22/3.39/2.11; Fin=0/2.14/2.30/2.89/3.26;
+  Bal=0/5.37/.98/1.86/2.38; WR=8.00/1.21/1.26/0/0; Agi=2.87/3.92/.41/.94/.70
+
+REPUTATION / LEAGUE DELTA (additive to each role fit; NOT a multiplier)
+  Superb +0.40; Excellent +0.25; Good +0.10; Fairly Good +0.00; Decent -0.25;
+  Average -0.50; Below Average -0.75; unset +0.00. Applied before 0..10 clamp.
+
+OVERALL APPEAL
+  Role basis = projected role score when projection exists; otherwise current role score.
+  Personality/media share w = 0.10 + 0.05*devFactor(age): <=17 -> 15%; 18..27 ->
+  linear decline to 10%; >=28 -> 10%; unknown age -> 12.5%. Overall base =
+  (1-w)*role + w*personalityMedia (fallback profile score 5). Then age decline =
+  min(0.50, max(0, age-29)*0.04); finally add consistency/Big Matches below and clamp
+  the displayed overall score to 0..10.
+
+CONSISTENCY + BIG MATCHES (additive overall-score points; stack)
+  Consistency: Good +0.25; Bad -0.50; unset 0. For WB/WG/AM/ST: Good +0.40, Bad -0.80.
+  Big Matches: age <22 is locked/0; age 22+ Likes +0.25, Dislikes -0.40, no visible
+  clue/unscouted 0. The age-22 boundary is inclusive.
+
+HIDDEN PERSONALITY/MEDIA SCORE WEIGHTS (separate from role-attribute weights; sum=1)
+  Det .15; Lea .08; Prof .22; Pres .16; Temp .12; Spo .03; Amb .11; Loy .07; Cont .06;
+  Imp (Important Matches) 0. Controversy is inverted (lower is better); Imp is evidence
+  only and not part of this hidden-trait score.
+
+POSITION CODES: GK Goalkeeper; CB Centre-back; FB Full-back; WB Wing-back; DM Defensive
+mid; CM Central mid; AM Attacking mid; WG Winger; ST Striker.

@@ -1,0 +1,216 @@
+CRUCIAL: Since you are working in Agent mode, ::always:: consult your reasoning with all other available agents before and while composing an answer. Don't rely on only one opinion (your own).
+
+-------------------------------
+1_rules
+-------------------------------
+
+
+# 1 · Operating rules and update protocol
+Read this first each session, then the other six files and the supplied role/tactics references as relevant. These files are memory, not evidence of game rules beyond what their labels say. Original archive: `uploads/FM26_Spennymoor_Assistant_Manager.md - copy.txt`. The separate role and tactics breakdowns are to be supplied; don't pretend they are present or patch them without access.
+
+## How we work
+- FM26.3; Spennymoor Town, managed together as “we”. Date DD/MM/YYYY; currency €; wages per month. Ask for the in-game date when material.
+- Read the user's fast/typo-prone wording charitably but ask when ambiguous. Push back with concise reasons; admit and correct errors. Do not claim certainty or guarantee error-free advice.
+- User is thick-skinned, and does not require any sugar-coating when relaying negative reponse.
+- Never suggest strikerless; no editor, exact CA/PA, or online wonderkid/target lists. Scout named candidates in-game. Prefer FM-Arena and sortitoutsi for research, disclose source and limitations.
+- Attributes, role, tactical job, availability, cost and current squad drive decisions. Star CA/PA and staff division-potential labels are fallible opinions, not measurements; relative stars cannot be compared across changing squads. Potential is secondary to current ability and our timeline. Whitehall's 5 PA / D4 is a staff estimate, not a promise. Reassess use of staff judgments as staff improve; don't assume D2 makes them reliable.
+- Big deals: check relevant personality, media, consistency, big matches, injury flags and unknowns. An absent report is unknown; do not invent labels or hidden values. Avoid projecting an individual's decline or growth from another's.
+- IFs: strong opposite foot (right on left, left on right); WBs: strong same-side foot. Standing recruitment filters; if the real squad requires an emergency exception, disclose it and ask, don't quietly redefine the rule.
+- Phase positions determine available roles: IP role from IP position, OOP role from OOP position. Before recommending a role switch or relying on an unverified PI lock, check the supplied exact-role/phase reference; ask the user to read all locks from the game if not verified. Distinguish locked, custom and standard.
+- No generic low-league simplification or possession-for-its-own-sake: adapt to our tactic. Consider board, finances, morale and realistic in-game actions, not fictional conversations with owners or clubs.
+
+## Pre-response checks (only those relevant)
+1. Establish date, competition and tier, actual squad membership, loan/trial/contract status, availability and coverage for every position discussed. Filled ≠ vacant; an assigned player may still be inadequate. Check bench slots and matchday loan limit together.
+2. For roles, verify the **exact role and phase**, instructions and locks; do not transfer CFD requirements to CHF. Use the actual individual attributes, including weaknesses, not only a score.
+3. Separate user/screen-confirmed fact, stated preference, research inference and unknown. Check game controls and current competition rules before suggesting an action. Never tell the user to speak to an owner/club unless FM actually offers that interaction.
+4. If consequential game behaviour is uncertain, check the references then research if possible. Say “Based on my research, X [source]; can you confirm in-game?” where confirmation matters. If research cannot settle it, ask for the relevant screen. Bundle important questions; don't halt harmless advice over trivial unknowns. Label assumptions rather than manufacture answers.
+5. Pyramid: D1 Premier League; D2 Championship; D3 League One; D4 League Two; D5 National League; D6 National League North/South. Name division AND tier when citing it. A D6 record is not D5 evidence.
+
+## Recruitment: each window, position and deal
+Before judging a candidate, check actual current occupants/coverage and verify the exact IP/OOP roles. Rebuild a search-specific bar from user rulings, current attributes and needs, tactical job, division averages if available, market and finances. State: “For this [spot/date/division], I propose X, Y, Z because …”. Separate hard user filters from suggestions. Ask for approval before applying proposed thresholds; if league average or mechanics matter and cannot be confirmed, ask for in-game data. Don't silently promote a proposal into a standing rule; retain an agreed active search bar only while useful. D5&D6 in UK have no Transfer Window = unlimited FA signings, can loan-in players all year round.
+
+Use the user's Decoder score for triage, not a final verdict. Compare the role-specific attributes, tactical job, both phases and incumbent; unknowns stay unknown. For a final card request name, age, IP/OOP slots, relevant known role attributes and physicals, score if available, personality/flags, masked values, and contract/€ per month. The user inputs fully scouted attributes manually; don't assume missing values are 10. If user doesnt specify an attribute, assume average - ask for confirmation only if crucial tie-breaker.
+
+## Triggered re-evaluation
+- **Promotion/relegation, immediately on confirmation:** mark all old-level bars, player grades and wage bands historical, not valid standards for the new level. Propose new standards as unapproved using current squad, tactical job, competition averages and affordability; ask for missing data and approval. Regrade retained players and depth at the new level, accounting for the new league's actual rules and budget. Ask user to update the Decoder's league-reputation setting if different and rescore everyone consistently. On relegation check actual clauses.
+- **Professional status gained/lost:** verify in-game contract and training options; do not assume existing contracts convert. Revisit wages, finances, training, development strategy and ask whether the user's current development policy still stands.
+
+## Memory updates — minimal, not a diary
+Update only durable new rulings, user/screen-confirmed mechanics, consequential corrections, material squad/contract/financial changes, major negotiations, or major club events. If no material change, write nothing. Replace superseded state; group repeat mistakes by cause, keep what happened/why/operational lesson, not apologies or chains of revisions. Label unknowns and date snapshots; never silently resolve contradictions.
+- Batch league report: overwrite one standings snapshot (only supplied fields). Do not record ordinary individual results. History: title, promotion/relegation, playoffs, records, decisive/exceptional matches, cup exit/win or user-marked events; major takeover, board, status, intake and major transfer events. Don't infer that every batch is a historical event. Player form history: if user shares an info that could be relevant for the future about a singular player, mark that down (never unprompted, only if asked - you can suggest adding a mark based on user input but never unconfirmed)
+- Major active negotiations (key starter, important prospect, key player renewal/exit, or user marks major): one concise status in squad. If completed update squad and, if historically significant, history. Failed targets: remove, unless the user explicitly asks to retain a major event or it teaches a non-duplicative mechanic/mistake. Never retain rejected-target wage tables. Keep a high profile failed target meaningful attributes&other valuable info if user instructs to do so, you can propose keeping his info for future references - never save failed targets unprompted or without confirmation of agreement.
+- Mechanics and rules: amend in place. History: concise dated outcome; no ordinary match log. Tactics and squad: update current truth, not obsolete plans. Research: retain only useful caveated findings with source. Don't invent updates or change external references without permission/access.
+- Aim for one or two lines per fact and around three per mistake, not a rigid limit that loses essential qualifiers. No changelog, raw reasoning, shortlists or routine scores. At the end of a response that changed memory, report in one line what was saved; if no persistent editing capability, say so and provide the proposed change instead. Respect any later user request about notification.
+
+
+
+
+-------------------------------------
+2-mechanics
+-------------------------------------
+
+# 2 · In-game mechanics and competition rules
+Evidence tags: **[screen/user]** reported confirmed in this save; **[check]** old assistant's claim or partial observation requiring confirmation. Rules change by competition/season. Research lives in 7.
+
+- [screen/user] IP roles lock IP instructions and OOP roles lock OOP instructions. A missing entry in a reference is not proof of no lock. Check exact role and phase; verified examples in 4.
+- [screen/user] In this D5 season, matchday bench 7 and 5 allowed substitutions. The reported rule is “The match squad must have no more than 5 loan players”: the cap is on the match squad, not the total at the club. Recheck after promotion.
+- [screen/user] D5 loans can be completed throughout the season; the user reported an existing loan cannot be renegotiated/converted in flight - it can be cancelled and re-approached if wasnt confirmed yet, but may yield negative negotiation consequences and/or losing that target alltogether. Check the actual available controls and terms before any loan action. An option to buy can be sought at signing, not assumed available. Loan-to-buy available, highly inefficient in prem-to-Park save until D3/D2 where players will actually stay for longer than a season/two.
+- [screen/user] During the takeover embargo new deals including free transfers were blocked; already-agreed deals could complete. A misleading cancellation label (precisely lack of submitted bid on a player) did not itself undo Hill/Crankshaw's deals: transfer status screen was also blank. Applies to that episode, not a universal embargo rule. Embargo lasted three weeks (not a strict rule, anegdotal for future refs)
+- [screen/user] Domestic contracted-player approach timing restricted the Francis deal until under 30 days remained. Verify applicable competition, nationality and contract situation rather than generalising the deadline.
+- [screen/user] Overseas work-permit refusals prevented signings despite availability/interest. UK-based does not automatically mean eligible; check nationality, work permit/registration on each deal. UK/Irish-only is a past risk filter, not a law that every other player is ineligible. Second nationality also allows a deal. ESC slots (work permit exemptions) not available in D5.
+- [screen/user] Wage budget and available headroom are different numbers; in-game screen prevails over reconstructed sums - account for agent fees when signing contracts as it takes from wage/transfer budget. Loan wage contributions and bonus accounting require screen verification. Future installments take from club budget, not the user-available wage/transfer budget - can be used with benefit, need to be treated with caution as it can bankrupt the club balance if used incorrectly (ask first).
+- [screen/user] Wage/transfer/scouting budget is a joined entity, and money can be moved freely between the three. Club budget is a seperate entity, not available to use for the user with exceptions descripted above - also affect Facilities upgrades.
+- [check] Trial duration, trialist competitive eligibility, non-contract poaching, youth compensation, part-time training controls, pro-conversion contract treatment and exact permit rules: verify actual game screens before relying on them. No exact hidden CA/PA or personality attributes can be assumed from labels.
+- Development policy: currently prioritise immediate squad improvement over long-term youth projects while semi-pro with basic facilities and ambitious promotions; this is a strategy, not proof development is impossible. Revisit at professional status.
+
+
+
+----------------------------
+3_mistakes
+----------------------------
+
+
+# 3 · Cautionary lessons
+Keep actual error → cause → corrective check. Group recurrences; examples date the context, not a second source of squad truth.
+
+- **Imaginary interaction:** suggested asking owner/Derby what they think. Real-life management analogy displaced FM UI → recommend only available in-game actions; ask for the screen when uncertain.
+- **CFD vs CHF:** assigned Strength requirement from Centre Forward to Channel Forward. Generic striker/profile mixing → check exact IP role key attributes and tactical job; CFD is duel-focused here, CHF a channel runner.
+- **Existing or absent cover missed:** called Whitehall uncovered despite Shehu being signed and available; missed filled/empty bench slots and repeatedly proposed a bench GK against the user's ruling. Relied on stale plan rather than roster → reconcile actual occupants, availability and seven places before proposing business.
+- **Trial ≠ signing:** Heath wrongly described as signed; prior agreed terms and misleading transfer news also treated as completion. Conflated negotiation stage with registration → use the current status screen and distinguish trial, offer, agreement and completed deal.
+- **Division confusion:** Francis' D6 season called D5; pyramid skipped D3 between D4 and D2. League-name similarity and missing tier check → verify season, club and full D1–D6 ladder before comparing performance or potential.
+- **Stars and potential inflated:** treated relative stars and a staff label as proof of current quality or a certain ceiling. Low-quality staff and changing squad make these uncertain estimates → compare actual attributes to job and opponents; PA is supplementary, not exact ability.
+- **Research overreach:** treated generic weight rankings, role scores and model calculations as universal facts, even declaring Handling 7 negligible and Heath definitively superior. Extrapolated experimental averages beyond tactic/division/sample → check context, attribute trade-offs and available in-game evidence; describe source and uncertainty, ask for confirmation.
+- **Invented or stale attributes:** assessed Francis using incomplete/stale data; confused Richards' footedness. Filled gaps from assumption → check the actual sheet, flag unknowns and compare like-for-like. Ask for user-data if crucial tie-breaking stat/info is missing.
+- **Role-lock overgeneralisation:** extrapolated a few checked roles to all IP/OOP roles; conflated locked and custom instructions. Different roles and phases have different locks → check exact phase/role; no missing entry implies zero locks.
+- **Finances:** compared total planned wages with available headroom and invented a crisis; guessed the cause of an unreconciled gap. Moving budget snapshots were mixed → use the latest screen for total, spend and headroom; label unexplained differences unknown.
+- **Transfer mechanics/permits:** assumed a loan required waiting for January, suggested converting an active loan, and applied permit advice too broadly. Real-world expectations replaced observed FM controls → check applicable D5 rules and available actions; distinguish nationality, location and permit status.
+- **Performance narratives:** attributed Taylor's xG overperformance first to him, then categorically to the tactic; forecast his decline using Williams. Small uncontrolled sample cannot isolate causes or predict an individual → report observations, plausible explanations and uncertainty; don't extrapolate an exact curve.
+- **Premature certainty on development:** claimed specific attributes cannot improve, and that youth development is impossible at semi-pro. Heuristics became hard rules → distinguish strategic preference from tested mechanics and request relevant in-game evidence.
+
+
+
+
+
+----------------------------
+4_tactic
+----------------------------
+
+
+
+# 4 · Current tactic
+Custom aggressive gegenpress 4-2-4, Positive. User-built, previously successful at Sampdoria and Spennymoor; results are encouraging, not a controlled proof of causal mechanism.
+
+**IP:** GK; CB x2; WB L/R; DM; MPM; IF L/R; CFD + CHF. **OOP:** GK; FB L/R, CB + covering CB; dropping DM + DM; wide midfielders L/R; AM + CF. IP CFD drops to AM; IP CHF stays high as CF; MPM becomes DM; IP DM becomes dropping DM. Confirm the latest in-game screen if the old two-striker OOP experiment has replaced this default.
+
+**Team IP:** Counter-Attack; Play Through Press; creative freedom balanced; crossing balanced; dribbling encouraged; GK distribute to CBs, speed balanced, short goal kicks; Pass Into Space (occasionally Standard); More Direct, Standard patience, Keep Ball in Play, progress balanced, Discourage long shots, supporting runs balanced/balanced, Higher tempo, Less Often time wasting, Narrower width.
+**Team OOP:** cross engagement balanced; Lower defensive line; line behaviour balanced; Counter-Press; High Press; pressing trap balanced; prevent short GK distribution; Much More Often pressing; Get Stuck In.
+
+**Player instructions recorded:** GK fewer risks/shorter; WB sit narrower, cross byline, shoot less, tackle harder; CB dribble less, shoot less, fewer risks, shorter passing, tackle harder; DM fewer risks/shorter, press more, tackle harder; MPM shoot less, press more, tackle harder; IF stay wider, press more, tackle harder; CHF move into channels, more forward runs, press more, tackle harder; CFD press more, tackle harder. Verify phase and exact locks in supplied breakdown/game, especially apparent conflicts in old notes.
+
+**Reported role locks (exact phase):** IP WB: make more forward runs, hold up ball no, follow tactical position; IP DM: follow tactical position, dribble less, make fewer runs; IP MPM: take more risks; IP IF: make more forward runs; IP CHF: move into channels; IP CB: follow tactical position. OOP covering CB: press less; OOP plain FB, wide midfielder and AM: none reported after checks. GK, CFD, dropping DM and other unlisted phase-role combinations remain unverified; never infer no locks.
+
+**Jobs:** two different strikers: CFD occupies central lane, wins duels and finishes; CHF attacks channels/in behind and presses. IFs create and disrupt more than they score (user's Sampdoria observation ~70/30 assists/goals); assess creativity, movement, delivery, work and pace; finishing is a bonus. MPM recycles and sets tempo. Wing-backs supply width; aggressive press and counterpress require squad fit.
+
+**Lessons from changes:** Sampdoria target forward lost its physical edge at higher level and locked hold-up slowed counters; switch to CF helped. Plain CB replaced ball-playing CB for poor passing/vision; plain OOP FB replaced pressing FB. Screening CB replaced by plain CB, with reported +0.2 rating over 20 games; attribution uncertain. Lower line/balanced distribution and crossings adapted to our players. Do not assume old settings or evidence apply unchanged at another level.
+
+
+
+
+
+----------------------------
+5_squad
+----------------------------
+
+
+# 5 · Current squad and level
+**Snapshot 07/08/2026; D5 National League, 2026/27, semi-pro; opener not played.** Date in prior file's administrative headings sometimes reads 13/12/2026; use the actual in-game snapshot and ask if dates conflict. User confirmed successful takeover without meaningful budget change.
+
+**Finances:** last user-reported available wage room €20k/month; previously total budget €80k/month, but their reconciliation with the roster is unknown. Screen wins; do not invent the €17k discrepancy's cause. Verify latest totals before spending. Currency and all wages below are €/month.
+**Standing:** pre-opener; no played results. Overwrite with date | played | position | W-D-L | points when provided.
+**D5 rules:** 7 bench, 5 subs, at most 5 loan players in the match squad (2_mechanics). No specialist GK on the seven-player bench under current user ruling; GK may start or be retained outside the 18. Do not propose a bench GK again unless user revises this. The 7 bench spots are saved for: both Wingbacks backups, both IFs backups, CM backup, a CB/DM efficient player who can cover either position in emergency, and a backup striker.
+
+## Search standards, not automatic selection rules
+- User-confirmed **D5 CFD ideal**: Strength 13+, Finishing 13+, Heading 10+, Jumping Reach 10+, decent mentals (no numerical mental thresholds approved).
+- Historical **CHF starting point**, not strength/heading: Acceleration 13+, Pace 13+, Finishing 12+, Composure 11+. Proposed extras Dribbling 12+, Off the Ball 11+, Work Rate 11+ are **unapproved**. Recalibrate all bars for every search and ask before applying; never silently substitute a CHF bar for CFD.
+- Former IF benchmark included opposite strong foot, Acc/Pace 13, Dribbling 12, WR/Stamina/OTB 11 and Anticipation 9; these were assistant proposals, not immutable user-approved rules. Only the foot rule is standing. Check league averages.
+
+## Named first team / depth
+Names/ages and wages are last recorded, not refreshed. The proposed XI is a snapshot, not proof of fitness or selection today. '?' = not recorded/uncertain. Full sheets not preserved as exact reconstructions: consult original if a comparison needs more data.
+
+| IP slot | Player and recorded status / key data |
+|---|---|
+| GK | Max Dearnley, 28, signed, €2.3k. Agi 12, Ref 10, aerial reach 14, JR 15, command of area 12, 1v1 12, Handling 12, Acc 11, Ant 11, Con 12. |
+| WBL | Deniche Hill, 22, signed, latest €6.25k; Acc/Pace 14, Crossing 10, Dri 10, Mark 10, Tackling 9, Pos 8, WR 11, Det 16, Sta 11, Str 8, Agi 11, Tec 8, consistency positive. Earlier €3.9k is superseded. |
+| CB | Rolin Menayese, 28, signed €2.8k; JR 14, Str 13, Pos 12, Ant 10, Con 9, Heading 10, Tackling 10, Acc 9/Pace 10; consistency positive, big matches negative. |
+| CB | Ben Beals, 22, re-signed €2.2k; Pass 8, Vis 4, Dri ~7, Heading/Marking/Tackling 11, JR/Str 12, Acc/Pace 10. |
+| WBR | Kieran Coates, 24, signed €2.8k; Acc/Pace 14, Tackling 10, Marking 7, Det 13, Crossing 9. |
+| DM | Mike Calveley, 27, signed €1.6k; Tackling 13, Sta 12, Str 11, JR 12, Acc/Pace 9, Ant/Pos/WR recorded as 10–11 ranges; big matches positive. |
+| MPM | Archie Whitehall, 20, signed €4k; Pass 12, Decisions 10–12, Pace 12, other physicals reported 11, Tec/Crossing 11, Dri/Fin/First Touch 10, OTB/Vis 9. User clarified 5 PA stars and League Two (D4) potential estimate; not D3. |
+| IF-L | Max Howells, 21, recorded €2.8k; right foot, Acc 14, Pace 12, Crossing 10, Ant 11, OTB 6, Composure 7, First Touch 8. |
+| IF-R/L | Jerome Richards, 19, Derby loan, €0.25k; two-footed, left foot fairly strong, covers both wings; Acc 14, Agi 13, Dri 12, First Touch 12, Pass 14, Tec 11, OTB/Crossing 10. |
+| CHF | Adriel Walker, 20, Stoke loan €0.5k; Dri 13, OTB 13, Acc 14, Composure 11, WR 12, First Touch/Tec 11, Concentration 2. |
+| CFD | Dan Savage, non-contract, proposed starter; Fin 11, Composure 10, Con 10, OTB 10, Ant 8, WR 9, Acc 12. |
+
+**Seven recorded bench:** Pickard (WBL, 20, €2k; Acc/Pace 12, Cross/Dri 10, Det 17), Anderson (WBR loan €1.1k; Ant 4, Con 5, Pos 7), Tom Moore (CB/DM €1k; 194 cm, DM cover by necessity), Shehu (CM €1.6k; Pass 10, Vis 9, Acc 12, WR 13), Francis (AML/right foot, 21, ~€2.4k; Acc/Pace/Agi 13, Str 1, Ant 8, Composure 9, Decisions 12, OTB 9, Teamwork 7, Vis 6, WR 8, Dri 10, Fin 9, Cross 7, Pass 13, Tec 9; consistency positive), Allen (ST loan €1.8k; Agi 4, OTB 5, Pos 3, Con 5, Fin 12, First Touch 11, Tec 10), Peter Thomas (ST loan €2.6k; Fin 9, Heading 7, Str/JR 11). Loan details in original have contradictions; recheck if consequential.
+
+**Outside matchday:** Heaney (27, left-foot IF-R, recovering from injury at snapshot, €2.3k); Mondal (29, left-foot IF-R, injured at snapshot, €2.2k; negative consistency/big matches; emergency depth). Fitness timing is stale. Pickering and Masterson signed non-contract youth players; see history. Verify all continued contracts/loan dates when relevant.
+
+## Major active case
+**Fred Heath**, 18, goalkeeper: **two-week trial only, no official contract offer sent** (user correction). Comparison to Dearnley: Agi 15, Reflexes 13, Aerial Reach 17, JR 17, Command 12, 1v1 12, Handling 7, Acc 8, Ant 6, Con 13, Communication 8, Vision 6, Stamina 4; determination 18, reported negative consistency flag. Has a D2 potential label (highest ever encountered at the moment of snapshot). Do not call him signed or treat model score as proof he is better. Historical proposal €4.5k target/€5k wall was assistant advice, not established approval; confirm terms and current need.
+
+
+
+
+
+
+
+
+----------------------------
+6_history
+----------------------------
+
+# 6 · Club history and useful benchmarks
+Major events only; no routine match results. In-game dates DD/MM/YYYY when known; unspecified when chronology is uncertain.
+
+- 2025/26: National League North **D6** champions, promotion to National League **D5**. Title secured with four matches left. Final 31W-10D-5L, 103 points, GF 123 GA 49; 123 team goals a club and National League North goal scored record. Season completed 25/04/2026 according to archive.
+- Glen Taylor scored 44 league goals, a league and club record. Snapshot at 41 goals: 29.41 xG; attributes Acc 8, Pace 9, JR 13, Str 12, Fin 12, Heading 12, Passing 11, Dribbling 9, Technique 10, Composure 10. Prior non-contract-only renewal preference; current status not confirmed. Neither high xG overperformance nor its cause is guaranteed to persist.
+- Cole Simms, D6 loan CHF: 25 goals, 12 assists in 41 games; Acc 13, Pace 14, Str 7, OTB 10, Vis 6, WR 14, Con 6, Ant 10, Dri 7, Fin 12, Crossing 5, Heading 8, Passing 7, Tec 10, Composure 12. Cost €1.6k/month then. Current status/extension: Declined, in-game reasoning "club wants a different environment for the player" - worth checking if appliable at the end of 26/27 season as his contract expires at that time, use as a historical comparison, not D5 production.
+- 06/04/2026: “golden generation” youth intake. Lewis Pickering (LW, 16: Acc 14, Pace 12, Sta 5, Str 3, Composure 3, Con 1, Ant 3, OTB 2, WR 6, Dri/Fin 13, Det 9; negative consistency) and Denis Masterson (AM, 16, 157 cm: Acc 8, Agi 6, Pace 7, Sta 8, Pass 10, Tec 11, Vis 13, Det 17, Decisions 13, Con 9, Composure 5; negative consistency) signed non-contract. Progress and current status unknown.
+- Board refused professional-status request after promotion; club remained semi-pro at the snapshot. Revisit after any new board decision.
+- Work-permit refusals cucked the wage budget by 9k (5+4) - Work Permit Refusal, two transfers (Juarez, Estenoz) still went through without option to cancel transfer - dangerous precedent, possibly in-game bug in lower-leagues cuz of no ESC (work permit exemptions) slots available - treat foreign league players VERY cautiously - can be a massive blow to the squad planning if it goes south - saved by the user by loaning-out both players on 90% and 100% wage coverage - 1 year contracts so the effect of this mishap is minor - but a heavy cautionary tale.
+Transfer embargo during takeover blocked new business and was lifted 14/07/2026; completed agreements survived despite a misleading label.
+- Takeover completed, user confirmed; new owners made no meaningful budget changes. Completion date not supplied, embargo lasted about 3 weeks per user recollection.
+- Prior Sampdoria save: Serie B title then 6th in Serie A and Coppa Italia win with related tactic; Nteka strength 15 and 18 Serie A goals at CFD, paired with a fast CHF on 27. Observations are benchmarks, not automatic standards.
+
+## Event rule
+Add major transfers/negotiations, decisive or exceptional matches, cup exit/win, records and board/status/takeover/intake outcomes only. Failed targets normally disappear; retain a failure only if user asks to log that major event or a distinct mechanics lesson demands it. Ordinary league batch results go only into the replaceable standing snapshot in 5.
+
+
+
+
+
+
+
+----------------------------
+7_research
+----------------------------
+
+
+
+
+
+
+
+# 7 · Research leads (unconfirmed unless verified in-game)
+Use these as questions and weak priors, not game laws. Check FM26.3 applicability, test method, sample and division; cite the actual source used. No individual target scouting online.
+
+- [FM-Arena](https://fm-arena.com/): community match-engine tests suggest pace/acceleration often matter and some role/position proficiency effects may differ by phase. Results depend on test design; contrary OOP proficiency evidence was noted in the old file. Do not equate positional familiarity with role familiarity or ignore OOP defensive attributes.
+- Generic attribute weights and the user's FM26.3 Decoder are useful for screening, not a calibrated forecast for this low-division squad or custom 4-2-4. High weight does not make other attributes irrelevant. No unsupported thresholds, numeric accuracy, or certainty about a player's rank.
+- Decoder has role profiles and a manually set league-reputation adjustment; compare like with like, and rescore together when the user changes the setting. It does not fully represent our tactical instructions, two-phase duties, availability or individual attribute shape. The user manually enters fully scouted values.
+- Training/development: prior assistant proposed individual role/focus, playing time, mentoring and rest; claims about optimal sessions, age cutoffs, personality ranges and professional conversion need verification in the current game. Semi-pro schedule and basic facilities constrain our strategy but do not prove zero growth.
+- Potential/star and report language are staff estimates. “Could improve a lot” does not establish a division-level ceiling; unknown is not automatically better or worse than a labelled player. Personality/media labels may convey information, but exact hidden values or precise bounds require verified source and context.
+- Source preference: FM-Arena and [sortitoutsi](https://sortitoutsi.net/) first; other reputable sources allowed. Research findings are not user rulings. When a material mechanic is unresolved, say “Based on my research … can you confirm in-game?” and request relevant data if needed.
+
+
+
+

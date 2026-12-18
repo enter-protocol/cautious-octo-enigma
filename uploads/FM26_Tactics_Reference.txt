@@ -1,0 +1,1161 @@
+################################################################################
+FM26 TACTICS REFERENCE  (Football Manager 2026)
+Team Instructions + Mentalities + Player Instructions + Roles
+################################################################################
+
+PURPOSE
+Drop this file into a new chat so the assistant can build tactics from it
+instead of relying on memory. Then give: formation (IP and OOP), mentality,
+key player strengths, club level, and the style you want.
+
+SOURCES & NOTES (read first)
+- Team Instructions (26): fetched from fmsidekick.com/database/team_instructions
+  (18 In Possession, 8 Out of Possession). Condensed into plain wording; meaning
+  kept. "In-game" lines are the short taglines shown in the game UI.
+  Defensive Line Behaviour and Short Goalkeeper Distribution were pasted by user.
+- Mentalities, Player Instructions and Roles: pasted by user, condensed here.
+- Player-instruction group NAMES marked (inferred) were not given in the paste;
+  the options themselves are exact. "Freedom of Movement" is confirmed.
+- LOCKED-INSTRUCTION NOMENCLATURE - RESOLVED IN-GAME 13/12/2026:
+  * "Get Further Forward" is the in-game label inside the FORWARD RUNS group
+    (= Forward Runs: Make More Runs). Not a separate instruction group.
+  * "Hold Position" as written against several roles is, in-game, the FREEDOM OF
+    MOVEMENT instruction "Follow Tactical Position". Confirmed on the DM role.
+    Treat "Holds Position"/"Hold Position" in the role table as shorthand for
+    Follow Tactical Position unless verified otherwise.
+  * "Defend Channels" REMOVED - no such player instruction exists in-game
+    (checked 13/12/2026). The wide-covering roles' channelling is intrinsic role
+    behaviour, not a visible locked PI.
+  * Stopping Centre-Back presses MORE often, not less (checked in-game).
+
+- THE STRUCTURAL PATTERN (best current explanation of the locks, 13/12/2026):
+  * IN-POSSESSION plain roles still lock 2-3 things (DM: 3, WB: 3) - because IP
+    roles are defined by on-ball behaviour, which always carries instructions.
+  * OUT-OF-POSSESSION PLAIN roles lock NOTHING (Full Back, Wide Midfielder,
+    Attacking Midfielder: all verified zero).
+  * OUT-OF-POSSESSION SPECIALIST roles are defined by HOW THEY DEFEND, so their
+    one lock is always a defensive one - Screening DM / Covering CB / Holding FB
+    (Trigger Press Less Often), Pressing FB (More Often), Wide Covering DM/CM
+    (channel behaviour). This is why the CCB is the only locked slot in our
+    out-of-possession shape.
+
+- THE PHASE RULE (verified in-game 13/12/2026, the single most useful thing here):
+  an IN-POSSESSION role only locks IN-POSSESSION instructions; an OUT-OF-POSSESSION
+  role only locks OUT-OF-POSSESSION instructions. A role's "Locked:" line therefore
+  describes that phase only, never both.
+  Consequence: the role table's one-line-per-role format is lossy - each role really
+  has a phase-specific lock set. Verified examples:
+   * Wing Back (IP): Forward Runs = Make More Runs, Hold Up Ball = No,
+     Freedom of Movement = Follow Tactical Position  -> THREE locks
+   * Full Back (OOP): none
+   * Wide Midfielder (OOP): none
+   * Attacking Midfielder (OOP): none
+
+- CAVEAT ON LOCK COVERAGE (read this before trusting the role table):
+  Locks are recorded INCONSISTENTLY. Roles that only exist out of possession
+  (Covering CB, Screening DM, Wide Covering DM, Holding FB, Pressing FB) do have
+  their locks listed, but plain roles that exist in both phases mostly have a
+  "Locked:" line only on the IN-POSSESSION entry. Absence of a "Locked:" line on
+  an OOP role means "not recorded", NOT "nothing is locked".
+  Verified counter-examples: the plain Defensive Midfielder locks THREE IP
+  instructions (Follow Tactical Position, Dribble Less Often, Make Fewer Runs) -
+  the paste captured one; the Wing Back locks THREE (see above) - the paste
+  captured one. Both are IN-POSSESSION roles.
+  BUT the file is ACCURATE on the three OOP roles checked (Full Back, Wide
+  Midfielder, Attacking Midfielder: genuinely zero locks). Earlier note claiming
+  the file "under-reports by half across the board" was overreach from a biased
+  sample - all three verified roles were line-dropping OOP roles.
+  REFINED RULE: treat a listed lock count as a MINIMUM, never a total. Treat a
+  blank as ACCURATE ONLY for plain OOP roles; blanks on IP roles and on OOP
+  specialist roles are unverified.
+
+- "Standard" in most groups means: decided by role, mentality and team setup.
+
+
+================================================================================
+SECTION 0 - QUICK CHEAT SHEET (options only)
+================================================================================
+IN POSSESSION TEAM INSTRUCTIONS
+ Attacking Transition ... Hold Shape | Standard | Counter-Attack
+ Build-Up Strategy ...... Play Through Press | Balanced | Bypass Press
+ Creative Freedom ....... More Disciplined | Balanced | More Expressive
+ Crossing Style ......... Balanced | Floated | Whipped | Low
+ Dribbling .............. Discourage | Balanced | Encourage
+ GK Distribution ........ Balanced | Center-Backs | Full-Backs | Flanks | Playmaker | Target Forward | Over Opposition Defense
+ GK Distribution (Speed)  Slow Pace Down | Balanced | Distribute Quickly
+ Goal Kicks ............. Short | Mixed | Long
+ Pass Reception ......... Pass to Feet | Balanced | Pass Into Space
+ Passing Directness ..... Much Shorter | Shorter | Standard | More Direct | Much More Direct
+ Patience ............... Hit Early Crosses | Standard | Work Ball Into Box
+ Play for Set Pieces .... Keep Ball in Play | Play for Set Pieces
+ Progress Through ....... Balanced | Middle | Left | Right | Both Flanks
+ Shots from Distance .... Discourage | Balanced | Encourage
+ Supporting Runs (Overlap)   Balanced | Left | Right | Both Flanks
+ Supporting Runs (Underlap)  Balanced | Left | Right | Both Flanks
+ Tempo .................. Much Lower | Lower | Standard | Higher | Much Higher
+ Time Wasting ........... Less Often | Standard | More Often
+
+OUT OF POSSESSION TEAM INSTRUCTIONS
+ Cross Engagement ....... Stop Crosses | Balanced | Invite Crosses
+ Defensive Line ......... Much Lower | Lower | Standard | Higher | Much Higher
+ Defensive Line Behaviour Step Up More | Balanced | Drop Off More
+ Defensive Transition ... Regroup | Standard | Counter-Press
+ Line of Engagement ..... Low Block | Mid Block | High Press
+ Pressing Trap .......... Trap Inside | Balanced | Trap Outside
+ Short GK Distribution .. No | Yes
+ Trigger Press .......... Much Less Often | Less Often | Standard | More Often | Much More Often
+
+MENTALITIES (low risk -> high risk)
+ Very Defensive | Defensive | Cautious | Balanced | Positive | Attacking | Very Attacking
+
+
+================================================================================
+SECTION 1 - MENTALITIES
+================================================================================
+
+VERY DEFENSIVE
+ In-game: Take as few risks as possible. / Play with minimal urgency.
+ Use: complete lockdown, usually closing stages protecting a result.
+ Strengths: neutralises threats and protects a lead under pressure; very few turnovers in dangerous areas.
+ Risks: invites sustained attacks with many opponents committed forward; very slow transitions and few quality chances.
+
+DEFENSIVE
+ In-game: Take much fewer risks. / Play with much less urgency.
+ Use: tougher opponents, or protecting a result with a conservative build-up.
+ Strengths: cuts down chances conceded; minimal risky turnovers in defence and transition.
+ Risks: hands control and initiative to the opponent; little attacking verticality.
+
+CAUTIOUS
+ In-game: Take fewer risks. / Play with a bit less urgency.
+ Use: tougher opponents while keeping a counter-attack threat. IP: retention over verticality, reduced tempo, commits forward on fast breaks. OOP: conservative, compact block.
+ Strengths: neutralises dangerous opposition patterns; secure retention.
+ Risks: depends on transitions/counters for goals; hard to break a low block without taking more risk.
+
+BALANCED
+ In-game: Balanced level of risk. / Balanced level of urgency.
+ Use: evenly matched games, or a baseline. IP: measured build-up, controlled tempo, ready to exploit openings. OOP: conventional block, neutral line depth.
+ Strengths: stable and adaptable baseline.
+ Risks: lacks relentless attacking pressure; more exposed than defensive set-ups.
+
+POSITIVE
+ In-game: Take some more risks. / Play with a bit more urgency.
+ Use: you are favourites but wary of the opponent's transitions.
+ Strengths: imposes dominance and dictates the game; consistent pressure on the defence.
+ Risks: exposed to swift counters; less efficient against superior opposition.
+
+ATTACKING
+ In-game: Take many more risks. / Play with much more urgency.
+ Use: expected to dominate, or need to break a deadlock.
+ Strengths: higher tempo and verticality in possession; creative risk-taking produces quality chances.
+ Risks: vulnerable to counters; faster, aggressive passing means more unforced turnovers.
+
+VERY ATTACKING
+ In-game: Take as many risks as possible. / Play with extreme urgency.
+ Use: all-out push for a goal, usually late when chasing.
+ Strengths: strong for a late breakthrough or equaliser; relentless pressure on the defence.
+ Risks: big structural gaps and counter exposure; frequent possession loss from forced play.
+
+
+================================================================================
+SECTION 2 - TEAM INSTRUCTIONS: IN POSSESSION (18)
+================================================================================
+
+--- ATTACKING TRANSITION ---
+ HOLD SHAPE
+  In-game: Attempt counter-attacks less often. / Prioritise ball retention.
+  Does: measured build-up after winning the ball; security and discipline over instant forward play.
+  Strengths: more sustained possession after a turnover; keeps intended shape.
+  Risks: opponents get time to reorganise; slower, more deliberate tempo.
+ STANDARD
+  In-game: A balanced approach. / According to the current Mentality.
+  Does: transition speed set by mentality.
+  Strengths: versatile; neutral between counter-attacking and structured possession.
+  Risks: does not exploit gaps like a counter specialist; less security than a possession set-up.
+ COUNTER-ATTACK
+  In-game: Attempt counter-attacks more often. / Catch the opposition out of position.
+  Does: go forward instantly on winning the ball.
+  Strengths: high-quality chances straight after a turnover; higher tempo.
+  Risks: direct passing loses the ball; shape often sacrificed.
+
+--- BUILD-UP STRATEGY ---
+ PLAY THROUGH PRESS
+  In-game: Take more risks. / Stay composed under pressure.
+  Does: pass out from the back against a high press instead of clearing.
+  Strengths: chances through transitions; better circulation and retention.
+  Risks: high-value turnovers; needs technical quality across the squad.
+ BALANCED
+  In-game: A balanced level of risk. / No strong preference.
+  Does: blends short passing and longer clearances depending on press intensity.
+  Strengths: adaptable; moderate trade-off between security and risk.
+  Risks: weaker at keeping possession long term; more turnovers than direct clearance.
+ BYPASS PRESS
+  In-game: Take fewer risks during build-up. / Play direct passes when pressured.
+  Does: direct balls and clearances to skip the press.
+  Strengths: far fewer losses in dangerous areas; uses space behind aggressive pressers.
+  Risks: lower possession; needs target players for aerial/long-ball duels.
+
+--- CREATIVE FREEDOM ---
+ MORE DISCIPLINED
+  In-game: Less creative freedom. / Stick to the tactics.
+  Strengths: better shape retention; higher adherence to instructions.
+  Risks: movement easier to read; limits individual innovation.
+ BALANCED
+  In-game: A balanced level of freedom. / No strong preference.
+  Strengths: customisable freedom; balance of organisation and creativity.
+  Risks: lacks spontaneity of expressive set-ups; less rigid than disciplined.
+ MORE EXPRESSIVE
+  In-game: More creative freedom. / Roam from position.
+  Does: key playmakers may leave their zones to create chances.
+  Strengths: more unpredictability and individual flair.
+  Risks: gaps in structure; players drift out of role.
+
+--- CROSSING STYLE ---
+ BALANCED
+  In-game: A balanced crossing strategy. / No strong preference.
+  Strengths: versatile in the final third; players decide delivery.
+  Risks: no specialised delivery focus.
+ FLOATED CROSSES
+  In-game: Add elevation to crosses. / Use team's aerial advantage.
+  Strengths: maximises physically dominant target men; limits how far defenders can clear.
+  Risks: long flight lets keepers claim; less pace makes headers weaker.
+ WHIPPED CROSSES
+  In-game: Hit crosses with pace and spin. / Cause chaos in the box.
+  Strengths: shortens defensive reaction time; pace carries into the finish.
+  Risks: needs technical accuracy; fast balls are harder to direct on target.
+ LOW CROSSES
+  In-game: Hit crosses along the ground. / Play the ball to feet.
+  Does: ground deliveries to feet; often higher xG than aerial.
+  Strengths: favours quality shots over headers; suits strikers with good movement.
+  Risks: easier to intercept; more deflections off nearby defenders.
+
+--- DRIBBLING ---
+ DISCOURAGE
+  In-game: Dribble less often. / Focus on passing combinations.
+  Strengths: better retention; keeps positional structure.
+  Risks: needs fluid movement to break low blocks; predictable.
+ BALANCED
+  In-game: A balanced level of dribbling. / No strong preference.
+  Strengths: variety and unpredictability; blend of carrying and passing.
+  Risks: less disruption to compact defences; less security than pass-first play.
+ ENCOURAGE
+  In-game: Dribble more often. / Run at the defence.
+  Strengths: disrupts rigid structures; wins fouls in dangerous areas.
+  Risks: more turnovers in transition; needs strong dribblers.
+
+--- GK DISTRIBUTION ---
+ BALANCED
+  In-game: No specific instruction.
+  Strengths: keeper uses own judgement; unpredictable.
+  Risks: no specialised routine.
+ CENTER-BACKS
+  In-game: Play ball to centre-backs.
+  Strengths: most secure outlet; central base for possession play.
+  Risks: defenders must be technically sound; losses in central areas are dangerous.
+ FULL-BACKS
+  In-game: Play ball to full-backs.
+  Strengths: bypasses a narrow central press; moves ball away from central danger.
+  Risks: needs accurate wide passing; receiver can be isolated at the touchline.
+ FLANKS
+  In-game: Play ball to flanks.
+  Strengths: gets round central congestion or narrow presses; exploits small wide defenders.
+  Risks: wide areas offer less goal threat; long balls to flanks can go out of play.
+ PLAYMAKER
+  In-game: Play ball to playmaker.
+  Strengths: primary creator involved early; can draw the press toward him.
+  Risks: playmaker gets heavily marked; dangerous counters if he loses it.
+ TARGET FORWARD
+  In-game: Play ball to target forward.
+  Strengths: fast vertical progression; turnover happens far from your goal.
+  Risks: low retention; poor against aerially dominant centre-backs.
+ OVER OPPOSITION DEFENSE
+  In-game: Play ball behind opposition defence.
+  Strengths: punishes a high defensive line; keeps play in the final third.
+  Risks: less ball control; overhit passes reach their keeper/defenders.
+
+--- GK DISTRIBUTION (SPEED) ---
+ SLOW PACE DOWN
+  In-game: Hold on to the ball. / Wait for team to get into position.
+  Strengths: reduces defensive strain; time for outfield players to advance.
+  Risks: lets opponent set their block; less efficient transitions.
+ BALANCED
+  In-game: Balanced distribution speed. / No strong preference.
+  Strengths: versatile.
+  Risks: no committed approach.
+ DISTRIBUTE QUICKLY
+  In-game: Release the ball quickly. / Look to spring counter-attacks.
+  Strengths: maximises direct counters; stops the opponent setting their shape.
+  Risks: less time for teammates to support; more possession given away.
+
+--- GOAL KICKS ---
+ SHORT
+  In-game: Pass the ball to a nearby teammate. / Build attack from deep.
+  Strengths: secure possession; draws out the high press.
+  Risks: turnovers in critical zones; opponents can close passing lanes.
+ MIXED
+  In-game: A mix of short and long goal kicks. / Based on your team's passing directness.
+  Strengths: unpredictable; more attacking options.
+  Risks: no optimisation of one style.
+ LONG
+  In-game: Play direct passes forward. / Play for the second ball.
+  Strengths: fast move into the attacking third; skips initial pressure.
+  Risks: needs strong aerial threats; relies on winning contested headers.
+
+--- PASS RECEPTION ---
+ PASS TO FEET
+  In-game: Play less through balls. / Offer for passes to feet.
+  Strengths: better retention and security; suits technical playmakers and composed passers.
+  Risks: invites defences to compress space; needs high-level short passing to create chances.
+ BALANCED
+  In-game: A balanced passing strategy. / No strong preference.
+  Strengths: adaptable; unpredictable output.
+  Risks: no specialised edge.
+ PASS INTO SPACE
+  In-game: Play more through balls. / Make runs into space.
+  Strengths: greater final-third threat; suits pacey attackers with good off-the-ball movement.
+  Risks: more turnovers from difficult passes; needs accurate execution.
+
+--- PASSING DIRECTNESS ---
+ MUCH SHORTER
+  In-game: Strongly emphasise shorter passes. / Retain the ball.
+  Strengths: top retention; limits the opponent's time on the ball.
+  Risks: opponent has time to organise; relies on technical skill to unlock the final third.
+ SHORTER
+  In-game: Encourage shorter passes. / Build attacks more patiently.
+  Strengths: more possession; fewer unforced turnovers.
+  Risks: opposition resets shape; needs high technical standards.
+ STANDARD
+  In-game: A balance of short and long passes. / According to the current Mentality.
+  Strengths: adaptive; balances possession and vertical penetration.
+  Risks: lacks intense control of short passing and the tempo of direct play.
+ MORE DIRECT
+  In-game: Encourage longer passes. / Build attacks quicker.
+  Strengths: rapid progression; less risk of losses deep in your own half.
+  Risks: lower possession share; more reliance on physical/aerial strength.
+ MUCH MORE DIRECT
+  In-game: Strongly emphasise longer passes. / Pressure the opposition backline.
+  Strengths: very fast move to the final third; minimises turnover danger in your half.
+  Risks: minimal time in possession; needs elite physical attributes for second balls.
+
+--- PATIENCE ---
+ HIT EARLY CROSSES
+  In-game: Get the ball into the box. / Create high volume of chances.
+  Strengths: more defensive workload in their box; higher chance volume.
+  Risks: lower quality per chance; hard to sustain consistent pressure.
+ STANDARD
+  In-game: A balanced crossing strategy. / No strong preference.
+  Strengths: versatile final-third approach; varied delivery keeps defences guessing.
+  Risks: forgoes a specialised style.
+ WORK BALL INTO BOX
+  In-game: Be patient in the final third. / Create high quality chances.
+  Strengths: pins the block deep; creates high-probability chances.
+  Risks: needs technical quality to break resilient blocks; fewer total shots.
+
+--- PLAY FOR SET PIECES ---
+ KEEP BALL IN PLAY
+  In-game: Keep the attack going. / Create chances in open play.
+  Strengths: fewer interruptions; focus on open-play chances.
+  Risks: fewer set-piece opportunities; dependent on open-play technique.
+ PLAY FOR SET PIECES
+  In-game: Let ball run out for corners. / Try to win free kicks.
+  Strengths: more dead-ball situations; lets centre-backs and aerial threats go forward.
+  Risks: more stoppages; less open-play momentum.
+
+--- PROGRESS THROUGH ---
+ BALANCED
+  In-game: A balanced progression strategy. / No strong preference.
+  Does: not tied to a zone; players adapt to the match flow.
+  Strengths: unpredictability; uses individual match intelligence.
+  Risks: may miss identified weaknesses in the opposition shape.
+ MIDDLE
+  In-game: Progress play through middle. / Players in middle position higher.
+  Strengths: overloads central zones, tests defensive midfielders; more ball to creative hubs.
+  Risks: easier to anticipate; strong central blocks can negate it.
+ LEFT
+  In-game: Progress play through left flank. / Players on left flank position higher.
+  Strengths: concentrated pressure on their right side; regularly feeds wide attackers.
+  Risks: predictable direction; capable opposing full-backs/wing-backs can neutralise it.
+ RIGHT
+  In-game: Progress play through right flank. / Players on right flank position higher.
+  Strengths: pressure on their left side; consistent use of right-sided attackers.
+  Risks: easy for the opposition to shift cover; strong defenders on that flank can stop it.
+ BOTH FLANKS
+  In-game: Progress play through both flanks. / Players on both flanks position higher.
+  Strengths: stretches the backline; steady delivery to wide areas for crosses/dribbling.
+  Risks: reduces variety, easier to read; frustrating if their wide coverage is good.
+
+--- SHOTS FROM DISTANCE ---
+ DISCOURAGE
+  In-game: Have patience. / Wait for a higher quality chance.
+  Strengths: sustained pressure; better quality chances.
+  Risks: needs ability to break blocks inside the box; lets opponents sit deep.
+ BALANCED
+  In-game: A balanced shooting strategy. / No strong preference.
+  Strengths: versatile; players use judgement.
+  Risks: fewer shots on goal than aggressive shooting; less consistent pressure.
+ ENCOURAGE
+  In-game: Shoot on sight. / Test the opposition goalkeeper.
+  Strengths: good in poor pitch/weather; forces blocks to step out.
+  Risks: stops sustained pressure; skips better passing options.
+
+--- SUPPORTING RUNS: OVERLAP --- (no in-game taglines shown)
+ BALANCED: neutral; players decide. Risk: no dedicated flank-penetration focus.
+ LEFT / RIGHT: wide attackers on that side hold the ball and wait for a teammate to run outside them.
+  Strength: forces a 2v1 against the opposing full-back.
+  Risk: the overlapping run can come from the ball-carrier's blind spot.
+ BOTH FLANKS: same on both wings.
+  Strength: overloads against full-backs on both sides.
+  Risk: the supporting run often happens outside the carrier's view.
+
+--- SUPPORTING RUNS: UNDERLAP --- (no in-game taglines shown)
+ BALANCED: no specific underlap direction. Risk: no distinct movement pattern.
+ LEFT / RIGHT: wide player holds the ball while a central teammate runs inside him.
+  Strength: exploits the full-back's blind spot via the half-space.
+  Risk: the timing and accuracy of the threaded pass are demanding.
+ BOTH FLANKS: same on both sides.
+  Strength: half-space attacks against both full-backs.
+  Risk: same difficult timing/precision.
+
+--- TEMPO ---
+ MUCH LOWER
+  In-game: Much more patient. / Take much more time on the ball.
+  Strengths: best retention; fewer forced or sloppy passes.
+  Risks: opponent gets time to set shape; hesitation can get you caught.
+ LOWER
+  In-game: More patient. / Take more time on the ball.
+  Strengths: better circulation; fewer hasty errors.
+  Risks: opponent organises; players may hold the ball too long.
+ STANDARD
+  In-game: A balanced speed of play. / According to the current Mentality.
+  Strengths: adaptable transition speed; balance of aggression and caution.
+  Risks: lacks extreme retention or rapid transitions.
+ HIGHER
+  In-game: More urgent. / Take less time on the ball.
+  Strengths: opponents struggle to reorganise; less over-carrying.
+  Risks: loses possession control; more errant passes.
+ MUCH HIGHER
+  In-game: Much more urgent. / Take much less time on the ball.
+  Strengths: stops the opponent settling into shape; fewer players caught in possession.
+  Risks: far less possession; many turnovers from high pass velocity.
+
+--- TIME WASTING ---
+ LESS OFTEN
+  In-game: Minimal time wasting. / Maximise in-play time.
+  Strengths: more effective match time to score; denies the opponent breaks to regroup.
+  Risks: gives the opposition windows to organise; no rhythm-breaking delays.
+ STANDARD
+  In-game: Time waste where appropriate. / According to the current mentality.
+  Strengths: burns time when protecting a lead; balanced game management.
+  Risks: not as aggressive as dedicated time-wasting; may not sustain pressure like a high-tempo plan.
+ MORE OFTEN
+  In-game: Time waste as much as possible. / Minimise in-play time.
+  Strengths: disrupts the opponent's rhythm; cuts their attacking time.
+  Risks: more bookings; less time for you to score.
+
+
+================================================================================
+SECTION 3 - TEAM INSTRUCTIONS: OUT OF POSSESSION (8)
+================================================================================
+
+--- CROSS ENGAGEMENT ---
+ STOP CROSSES
+  In-game: Engage wide players. / Stop the cross at source.
+  Strengths: fewer dangerous deliveries; less time and room for wide attackers.
+  Risks: weakness in half-spaces and centre; defenders pulled out of shape.
+ BALANCED
+  In-game: A balanced defensive strategy.
+  Strengths: adaptable; protects both centre and wide zones.
+  Risks: concedes more crossing chances than high engagement; less central reinforcement than a low block.
+ INVITE CROSSES
+  In-game: Protect central areas. / Allow the cross to come in.
+  Does: narrow shape that funnels play wide.
+  Strengths: congests the centre; excellent if centre-backs dominate in the air.
+  Risks: wingers/full-backs get time to cross; more balls into the box.
+
+--- DEFENSIVE LINE ---
+ MUCH LOWER
+  In-game: Much deeper defensive line. / Leave much less space behind the defence.
+  Strengths: resists through balls; less pressure on the keeper behind the line.
+  Risks: opposition controls the space between midfield and defence; more long shots from the box edge.
+ LOWER
+  In-game: Deeper defensive line. / Leave less space behind the defence.
+  Strengths: neutralises fast vertical transitions; shields the keeper.
+  Risks: more freedom in intermediate areas and around the box.
+ STANDARD
+  In-game: Balanced defensive line height. / According to the current mentality.
+  Strengths: versatile engagement height.
+  Risks: weaker versus long balls than deeper lines; not compact enough to suffocate the centre circle.
+ HIGHER
+  In-game: Higher Defensive line. / Reduce the space in front of the defence.
+  Strengths: narrows gaps between lines; offside trap more effective.
+  Risks: exposed to direct vertical passes; needs a proactive sweeper-keeper.
+ MUCH HIGHER
+  In-game: Much higher defensive line. / Compact the space in front of the defence.
+  Strengths: best compactness; maximum offside chances.
+  Risks: high exposure to fast through balls; demands an alert keeper sweeping.
+
+--- DEFENSIVE LINE BEHAVIOUR --- (user-pasted)
+ STEP UP MORE
+  In-game: Hold as high a line as possible.
+  Strengths: cuts the opposition's space during build-up.
+  Risks: more exposed to direct through balls over the top.
+ BALANCED
+  In-game: No specific instruction.
+  Strengths: defenders judge when to push up or drop.
+  Risks: forgoes the benefits of a fixed approach.
+ DROP OFF MORE
+  In-game: Be wary of the ball in behind.
+  Strengths: safer against rapid transitions and balls behind.
+  Risks: gives the opponent far more space in the middle third.
+
+--- DEFENSIVE TRANSITION ---
+ REGROUP
+  In-game: Fall back into shape as soon as possession is lost. / Slow down the ball-carrier.
+  Strengths: quickly reorganised block; lower counter-attack risk.
+  Risks: less chance of instant ball recovery; opponent gets time and space.
+ STANDARD
+  In-game: Balanced transition strategy. / According to the current Mentality.
+  Strengths: flexible; balances recovery and structure.
+  Risks: no specialist edge.
+ COUNTER-PRESS
+  In-game: Disrupt as soon as possession is lost. / Win the ball back quickly.
+  Strengths: strong chance of winning it straight back high up; keeps intensity on the opponent.
+  Risks: backline exposed if the first press is bypassed; needs players close to the ball when it is lost.
+
+--- LINE OF ENGAGEMENT ---
+ LOW BLOCK
+  In-game: Begin engaging opposition during their final third phase.
+  Strengths: consistent defensive shape; fewer gaps in the final third.
+  Risks: opponent controls possession; long distance for counters.
+ MID BLOCK
+  In-game: Begin engaging opposition during their progression phase.
+  Strengths: tight midfield; flexible baseline between high press and containment.
+  Risks: opposing defenders get time to carry the ball; fewer high turnovers.
+ HIGH PRESS
+  In-game: Begin engaging opposition during their build-up phase.
+  Strengths: turnovers in dangerous areas; forces long balls and rushed clearances.
+  Risks: open to quick counters if the press is bypassed; vulnerable to long balls over the line.
+
+--- PRESSING TRAP ---
+ TRAP INSIDE
+  In-game: Deny access to wide areas. / Win the ball in central areas.
+  Does: baits the opponent into the middle, then presses.
+  Strengths: immediate central transitions; good against teams weak in midfield technique.
+  Risks: stretched block with space between lines; central penetration if the press is bypassed.
+ BALANCED
+  In-game: A balanced pressing strategy.
+  Strengths: adaptable; covers both flanks and centre.
+  Risks: no specific disruption of particular set-ups.
+ TRAP OUTSIDE
+  In-game: Deny access to central areas. / Win the ball in wide areas.
+  Does: pushes the opponent wide and isolates them at the touchline.
+  Strengths: touchline acts as an extra defender; compact centre stops through balls.
+  Risks: turnovers happen in less useful counter-attacking spots; exposed to diagonals and switches of play.
+
+--- SHORT GOALKEEPER DISTRIBUTION --- (user-pasted)
+ NO
+  In-game: Revert to line of engagement. / Let their goalkeeper have the ball.
+  Does: concede space and hold a deeper shape until the ball is in play.
+  Strengths: less exposure to direct vertical transitions.
+  Risks: makes the opponent's build-up from the back cleaner.
+ YES
+  In-game: Disrupt the opposition build-up. / Force them to go long.
+  Does: attackers high-press the opposing keeper.
+  Strengths: disrupts their build-up; forces risky passes or long clearances.
+  Risks: exposed to fast through balls that bypass the press.
+
+--- TRIGGER PRESS ---
+ MUCH LESS OFTEN
+  In-game: Stay in shape much more. / Be much more passive.
+  Strengths: keeps formation; no gaps for the opponent to exploit.
+  Risks: opponent gets lots of time and space; very few turnovers/errors forced.
+ LESS OFTEN
+  In-game: Stay in shape more. / Be more passive.
+  Does: presses only when a clear opportunity appears.
+  Strengths: disciplined shape; fewer players leaving zones in transition.
+  Risks: opponent dictates comfortably; fewer mistakes induced.
+ STANDARD
+  In-game: Balanced pressing strategy. / According to the current Mentality.
+  Strengths: adaptive; balance of security and pressure.
+  Risks: lacks the defensive stability of lower settings; less disruption than aggressive pressing.
+ MORE OFTEN
+  In-game: Engage more. / Be more proactive.
+  Strengths: more opponent errors; less time for them to organise.
+  Risks: defensive gaps from aggressive tracking; higher physical demand.
+ MUCH MORE OFTEN
+  In-game: Engage the opponent much more. / Be much more proactive.
+  Strengths: maximum chance of forcing mistakes; severely limits their decision time.
+  Risks: defensive line easily pulled out of position; extreme physical demand all match.
+
+
+================================================================================
+SECTION 4 - PLAYER INSTRUCTIONS
+================================================================================
+Group names marked (inferred) were not in the source paste.
+"Standard" = decided by role, tactical framework and player.
+
+------------------------ IN POSSESSION --------------------------------------
+
+[Horizontal Positioning (inferred)]
+ STAY WIDER - "Position closer to the sidelines."
+  + creates space by stretching the defence; quick cross-field switches
+  - isolated from teammates in build-up; fewer central passing options
+ SIT NARROWER - "Position closer to the centre."
+  + short combinations and retention; available for central play
+  - central traffic; limited use of wide space and switches
+ MOVE INTO CHANNELS - "Make runs between opposition CB and FB."
+  + support in lateral zones; penetrates the defensive line
+  - fewer stationary playmaking touches; high physical demand
+ STANDARD - set by role and team shape.
+  + fits team build-up; - may miss match-specific exploitation
+
+[Cross Delivery Point (inferred)]
+ BYLINE - drive to the byline before crossing.
+  + crosses from more dangerous spots; - fewer crosses in total
+ STANDARD - set by team possession approach and player tendencies.
+ CROSS FROM DEEP - cross as soon as space appears.
+  + more balls into the box; - delivered from poorer distances
+
+[Crossing Target (inferred)]
+ STANDARD - players choose the delivery zone.
+ TARGET FORWARD - aim crosses at the designated target forward.
+  + exploits aerial superiority; - depends on him winning duels
+ NEAR POST - + shortens defensive reaction window; - lead defender may intercept
+ CENTRE - + biggest target area, forgiving margin; - keeper more likely to claim
+ FAR POST - lofted or driven to the back stick.
+  + hits where lines are less compact; - long flight gives the defence time to react
+
+[Dribble Direction (inferred)]
+ STANDARD - player's natural foot and tendencies decide.
+ CUT INSIDE WITH BALL - move into central channels on receiving.
+  + most vertical route; better link-up with central teammates
+  - runs into heavy traffic; fewer runs behind the line
+ RUN WIDE WITH BALL - progress down the flank.
+  + stretches the defensive shape, opens wide gaps; uses open channels
+  - further from central focal points; more isolation near the touchline
+
+[Dribbling]
+ DRIBBLE LESS - quick passing and link-up instead.
+  + retention and stability; frequent distribution
+  - needs complex passing lanes; may waste creative wingers/dribblers
+ STANDARD - governed by player profile, role and identity.
+  + player autonomy; - may be suboptimal vs a set plan
+ DRIBBLE MORE - challenge and beat opponents directly.
+  + disrupts structure; maximises 1v1 players
+  - more possession lost; dribbling into crowded areas with no exit
+
+[Forward Runs]  (inferred group name; NOTE: in-game this group's "Make More Runs"
+ option is displayed as "Get Further Forward" when locked by a role - confirmed 13/12/2026)
+ MAKE MORE RUNS - frequent forward movements.
+  + breaks low blocks; more vertical lanes
+  - vulnerable in transition; can pull players out of build-up structure
+ STANDARD - role-driven movement.
+  + balance of penetration and discipline; - no tailored exploitation
+ MAKE FEWER RUNS - stays at station.
+  + more stability against counters; supports patient short build-up
+  - limited off-ball penetration; others must supply the runs
+
+[Freedom of Movement]   (confirmed name)
+ NOTE: "Follow Tactical Position" is what the role table calls "Hold Position" for
+ many roles, and it is locked on the plain DM (confirmed in-game 13/12/2026).
+ FOLLOW TACTICAL POSITION - holds assigned area in the attacking shape.
+  + consistent balance in build-up; adheres to role
+  - limits creativity; patterns easier to anticipate
+ ROAM FROM POSITION - may leave position to exploit empty zones.
+  + creative liberty; hard-to-track movement
+  - disrupts attacking organisation; less structure and control
+
+[Hold Up Ball (inferred)]
+ YES - shield the ball, back to goal, delay distribution so teammates can join.
+  + connects build-up; secondary attackers add depth
+  - exposed to physical challenges from behind; slows transitions
+ NO - released from holding; moves and receives to suit his own pattern.
+  + higher tempo; shorter window for defenders to organise
+  - less time for teammates to get forward; less security under contest
+
+[Passing Risk (inferred)]
+ TAKE FEWER RISKS - high-percentage, conservative passes.
+  + sustains pressure through retention; feeds playmakers
+  - fewer instant chances; limited progression into the final third
+ STANDARD - set by team philosophy, role and attributes.
+  + balance of retention and progression; - no situational focus
+ TAKE MORE RISKS - vertical deliveries and incisive through balls.
+  + uses passing range and vision; better at bypassing low blocks
+  - more possession lost; less disciplined attacking
+
+[Shooting Frequency (inferred)]
+ SHOOT LESS OFTEN - only strike on a high-probability lane.
+  + steady pressure; higher-quality chances
+  - needs superior technical efficiency; wastes long-range shooters
+ STANDARD - shot selection by attributes and approach.
+  + balance of speculative shots and better passing options
+  - no bespoke maximisation
+ SHOOT MORE OFTEN - take half-chances immediately.
+  + more opportunist goals; tests keepers in tough conditions
+  - lower-quality shots from outside the main scoring zone; skips teammates in better spots
+
+------------------------ OUT OF POSSESSION ----------------------------------
+
+[Marking Tightness (inferred)]
+ MARK TIGHTER - stay close to the direct opponent.
+  + more intense pressure; physical presence in duels
+  - pulled out of the defensive structure; beaten by agile/fast attackers
+ STANDARD - distance set by the defensive strategy, role and instincts.
+  + measured and well-rounded; player picks the right distance
+  - may concede space to playmakers; does not exploit individual physical attributes
+
+[Marking Assignment (inferred)]
+ STANDARD - marks according to the team's defensive framework.
+  + keeps collective shape; flexible assignments from live scenarios
+  - may lack focus on specific threats
+ MARK POSITION - shadow whoever occupies a chosen role (open play only, not set pieces).
+  + guaranteed coverage of an area; stifles a key attacking role
+  - may be lured out of his zone; can be exploited by fluid, high-mobility systems
+ MARK SPECIFIC - tight-mark one chosen opponent all match (open play only).
+  + persistent man-marking; isolates a key playmaker
+  - pulled out of structure; useless if the target keeps swapping positions
+
+[Trigger Press (player level)]
+ LESS OFTEN - holds shape rather than challenging.
+  + discipline and solidity; less fatigue
+  - gives the opponent time and space; fewer forced turnovers
+ STANDARD - judgement, role and team philosophy.
+  + stays aligned with the team set-up; - lacks fine-tuning for high-intensity needs
+ MORE OFTEN - proactive high press.
+  + heavy pressure on the ball-carrier; more errors and turnovers
+  - defensive gaps if pulled out; higher cardiovascular demand
+
+[Tackling (inferred)]
+ EASE OFF TACKLES - positioning over challenges; stay goal-side and shepherd.
+  + keeps shape; fewer fouls and set pieces conceded
+  - more time/space for opponents; less chance to break momentum in the defensive third
+ STANDARD - team philosophy, role and attributes decide.
+  + aligned with team structure; flexible
+  - may lack the intensity to counter certain styles
+ TACKLE HARDER - aggressive physical challenge when the opponent receives.
+  + disrupts rhythm and forces errors; wins the ball early
+  - gaps when players lunge; more cards and free kicks
+
+FORMERLY "INSTRUCTIONS REFERENCED BY ROLES BUT NOT IN THE LIST ABOVE" - RESOLVED:
+ Get Further Forward  = Forward Runs: Make More Runs (in-game label; not separate)
+ Hold Position        = Freedom of Movement: Follow Tactical Position (in-game)
+ Defend Channels      = does not exist in-game (removed 13/12/2026)
+
+
+================================================================================
+SECTION 5 - POSITIONS AND ROLES
+================================================================================
+Format:
+ ROLE - Tags: [role tags] - Locked: [instructions fixed by the role]
+  Key attributes: ...
+  Summary.
+Goalkeeper roles: see the GK section (added later in this file).
+
+------------------------------------------------------------------------------
+ST - STRIKER
+------------------------------------------------------------------------------
+In Possession
+ CENTRE FORWARD - Tags: Goal Threat
+  Key: Finishing, Heading, Off The Ball, First Touch, Technique, Acceleration, Strength, Composure
+  Traditional focal point; leads the build-up and is the main finisher.
+ CHANNEL FORWARD - Tags: Runs Into Channels, Goal Threat - Locked: Move Into Channels
+  Key: Dribbling, Finishing, Off The Ball, First Touch, Technique, Work Rate, Acceleration, Composure
+  Industrious; drifts wide between full-back and centre-back as a through-ball and transition target.
+ DEEP-LYING FORWARD - Tags: Drops Off Into Space, Links Play - Locked: Hold Up Ball
+  Key: Finishing, Off The Ball, First Touch, Technique, Strength, Composure
+  Drops between lines to receive, then recycles, switches or plays through balls to a partner.
+ FALSE NINE - Tags: Moves Back to AMC, Links Play - Locked: Roam From Position
+  Key: Dribbling, Off The Ball, Passing, Vision, Decisions, First Touch, Technique, Teamwork
+  Drops into pockets between defence and midfield as a creative engine (like an Advanced Playmaker).
+ POACHER - Tags: Plays on Last Line, Goal Threat - Locked: Hold Position
+  Key: Finishing, Heading, Off The Ball, Anticipation, Acceleration, Composure, Concentration
+  Pins the defensive line, runs in behind, takes goal chances.
+ TARGET FORWARD - Tags: Plays on Last Line, Links Play - Locked: Hold Position
+  Key: Finishing, Heading, Off The Ball, Strength, Jumping Reach, Balance, Bravery, Aggression
+  Physical, aerial focal point; wins long balls, knocks down, flicks on and holds up.
+Out of Possession
+ CENTRAL OUTLET CENTRE FORWARD - Tags: Stays High, Counter-Attacks
+  Key: Off The Ball, Anticipation, Decisions, Teamwork, Balance, Concentration
+  Stays advanced instead of tracking; pivot for counter-attacks.
+ CENTRE FORWARD - (no tags)
+  Key: Anticipation, Decisions, Work Rate
+  Starts the high press on the backline and blocks central vertical lanes.
+ SPLITTING OUTLET CENTRE FORWARD - Tags: Stays High, Counter-Attacks
+  Key: Off The Ball, Anticipation, Decisions, Teamwork, Pace, Concentration
+  Minimal middle-third defending; stays high to threaten counters.
+ TRACKING CENTRE FORWARD - Tags: Tracks Back, Supports Defence
+  Key: Anticipation, Decisions, Teamwork, Work Rate, Stamina, Aggression
+  Drops into a deeper block to cover the midfield line.
+
+------------------------------------------------------------------------------
+AM(L/R) - WIDE ATTACKING MIDFIELDER
+------------------------------------------------------------------------------
+In Possession
+ INSIDE FORWARD - Tags: Moves Inside, Goal Threat - Locked: Get Further Forward
+  Key: Dribbling, Off The Ball, Anticipation, First Touch, Technique, Acceleration, Agility, Composure
+  Moves from the touchline into half-spaces; leaves room for overlapping full-backs and attacks the central channels.
+ INSIDE WINGER - Tags: Moves Inside, Creative Threat
+  Key: Dribbling, First Touch, Technique, Teamwork, Acceleration, Agility, Composure
+  Cuts into half-spaces to influence play from the centre; creates width for overlapping defenders.
+ PLAYMAKING WINGER - Tags: Moves Inside, Expressive - Locked: Take More Risks
+  Key: Crossing, Dribbling, Off The Ball, Passing, Vision, Decisions, First Touch, Technique
+  Starts wide, then cuts inside to be a primary playmaker threading incisive passes.
+ WIDE FORWARD - Tags: Stays Wide, Goal Threat - Locked: Get Further Forward
+  Key: Dribbling, Off The Ball, Anticipation, First Touch, Technique, Acceleration, Pace, Agility
+  Provides width like a winger but as a more advanced attacking threat.
+ WINGER - Tags: Stays Wide, Creative Threat
+  Key: Crossing, Dribbling, Technique, Teamwork, Acceleration, Pace, Agility
+  Hugs the touchline to stretch the block; delivers crosses and penetrative passes.
+Out of Possession
+ INSIDE OUTLET WINGER - Tags: Stays High, Counter-Attacks
+  Key: Off The Ball, Anticipation, Decisions, Teamwork, Balance, Concentration
+  Minimal tracking, does not support the overlapping full-back; poised for counters.
+ TRACKING WINGER - Tags: Tracks Back, Supports Defence
+  Key: Anticipation, Decisions, Teamwork, Work Rate, Acceleration, Stamina, Aggression
+  Tracks full-backs/wingers; can tuck in to form a back five.
+ WIDE OUTLET WINGER - Tags: Stays High, Counter-Attacks
+  Key: Off The Ball, Anticipation, Decisions, Teamwork, Pace, Concentration
+  Stays high rather than helping the full-back; constant counter threat.
+ WINGER - (no tags)
+  Key: Anticipation, Decisions, Teamwork, Work Rate, Acceleration
+  Guards the flank; switches between high pressing and retreating to support the wide defender behind.
+
+------------------------------------------------------------------------------
+AM(C) - ATTACKING MIDFIELDER
+------------------------------------------------------------------------------
+In Possession
+ ADVANCED PLAYMAKER - Tags: Finds Space Between Lines, Expressive - Locked: Take More Risks
+  Key: Off The Ball, Passing, Vision, Decisions, First Touch, Technique, Teamwork, Composure
+  Main creative engine in half-spaces between defence and midfield.
+ ATTACKING MIDFIELDER - Tags: Finds Space Between Lines, Goal Threat
+  Key: Long Shots, Off The Ball, Passing, First Touch, Technique, Flair, Composure
+  Offensive playmaker receiving progressive passes in the channels and creating chances.
+ CHANNEL MIDFIELDER - Tags: Runs Into Channels, Creative Threat - Locked: Move Into Channels
+  Key: Crossing, Off The Ball, Passing, First Touch, Technique, Work Rate, Acceleration, Composure
+  Drifts into lateral zones to support wide forwards.
+ FREE ROLE - Tags: Expressive, Creative Threat - Locked: Dribble More Often, Take More Risks
+  Key: Dribbling, Long Shots, Off The Ball, Passing, Vision, First Touch, Technique, Flair
+  Full tactical autonomy; roams the final third with a high-risk approach.
+ SECOND STRIKER - Tags: Moves Up to ST, Goal Threat - Locked: Get Further Forward
+  Key: Finishing, Off The Ball, Anticipation, First Touch, Acceleration, Composure
+  Core offensive focal point positioned to score.
+Out of Possession
+ ATTACKING MIDFIELDER - (no tags)
+  Locks: NONE (verified in-game 13/12/2026)
+  Key: Anticipation, Decisions, Work Rate
+  Protects central corridors; disrupts lanes and limits the opposition's deep midfield anchors.
+ CENTRAL OUTLET ATTACKING MIDFIELDER - Tags: Stays High, Counter-Attacks
+  Key: Off The Ball, Anticipation, Decisions, Teamwork, Balance, Concentration
+  Stays advanced as an offensive pivot for counters.
+ SPLITTING OUTLET ATTACKING MIDFIELDER - Tags: Stays High, Counter-Attacks
+  Key: Off The Ball, Anticipation, Decisions, Teamwork, Pace, Concentration
+  Prioritises verticality over tracking; constant outlet.
+ TRACKING ATTACKING MIDFIELDER - Tags: Tracks Back, Supports Defence
+  Key: Anticipation, Decisions, Teamwork, Work Rate, Stamina, Aggression
+  Retreats into a deeper block to close gaps behind the midfield line.
+
+------------------------------------------------------------------------------
+M(L/R) - WIDE MIDFIELDER
+------------------------------------------------------------------------------
+In Possession
+ INSIDE WINGER - Tags: Moves Inside, Creative Threat
+  Key: Dribbling, First Touch, Technique, Teamwork, Acceleration, Agility, Composure
+  (same description as under AM(L/R))
+ PLAYMAKING WINGER - Tags: Moves Inside, Expressive - Locked: Take More Risks
+  Key: Crossing, Dribbling, Off The Ball, Passing, Vision, Decisions, First Touch, Technique
+  (same description as under AM(L/R))
+ WIDE MIDFIELDER - Tags: Holds Position, Stays Wide
+  Key: Crossing, Passing, Decisions, Technique, Teamwork, Work Rate, Stamina, Pace
+  Supports from deeper than a winger; relies on technical passing and crossing, not dribbling or speed.
+ WINGER - Tags: Stays Wide, Creative Threat
+  Key: Crossing, Dribbling, Technique, Teamwork, Acceleration, Pace, Agility
+  (same description as under AM(L/R))
+Out of Possession
+ TRACKING WIDE MIDFIELDER - Tags: Tracks Back, Supports Defence
+  Key: Anticipation, Decisions, Teamwork, Work Rate, Acceleration, Stamina, Aggression
+  Drops deep to help the defensive line; often tucks in as an auxiliary defender.
+ WIDE MIDFIELDER - (no tags)
+  Locks: NONE (verified in-game 13/12/2026)
+  Key: Decisions, Teamwork, Work Rate, Acceleration
+  Balances neutralising flank threats with being placed for counters.
+ WIDE OUTLET WIDE MIDFIELDER - Tags: Stays High, Counter-Attacks
+  Key: Off The Ball, Anticipation, Decisions, Teamwork, Pace, Concentration
+  Stays up the pitch instead of supporting the full-back; counter outlet.
+
+------------------------------------------------------------------------------
+M(C) - CENTRAL MIDFIELDER
+------------------------------------------------------------------------------
+In Possession
+ ADVANCED PLAYMAKER - Tags: Finds Space Between Lines, Expressive - Locked: Take More Risks
+  Key: Off The Ball, Passing, Vision, Decisions, First Touch, Technique, Teamwork, Composure
+ ATTACKING MIDFIELDER - Tags: Finds Space Between Lines, Goal Threat
+  Key: Long Shots, Off The Ball, Passing, First Touch, Technique, Flair, Composure
+ CHANNEL MIDFIELDER - Tags: Runs Into Channels, Creative Threat - Locked: Move Into Channels
+  Key: Crossing, Off The Ball, Passing, First Touch, Technique, Work Rate, Acceleration, Composure
+ CENTRAL MIDFIELDER - (no tags)
+  Key: Passing, Tackling, Decisions, First Touch, Teamwork
+  Multi-functional link between defence and attack; needs tactical intelligence and technical reliability.
+ MIDFIELD PLAYMAKER - Tags: Expressive, Creative Threat - Locked: Take More Risks
+  Key: Off The Ball, Passing, Vision, Decisions, First Touch, Technique, Teamwork, Composure
+  Engine of the middle third; progressive passing and final-third through balls.
+ WIDE CENTRAL MIDFIELDER - Tags: Drifts Wide - Locked: Stay Wider
+  Key: Passing, Tackling, Decisions, First Touch, Teamwork
+  Used in a midfield pair or three; keeps connection between defence and attack with a flexible, high-energy presence.
+Out of Possession
+ CENTRAL MIDFIELDER - (no tags)
+  Key: Tackling, Decisions, Teamwork, Work Rate
+  Central anchor; supports the high press and patrols the centre to intercept.
+ PRESSING CENTRAL MIDFIELDER - Tags: Moves Up, Assertive - Locked: Trigger Press More Often
+  Key: Tackling, Anticipation, Decisions, Teamwork, Work Rate, Stamina, Aggression
+  Primary disruptor; leaves his zone to press and force errors high up.
+ SCREENING CENTRAL MIDFIELDER - Tags: Holds Position, Cautious - Locked: Trigger Press Less Often
+  Key: Marking, Tackling, Decisions, Positioning, Concentration
+  Holding anchor; disciplined central station, intercepts and denies lanes.
+ WIDE COVERING CENTRAL MIDFIELDER - Tags: Covers Flanks - Locked: (none listed in-game;
+   channel-covering is intrinsic role behaviour - "Defend Channels" is not a real PI)
+  Key: Marking, Tackling, Decisions, Teamwork, Work Rate, Stamina, Agility
+  Shifts wide to support wing-backs and shield the flanks.
+
+------------------------------------------------------------------------------
+WB - WING-BACK
+------------------------------------------------------------------------------
+In Possession
+ Advanced Wing-Back - Tags: Gets Further Forward, Stays Wide
+  Locked: same three as Wing Back - Forward Runs = Make More Runs, Hold Up Ball = No,
+   Freedom of Movement = Follow Tactical Position (assumed identical; WB verified 13/12/2026)
+  Key: Crossing, Dribbling, Off The Ball, Technique, Teamwork, Work Rate, Acceleration, Stamina
+  More adventurous than the standard wing-back; provides width high in the final third.
+ INSIDE WING-BACK - Tags: Holds Position, Moves Inside to DM
+  Key: Passing, Tackling, Anticipation, Decisions, Positioning, Teamwork, Acceleration, Composure
+  Drifts inside to strengthen the midfield and cover counters.
+ PLAYMAKING WING-BACK - Tags: Moves Inside to DM, Expressive - Locked: Roam From Position
+  Key: Passing, Tackling, Vision, Decisions, First Touch, Technique, Teamwork, Acceleration
+  Like an inverted wing-back; steps into central channels as a pivot for progression and protects against central transitions.
+ Wing Back - Tags: Gets Further Forward, Stays Wide
+  Locked (verified in-game 13/12/2026) - THREE locks:
+   * Forward Runs = Make More Runs  (displayed in-game as "Get Further Forward")
+   * Hold Up Ball = No
+   * Freedom of Movement = Follow Tactical Position
+  Key: Crossing, Marking, Tackling, Teamwork, Work Rate, Acceleration, Stamina, Pace
+  Hybrid of defending and advanced attacking; main source of width.
+Out of Possession
+ FULL BACK - (no tags)
+  Locks: NONE (verified in-game 13/12/2026)
+  Key: Marking, Tackling, Anticipation, Positioning, Teamwork, Acceleration
+  Secures the flank and the integrity of the defensive shape.
+ HOLDING FULL-BACK - Tags: Holds Position, Cautious - Locked: Trigger Press Less Often
+  Key: Marking, Tackling, Anticipation, Decisions, Positioning, Acceleration, Concentration
+  Anchors a deep line to stop counters while the team attacks.
+ PRESSING FULL-BACK - Tags: Moves Up, Assertive - Locked: Trigger Press More Often
+  Key: Marking, Tackling, Anticipation, Positioning, Teamwork, Work Rate, Acceleration, Aggression
+  Pushes high up the flank to challenge wingers and sustain an intense press.
+
+------------------------------------------------------------------------------
+DM - DEFENSIVE MIDFIELDER
+------------------------------------------------------------------------------
+In Possession
+ BOX-TO-BOX MIDFIELDER - Tags: Moves Up to AMC, Goal Threat
+  Key: Off The Ball, Passing, Tackling, Teamwork, Work Rate, Stamina
+  Highly mobile; moves between defending and arriving in the final third.
+ BOX-TO-BOX PLAYMAKER - Tags: Moves Up to AMC, Creative Threat
+  Key: Off The Ball, Passing, Vision, Decisions, First Touch, Technique, Teamwork, Work Rate
+  Dual-threat playmaker; builds from deep and influences the final third.
+ DEEP-LYING PLAYMAKER - Tags: Holds Position, Expressive - Locked: Take More Risks
+  Key: Passing, Vision, Decisions, First Touch, Technique, Teamwork, Composure
+  Sits between backline and engine room; precise expansive passes to advanced teammates.
+ DEFENSIVE MIDFIELDER - Tags: Holds Position, Careful
+  Locked (verified in-game 13/12/2026): Follow Tactical Position (Freedom of Movement),
+   Dribble Less Often, Make Fewer Runs
+  Key: Tackling, Anticipation, Positioning, Teamwork, Concentration
+  Shield for the backline; stability against counters.
+ HALF BACK - Tags: Moves Back to CB, Careful
+  Key: Heading, Marking, Tackling, Anticipation, Positioning, Teamwork, Strength, Jumping Reach
+  Drops into the back line as a third centre-back while supporting build-up.
+Out of Possession
+ DEFENSIVE MIDFIELDER - (no tags)
+  Locked (verified in-game 13/12/2026, same three as the IP entry): Follow Tactical
+   Position, Dribble Less Often, Make Fewer Runs
+  Key: Tackling, Anticipation, Decisions, Positioning, Teamwork, Work Rate
+  Defensive anchor between midfield and defence; intercepts attacks.
+ DROPPING DEFENSIVE MIDFIELDER - Tags: Moves Back to CB
+  Key: Marking, Tackling, Anticipation, Decisions, Positioning, Teamwork, Work Rate, Strength
+  Becomes a makeshift third centre-back when the team is compressed in its own third.
+ SCREENING DEFENSIVE MIDFIELDER - Tags: Holds Position, Cautious - Locked: Trigger Press Less Often
+  Key: Marking, Tackling, Anticipation, Decisions, Positioning, Concentration
+  Holding role shielding the centre-back pair and the area in front of them.
+ WIDE COVERING DEFENSIVE MIDFIELDER - Tags: Covers Flanks - Locked: (none listed in-game;
+   channel-covering is intrinsic role behaviour - "Defend Channels" is not a real PI)
+  Key: Marking, Tackling, Anticipation, Decisions, Positioning, Teamwork, Work Rate, Stamina
+  Leaves central zones to track attackers wide; stabilises against flank build-up.
+
+------------------------------------------------------------------------------
+D(L/R) - FULL-BACK
+------------------------------------------------------------------------------
+In Possession
+ FULL BACK - Tags: Holds Position, Stays Wide
+  Key: Marking, Tackling, Anticipation, Positioning, Teamwork, Acceleration, Concentration
+  Balances defending with pushing along the flank to add numbers in build-up.
+ INSIDE FULL-BACK - Tags: Holds Position, Moves Inside to CB
+  Key: Heading, Marking, Tackling, Anticipation, Positioning, Strength
+  Tucks in as a second central defender, forming a back three in build-up.
+ INSIDE WING-BACK - Tags: Holds Position, Moves Inside to DM
+  Key: Passing, Tackling, Anticipation, Decisions, Positioning, Teamwork, Acceleration, Composure
+  (same as under WB)
+ PLAYMAKING WING-BACK - Tags: Moves Inside to DM, Expressive - Locked: Roam From Position
+  Key: Passing, Tackling, Vision, Decisions, First Touch, Technique, Teamwork, Acceleration
+  (same as under WB)
+ Wing Back - Tags: Gets Further Forward, Stays Wide
+  Locked (verified in-game 13/12/2026) - THREE locks:
+   * Forward Runs = Make More Runs  (displayed in-game as "Get Further Forward")
+   * Hold Up Ball = No
+   * Freedom of Movement = Follow Tactical Position
+  Key: Crossing, Marking, Tackling, Teamwork, Work Rate, Acceleration, Stamina, Pace
+  (same as under WB)
+Out of Possession
+ FULL BACK - (no tags)
+  Locks: NONE (verified in-game 13/12/2026)
+  Key: Marking, Tackling, Anticipation, Positioning, Teamwork, Acceleration
+ HOLDING FULL-BACK - Tags: Holds Position, Cautious - Locked: Trigger Press Less Often
+  Key: Marking, Tackling, Anticipation, Decisions, Positioning, Acceleration, Concentration
+ PRESSING FULL-BACK - Tags: Moves Up, Assertive - Locked: Trigger Press More Often
+  Key: Marking, Tackling, Anticipation, Positioning, Teamwork, Work Rate, Acceleration, Aggression
+ (OOP descriptions same as under WB)
+
+------------------------------------------------------------------------------
+D(C) - CENTRE-BACK
+------------------------------------------------------------------------------
+In Possession
+ ADVANCED CENTRE-BACK - Tags: Moves up to DM, Expressive
+  Key: Heading, Marking, Passing, Tackling, Anticipation, Decisions, Positioning, Technique
+  Anchors the line while stepping up to be ready for the OOP shape and to stop counters.
+ BALL-PLAYING CENTRE-BACK - Tags: Expressive, Holds Position - Locked: Hold Position, Take More Risks
+  Key: Heading, Marking, Passing, Tackling, Anticipation, Positioning, Strength, Jumping Reach
+  Defensive anchor who also starts attacks with vertical, line-splitting passes.
+ CENTRE-BACK - Tags: Holds Position - Locked: Hold Position
+  Key: Heading, Marking, Tackling, Anticipation, Positioning, Strength, Jumping Reach
+  Stays anchored to intercept transitions and stop counters.
+ NO-NONSENSE CENTRE-BACK - Tags: Holds Position, Careful - Locked: Take Fewer Risks, Dribble Less Often, Hold Position
+  Key: Heading, Marking, Tackling, Anticipation, Positioning, Strength, Jumping Reach
+  Simple, reliable; avoids risky actions in build-up.
+Out of Possession
+ CENTRE-BACK - (no tags)
+  Key: Heading, Marking, Tackling, Anticipation, Positioning, Strength, Jumping Reach
+  Breaks up attacks and clears danger in the box.
+ COVERING CENTRE-BACK - Tags: Holds Position, Cautious - Locked: Trigger Press Less Often
+  Key: Heading, Marking, Tackling, Anticipation, Decisions, Positioning, Strength, Pace
+  Deeper, measured stance; reacts to forward runs.
+ STOPPING CENTRE-BACK - Tags: Steps Out, Assertive - Locked: Trigger Press More Often, Make Fewer Runs
+  Key: Heading, Marking, Tackling, Anticipation, Positioning, Strength, Jumping Reach, Bravery
+  Steps out of the line to confront forwards early with physical dominance.
+
+------------------------------------------------------------------------------
+GK - GOAL-KEEPER
+------------------------------------------------------------------------------
+in possession
+Ball-Playing Goalkeeper
+Expressive
+Roaming
+Role Description
+This keeper functions as a vital link in the team's build-up strategy, frequently advancing from the goal line to offer a passing outlet and dictate tempo from the back.
+Player Instructions
+Take More Risks
+Key Attributes
+Handling
+Aerial Reach
+Command Of Area
+Communication
+Kicking
+Positioning
+Reflexes
+Agility
+
+in possession
+Goalkeeper
+Role Description
+This role dictates how the player manages distribution when In Possession (IP), adapting their passing methodology to align with the overarching build-up strategy.
+Key Attributes
+Handling
+Aerial Reach
+Command Of Area
+Communication
+Positioning
+Reflexes
+Agility
+Concentration
+
+
+in possession
+No-Nonsense Goalkeeper
+Careful
+Holds Position
+Role Description
+This goalkeeper prioritizes defensive security by remaining deep near the goal line, minimizing technical risks when playing out from the back during the In Possession (IP) build-up phase.
+Player Instructions
+Take Fewer Risks
+Dribble less often.
+Key Attributes
+Handling
+Aerial Reach
+Command Of Area
+Communication
+Positioning
+Reflexes
+Agility
+Concentration
+
+
+out of possession
+Goalkeeper
+Role Description
+This role centers on securing the goal by neutralizing scoring attempts and intercepting crosses. Acting as the final Out of Possession (OOP) barrier, these players are vital for maintaining defensive stability and achieving clean sheets.
+Key Attributes
+Handling
+Aerial Reach
+Command Of Area
+Communication
+Positioning
+Reflexes
+Agility
+Concentration
+
+
+out of possession
+Line-Holding Keeper
+Stays on Line
+Reactive
+Role Description
+This Goalkeeper role focuses on anchoring the defensive area by remaining near the goal line, allowing outfield players to manage the high press and defensive transitions while the keeper prioritizes proximity to the net.
+Key Attributes
+Handling
+Aerial Reach
+Command Of Area
+Communication
+Positioning
+Reflexes
+Agility
+Concentration
+
+
+out of possession
+Sweeper Keeper
+Comes Off Line
+Proactive
+Role Description
+This role defines a front-foot shot-stopper who frequently vacates their position to disrupt enemy through-balls or aggressively challenge attackers during the OOP phase.
+Key Attributes
+Handling
+Aerial Reach
+Command Of Area
+Communication
+Anticipation
+Decisions
+One On Ones
+Reflexes
+
+
+
+
+
+
+================================================================================
+END OF FILE
+================================================================================

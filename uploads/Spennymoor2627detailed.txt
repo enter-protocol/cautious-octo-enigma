@@ -1,0 +1,1250 @@
+==============================================================================
+FM26 SQUAD LENS EXPORT - SPENNYMOOR TOWN
+==============================================================================
+Snapshot date : 2027-04-27
+Generated     : 2026-12-16
+Scope         : selected players
+Players       : 24
+Tactic        : Positive 4-1-1-4 DM WB Wide - Custom Gegenpress (positive)
+Picked XI     : Fred Heath, Kieran Coates, Ben Beals, Rollin Menayese, Deniche Hill, Mike Calveley, Archie Whitehall, Jerome Richards, Marshall Francis, Adriel Walker, Dan Savage
+Subs          : Lewis Pickering, Hayden Pickard, Finlay Wake, Aidon Shehu, Mackenzie Heaney, Max Howells, Arian Allen
+
+==============================================================================
+FRED HEATH  -  19 Y  -  ENGLAND
+==============================================================================
+Position      : GK
+Personality   : Determined
+This season   : 48 starts, 0 sub, 4320 min, 0 goals, 0 assists, avg rating 7.13
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   4.6    4.0
+Crossing                  1.0    5.8
+Dribbling                 2.0    6.9
+Finishing                 2.0    5.4
+First touch               2.6    7.5
+Free kick taking          5.0    4.0
+Heading                   0.2    5.9
+Long shots                3.0    4.3
+Long throws               1.0    3.2
+Marking                   3.0    5.4
+Passing                   8.2    7.5
+Penalty taking            2.0    3.2
+Tackling                  3.0    5.6
+Technique                 6.2    7.5
+  [Mental]
+Aggression               13.0   10.4
+Anticipation              6.4    6.6
+Bravery                   9.4    7.7
+Composure                 6.0    6.7
+Concentration            12.6    6.3
+Decisions                12.8    8.8
+Determination            18.0   11.1
+Flair                     3.0    7.9
+Leadership                2.2    7.0
+Off the ball              3.0    6.8
+Positioning               6.4    6.0
+Teamwork                  6.4    8.6
+Vision                    5.8    6.3
+Work rate                 5.4    9.2
+  [Physical]
+Acceleration              7.6   10.3
+Agility                  15.2    9.6
+Balance                   7.0    8.4
+Jumping reach            16.8    9.1
+Natural fitness          15.0   10.5
+Pace                      7.2   10.3
+Stamina                   3.6    7.6
+Strength                  8.4    5.7
+  [Goalkeeping]
+Aerial reach             17.2    2.9
+Command of area          11.6    2.6
+Communication             7.8    2.6
+Eccentricity              9.0    2.9
+Handling                  6.6    2.7
+Kicking                   5.0    2.4
+One on ones              11.8    2.6
+Punching                 10.0    2.8
+Reflexes                 12.4    2.7
+Rushing out              12.0    2.8
+Throwing                  7.0    2.4
+
+==============================================================================
+BEN BEALS  -  23 Y  -  ENGLAND
+==============================================================================
+Position      : DC
+Personality   : Resolute
+This season   : 40 starts, 1 sub, 3448 min, 2 goals, 0 assists, avg rating 7.20
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   0.8    4.0
+Crossing                  1.8    5.8
+Dribbling                 3.8    6.9
+Finishing                 0.8    5.4
+First touch               6.8    7.5
+Free kick taking          0.8    4.0
+Heading                  10.8    5.9
+Long shots                1.8    4.3
+Long throws               8.8    3.2
+Marking                  11.6    5.4
+Passing                   7.6    7.5
+Penalty taking            0.8    3.2
+Tackling                 11.0    5.6
+Technique                 6.8    7.5
+  [Mental]
+Aggression               10.0   10.4
+Anticipation             11.4    6.6
+Bravery                  10.4    7.7
+Composure                10.2    6.7
+Concentration            10.6    6.3
+Decisions                10.8    8.8
+Determination            15.0   11.1
+Flair                     1.0    7.9
+Leadership               15.6    7.0
+Off the ball             12.2    6.8
+Positioning              11.6    6.0
+Teamwork                 11.8    8.6
+Vision                    5.0    6.3
+Work rate                 6.8    9.2
+  [Physical]
+Acceleration              9.8   10.3
+Agility                   6.6    9.6
+Balance                  12.0    8.4
+Jumping reach            12.2    9.1
+Natural fitness          10.0   10.5
+Pace                      9.6   10.3
+Stamina                  10.2    7.6
+Strength                 11.8    5.7
+
+==============================================================================
+ROLLIN MENAYESE  -  29 Y  -  WALES
+==============================================================================
+Position      : DC
+Personality   : Balanced
+This season   : 48 starts, 1 sub, 3860 min, 1 goals, 1 assists, avg rating 7.07
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   0.8    4.0
+Crossing                  1.8    5.8
+Dribbling                 6.8    6.9
+Finishing                 4.2    5.4
+First touch               6.8    7.5
+Free kick taking          1.8    4.0
+Heading                  10.4    5.9
+Long shots                4.2    4.3
+Long throws               4.0    3.2
+Marking                  11.4    5.4
+Passing                   6.8    7.5
+Penalty taking            2.8    3.2
+Tackling                 10.4    5.6
+Technique                 6.8    7.5
+  [Mental]
+Aggression                9.0   10.4
+Anticipation             10.2    6.6
+Bravery                  10.0    7.7
+Composure                 8.0    6.7
+Concentration             8.6    6.3
+Decisions                 9.2    8.8
+Determination            11.0   11.1
+Flair                     4.2    7.9
+Leadership                7.2    7.0
+Off the ball              6.0    6.8
+Positioning              11.8    6.0
+Teamwork                 10.0    8.6
+Vision                    5.8    6.3
+Work rate                 9.8    9.2
+  [Physical]
+Acceleration              9.0   10.3
+Agility                   7.8    9.6
+Balance                   7.8    8.4
+Jumping reach            14.0    9.1
+Natural fitness          13.0   10.5
+Pace                     10.2   10.3
+Stamina                  11.0    7.6
+Strength                 13.2    5.7
+
+==============================================================================
+KIERAN COATES  -  25 Y  -  ENGLAND
+==============================================================================
+Position      : DR, WBR
+Personality   : Balanced
+This season   : 37 starts, 8 sub, 2948 min, 6 goals, 6 assists, avg rating 6.99
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   3.4    4.0
+Crossing                  8.8    5.8
+Dribbling                10.2    6.9
+Finishing                 3.8    5.4
+First touch               9.8    7.5
+Free kick taking          4.6    4.0
+Heading                   6.6    5.9
+Long shots                5.2    4.3
+Long throws              12.6    3.2
+Marking                   7.2    5.4
+Passing                   9.2    7.5
+Penalty taking            4.2    3.2
+Tackling                  8.0    5.6
+Technique                 9.6    7.5
+  [Mental]
+Aggression                9.0   10.4
+Anticipation              7.8    6.6
+Bravery                   8.0    7.7
+Composure                 7.2    6.7
+Concentration             6.8    6.3
+Decisions                 8.2    8.8
+Determination            13.0   11.1
+Flair                    10.0    7.9
+Leadership                3.8    7.0
+Off the ball              8.8    6.8
+Positioning               8.8    6.0
+Teamwork                  6.8    8.6
+Vision                    8.4    6.3
+Work rate                10.8    9.2
+  [Physical]
+Acceleration             14.0   10.3
+Agility                  10.0    9.6
+Balance                  11.6    8.4
+Jumping reach             8.8    9.1
+Natural fitness          13.0   10.5
+Pace                     13.6   10.3
+Stamina                  11.0    7.6
+Strength                  8.8    5.7
+
+==============================================================================
+DENICHE HILL  -  23 Y  -  BERMUDA
+==============================================================================
+Position      : DL, WBL
+Personality   : Fairly Determined
+This season   : 30 starts, 10 sub, 2260 min, 2 goals, 7 assists, avg rating 6.76
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   6.4    4.0
+Crossing                  8.8    5.8
+Dribbling                 9.2    6.9
+Finishing                 0.2    5.4
+First touch               7.2    7.5
+Free kick taking          7.4    4.0
+Heading                   8.0    5.9
+Long shots                1.6    4.3
+Long throws               8.2    3.2
+Marking                   9.8    5.4
+Passing                   7.4    7.5
+Penalty taking            3.6    3.2
+Tackling                  8.4    5.6
+Technique                 7.2    7.5
+  [Mental]
+Aggression               14.0   10.4
+Anticipation              8.8    6.6
+Bravery                   9.8    7.7
+Composure                 6.6    6.7
+Concentration             9.8    6.3
+Decisions                 8.2    8.8
+Determination            16.0   11.1
+Flair                     7.0    7.9
+Leadership                3.6    7.0
+Off the ball              9.0    6.8
+Positioning               8.4    6.0
+Teamwork                 14.0    8.6
+Vision                    6.2    6.3
+Work rate                11.4    9.2
+  [Physical]
+Acceleration             13.6   10.3
+Agility                  11.0    9.6
+Balance                   6.8    8.4
+Jumping reach             6.0    9.1
+Natural fitness          11.0   10.5
+Pace                     14.0   10.3
+Stamina                  10.6    7.6
+Strength                  7.8    5.7
+
+==============================================================================
+MIKE CALVELEY  -  27 Y  -  ENGLAND
+==============================================================================
+Position      : DM, MC
+Personality   : Balanced
+This season   : 47 starts, 1 sub, 3798 min, 0 goals, 1 assists, avg rating 6.74
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   5.2    4.0
+Crossing                  7.0    5.8
+Dribbling                 7.8    6.9
+Finishing                 8.4    5.4
+First touch               8.0    7.5
+Free kick taking          4.8    4.0
+Heading                  10.4    5.9
+Long shots                7.8    4.3
+Long throws               3.6    3.2
+Marking                  10.6    5.4
+Passing                   9.8    7.5
+Penalty taking            6.4    3.2
+Tackling                 12.6    5.6
+Technique                10.0    7.5
+  [Mental]
+Aggression               10.0   10.4
+Anticipation             10.0    6.6
+Bravery                  11.0    7.7
+Composure                 9.0    6.7
+Concentration             7.4    6.3
+Decisions                 9.8    8.8
+Determination            10.0   11.1
+Flair                     6.0    7.9
+Leadership               11.0    7.0
+Off the ball             11.2    6.8
+Positioning               9.6    6.0
+Teamwork                  9.8    8.6
+Vision                    8.8    6.3
+Work rate                13.0    9.2
+  [Physical]
+Acceleration              8.8   10.3
+Agility                   7.8    9.6
+Balance                   8.8    8.4
+Jumping reach            11.8    9.1
+Natural fitness          12.0   10.5
+Pace                      8.8   10.3
+Stamina                  11.8    7.6
+Strength                 10.8    5.7
+
+==============================================================================
+ARCHIE WHITEHALL  -  20 Y  -  ENGLAND
+==============================================================================
+Position      : MC, DM
+Personality   : Fairly Sporting
+This season   : 46 starts, 5 sub, 3444 min, 11 goals, 8 assists, avg rating 7.17
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   7.0    4.0
+Crossing                 10.4    5.8
+Dribbling                 9.6    6.9
+Finishing                 9.4    5.4
+First touch              10.2    7.5
+Free kick taking          5.6    4.0
+Heading                   7.8    5.9
+Long shots                8.0    4.3
+Long throws               2.6    3.2
+Marking                   6.2    5.4
+Passing                  11.4    7.5
+Penalty taking            6.6    3.2
+Tackling                  5.6    5.6
+Technique                10.4    7.5
+  [Mental]
+Aggression                8.0   10.4
+Anticipation             10.0    6.6
+Bravery                   9.0    7.7
+Composure                11.2    6.7
+Concentration            11.8    6.3
+Decisions                10.0    8.8
+Determination            13.0   11.1
+Flair                     7.2    7.9
+Leadership                8.2    7.0
+Off the ball              9.6    6.8
+Positioning              11.0    6.0
+Teamwork                  8.0    8.6
+Vision                    9.4    6.3
+Work rate                12.0    9.2
+  [Physical]
+Acceleration             11.6   10.3
+Agility                  10.4    9.6
+Balance                  11.0    8.4
+Jumping reach            11.2    9.1
+Natural fitness          11.4   10.5
+Pace                     12.2   10.3
+Stamina                  11.2    7.6
+Strength                 10.6    5.7
+
+==============================================================================
+JEROME RICHARDS  -  20 Y  -  ENGLAND
+==============================================================================
+Position      : AMR, AML
+Personality   : Balanced
+This season   : 43 starts, 3 sub, 3091 min, 6 goals, 14 assists, avg rating 7.01
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   6.6    4.0
+Crossing                 10.4    5.8
+Dribbling                12.2    6.9
+Finishing                 5.6    5.4
+First touch              12.2    7.5
+Free kick taking          3.4    4.0
+Heading                   5.4    5.9
+Long shots                5.0    4.3
+Long throws               4.2    3.2
+Marking                   4.6    5.4
+Passing                  13.2    7.5
+Penalty taking            3.8    3.2
+Tackling                  3.0    5.6
+Technique                10.6    7.5
+  [Mental]
+Aggression               10.0   10.4
+Anticipation              6.8    6.6
+Bravery                   4.2    7.7
+Composure                 9.4    6.7
+Concentration             6.2    6.3
+Decisions                 4.8    8.8
+Determination            12.0   11.1
+Flair                    11.4    7.9
+Leadership                9.0    7.0
+Off the ball             12.0    6.8
+Positioning               4.4    6.0
+Teamwork                 12.2    8.6
+Vision                    8.4    6.3
+Work rate                 8.6    9.2
+  [Physical]
+Acceleration             14.4   10.3
+Agility                  13.2    9.6
+Balance                  10.4    8.4
+Jumping reach             6.4    9.1
+Natural fitness          14.0   10.5
+Pace                     10.6   10.3
+Stamina                   7.4    7.6
+Strength                  5.2    5.7
+
+==============================================================================
+MARSHALL FRANCIS  -  22 Y  -  ENGLAND
+==============================================================================
+Position      : ST, AML, AMR, AMC
+Personality   : Fairly Determined
+This season   : 30 starts, 18 sub, 2635 min, 10 goals, 7 assists, avg rating 6.90
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   4.4    4.0
+Crossing                  6.4    5.8
+Dribbling                 9.4    6.9
+Finishing                 9.0    5.4
+First touch               7.6    7.5
+Free kick taking          4.4    4.0
+Heading                   8.2    5.9
+Long shots                5.4    4.3
+Long throws               3.6    3.2
+Marking                   5.4    5.4
+Passing                  11.8    7.5
+Penalty taking            9.0    3.2
+Tackling                  2.6    5.6
+Technique                 9.4    7.5
+  [Mental]
+Aggression                8.0   10.4
+Anticipation              7.8    6.6
+Bravery                   5.2    7.7
+Composure                 8.8    6.7
+Concentration             7.6    6.3
+Decisions                12.2    8.8
+Determination            16.0   11.1
+Flair                    10.0    7.9
+Leadership               10.2    7.0
+Off the ball              9.0    6.8
+Positioning               5.4    6.0
+Teamwork                  6.8    8.6
+Vision                    6.2    6.3
+Work rate                 8.2    9.2
+  [Physical]
+Acceleration             12.6   10.3
+Agility                  12.4    9.6
+Balance                   7.2    8.4
+Jumping reach             6.4    9.1
+Natural fitness          10.2   10.5
+Pace                     12.4   10.3
+Stamina                   7.6    7.6
+Strength                  1.2    5.7
+
+==============================================================================
+DAN SAVAGE  -  21 Y  -  ENGLAND
+==============================================================================
+Position      : AMR, ST, AML
+Personality   : Resolute
+This season   : 46 starts, 2 sub, 3732 min, 27 goals, 11 assists, avg rating 7.28
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   6.6    4.0
+Crossing                  6.0    5.8
+Dribbling                 9.8    6.9
+Finishing                11.2    5.4
+First touch               9.8    7.5
+Free kick taking          3.2    4.0
+Heading                   6.2    5.9
+Long shots                4.4    4.3
+Long throws               0.6    3.2
+Marking                   2.4    5.4
+Passing                   8.0    7.5
+Penalty taking            5.2    3.2
+Tackling                  1.4    5.6
+Technique                 9.8    7.5
+  [Mental]
+Aggression               11.0   10.4
+Anticipation              9.2    6.6
+Bravery                   5.4    7.7
+Composure                11.2    6.7
+Concentration             9.8    6.3
+Decisions                11.4    8.8
+Determination            17.0   11.1
+Flair                    12.4    7.9
+Leadership                9.2    7.0
+Off the ball             11.8    6.8
+Positioning               3.0    6.0
+Teamwork                  7.6    8.6
+Vision                   10.2    6.3
+Work rate                11.4    9.2
+  [Physical]
+Acceleration             12.0   10.3
+Agility                   9.8    9.6
+Balance                   9.6    8.4
+Jumping reach             4.4    9.1
+Natural fitness          16.0   10.5
+Pace                     12.6   10.3
+Stamina                  10.4    7.6
+Strength                 10.8    5.7
+
+==============================================================================
+ADRIEL WALKER  -  21 Y  -  ENGLAND
+==============================================================================
+Position      : ST
+Personality   : Fairly Determined
+This season   : 46 starts, 2 sub, 3501 min, 24 goals, 16 assists, avg rating 7.20
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   5.2    4.0
+Crossing                  9.6    5.8
+Dribbling                12.4    6.9
+Finishing                10.2    5.4
+First touch              11.0    7.5
+Free kick taking          4.2    4.0
+Heading                   7.8    5.9
+Long shots                8.6    4.3
+Long throws               3.2    3.2
+Marking                   4.4    5.4
+Passing                   8.0    7.5
+Penalty taking            6.0    3.2
+Tackling                  4.2    5.6
+Technique                10.4    7.5
+  [Mental]
+Aggression               14.0   10.4
+Anticipation              9.4    6.6
+Bravery                  10.6    7.7
+Composure                11.2    6.7
+Concentration             1.8    6.3
+Decisions                 8.2    8.8
+Determination            17.0   11.1
+Flair                    12.0    7.9
+Leadership                4.6    7.0
+Off the ball             13.8    6.8
+Positioning               4.2    6.0
+Teamwork                  9.2    8.6
+Vision                    8.4    6.3
+Work rate                12.8    9.2
+  [Physical]
+Acceleration             14.6   10.3
+Agility                  11.2    9.6
+Balance                  10.6    8.4
+Jumping reach             5.6    9.1
+Natural fitness           9.0   10.5
+Pace                     13.0   10.3
+Stamina                   7.4    7.6
+Strength                 10.8    5.7
+
+==============================================================================
+LEWIS PICKERING  -  17 Y  -  ENGLAND
+==============================================================================
+Position      : AMR, ST, MR
+Personality   : Fairly Ambitious
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   4.4    4.0
+Crossing                  3.8    5.8
+Dribbling                13.0    6.9
+Finishing                12.6    5.4
+First touch               6.0    7.5
+Free kick taking          3.0    4.0
+Heading                   3.4    5.9
+Long shots                3.2    4.3
+Long throws               2.0    3.2
+Marking                   0.2    5.4
+Passing                  10.0    7.5
+Penalty taking            2.0    3.2
+Tackling                  0.2    5.6
+Technique                 6.0    7.5
+  [Mental]
+Aggression               17.0   10.4
+Anticipation              3.2    6.6
+Bravery                  10.4    7.7
+Composure                 3.0    6.7
+Concentration             1.0    6.3
+Decisions                 2.2    8.8
+Determination            10.0   11.1
+Flair                    14.0    7.9
+Leadership               13.4    7.0
+Off the ball              2.2    6.8
+Positioning               2.0    6.0
+Teamwork                 11.0    8.6
+Vision                    3.0    6.3
+Work rate                 6.0    9.2
+  [Physical]
+Acceleration             14.2   10.3
+Agility                   9.6    9.6
+Balance                  11.6    8.4
+Jumping reach             8.0    9.1
+Natural fitness          14.0   10.5
+Pace                     13.0   10.3
+Stamina                   6.0    7.6
+Strength                  4.6    5.7
+
+==============================================================================
+HAYDEN PICKARD  -  21 Y  -  ENGLAND
+==============================================================================
+Position      : DL, WBL, ML
+Personality   : Fairly Determined
+This season   : 21 starts, 25 sub, 2297 min, 2 goals, 7 assists, avg rating 6.96
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   4.2    4.0
+Crossing                  8.8    5.8
+Dribbling                 9.8    6.9
+Finishing                 3.0    5.4
+First touch               8.0    7.5
+Free kick taking          4.2    4.0
+Heading                   6.4    5.9
+Long shots                1.0    4.3
+Long throws               2.0    3.2
+Marking                   8.0    5.4
+Passing                   8.2    7.5
+Penalty taking            2.6    3.2
+Tackling                  6.6    5.6
+Technique                 7.4    7.5
+  [Mental]
+Aggression                7.0   10.4
+Anticipation             10.2    6.6
+Bravery                   7.8    7.7
+Composure                 8.0    6.7
+Concentration             5.6    6.3
+Decisions                13.2    8.8
+Determination            16.0   11.1
+Flair                     7.2    7.9
+Leadership               13.6    7.0
+Off the ball              7.6    6.8
+Positioning               5.0    6.0
+Teamwork                  7.4    8.6
+Vision                    8.2    6.3
+Work rate                 8.4    9.2
+  [Physical]
+Acceleration             12.6   10.3
+Agility                  13.0    9.6
+Balance                   7.4    8.4
+Jumping reach             8.6    9.1
+Natural fitness          12.8   10.5
+Pace                     13.2   10.3
+Stamina                   9.6    7.6
+Strength                  7.0    5.7
+
+==============================================================================
+FINLAY WAKE  -  19 Y  -  ENGLAND
+==============================================================================
+Position      : DC, DR
+Personality   : Balanced
+This season   : 10 starts, 3 sub, 956 min, 0 goals, 0 assists, avg rating 7.17
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   4.0    4.0
+Crossing                  3.6    5.8
+Dribbling                 0.2    6.9
+Finishing                 0.2    5.4
+First touch               5.0    7.5
+Free kick taking          8.0    4.0
+Heading                   7.0    5.9
+Long shots                1.2    4.3
+Long throws               0.2    3.2
+Marking                   9.4    5.4
+Passing                   4.8    7.5
+Penalty taking            0.2    3.2
+Tackling                  8.2    5.6
+Technique                 5.2    7.5
+  [Mental]
+Aggression               15.0   10.4
+Anticipation              5.8    6.6
+Bravery                  14.6    7.7
+Composure                 4.2    6.7
+Concentration             3.6    6.3
+Decisions                 6.8    8.8
+Determination             9.0   11.1
+Flair                     5.0    7.9
+Leadership               10.2    7.0
+Off the ball              0.2    6.8
+Positioning               9.8    6.0
+Teamwork                  3.8    8.6
+Vision                    6.4    6.3
+Work rate                 4.4    9.2
+  [Physical]
+Acceleration              9.0   10.3
+Agility                   5.4    9.6
+Balance                   4.6    8.4
+Jumping reach            15.8    9.1
+Natural fitness          12.0   10.5
+Pace                     10.6   10.3
+Stamina                   3.0    7.6
+Strength                  4.6    5.7
+
+==============================================================================
+AIDON SHEHU  -  20 Y  -  ALBANIA
+==============================================================================
+Position      : AMC, MC, DM
+Personality   : Balanced
+This season   : 5 starts, 32 sub, 1303 min, 2 goals, 1 assists, avg rating 6.75
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   5.4    4.0
+Crossing                  6.6    5.8
+Dribbling                10.4    6.9
+Finishing                 8.6    5.4
+First touch               9.4    7.5
+Free kick taking          8.2    4.0
+Heading                   5.4    5.9
+Long shots                9.4    4.3
+Long throws               5.6    3.2
+Marking                   5.4    5.4
+Passing                   9.6    7.5
+Penalty taking            5.0    3.2
+Tackling                  4.4    5.6
+Technique                 9.6    7.5
+  [Mental]
+Aggression                5.0   10.4
+Anticipation              9.6    6.6
+Bravery                   8.2    7.7
+Composure                 8.8    6.7
+Concentration             7.4    6.3
+Decisions                13.6    8.8
+Determination             9.0   11.1
+Flair                    15.0    7.9
+Leadership                6.2    7.0
+Off the ball             10.8    6.8
+Positioning               8.6    6.0
+Teamwork                  8.4    8.6
+Vision                    9.0    6.3
+Work rate                13.4    9.2
+  [Physical]
+Acceleration             11.4   10.3
+Agility                  10.4    9.6
+Balance                   5.8    8.4
+Jumping reach             8.4    9.1
+Natural fitness          12.0   10.5
+Pace                     11.4   10.3
+Stamina                   7.6    7.6
+Strength                  6.0    5.7
+
+==============================================================================
+MACKENZIE HEANEY  -  28 Y  -  ENGLAND
+==============================================================================
+Position      : AMR, AMC, AML, ML
+Personality   : Resolute
+This season   : 6 starts, 33 sub, 1339 min, 7 goals, 3 assists, avg rating 6.80
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   5.4    4.0
+Crossing                  8.6    5.8
+Dribbling                11.0    6.9
+Finishing                 5.8    5.4
+First touch               9.0    7.5
+Free kick taking          6.8    4.0
+Heading                   3.0    5.9
+Long shots                8.8    4.3
+Long throws               1.8    3.2
+Marking                   3.8    5.4
+Passing                   8.4    7.5
+Penalty taking            4.8    3.2
+Tackling                  3.8    5.6
+Technique                10.6    7.5
+  [Mental]
+Aggression                6.0   10.4
+Anticipation              5.2    6.6
+Bravery                   8.0    7.7
+Composure                 7.2    6.7
+Concentration             8.0    6.3
+Decisions                 5.8    8.8
+Determination            15.0   11.1
+Flair                    11.0    7.9
+Leadership                5.2    7.0
+Off the ball              8.8    6.8
+Positioning               7.2    6.0
+Teamwork                  7.8    8.6
+Vision                    8.6    6.3
+Work rate                10.0    9.2
+  [Physical]
+Acceleration             11.8   10.3
+Agility                  10.8    9.6
+Balance                  11.8    8.4
+Jumping reach             6.0    9.1
+Natural fitness           5.2   10.5
+Pace                     11.8   10.3
+Stamina                   8.2    7.6
+Strength                  6.8    5.7
+
+==============================================================================
+MAX HOWELLS  -  22 Y  -  ENGLAND
+==============================================================================
+Position      : AMR, AML, ST, WBL
+Personality   : Balanced
+This season   : 23 starts, 15 sub, 2022 min, 7 goals, 10 assists, avg rating 6.97
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   6.2    4.0
+Crossing                  9.8    5.8
+Dribbling                11.8    6.9
+Finishing                 8.4    5.4
+First touch               7.6    7.5
+Free kick taking          4.6    4.0
+Heading                   1.6    5.9
+Long shots                3.4    4.3
+Long throws               2.8    3.2
+Marking                   3.0    5.4
+Passing                   7.8    7.5
+Penalty taking            4.4    3.2
+Tackling                  2.6    5.6
+Technique                 8.6    7.5
+  [Mental]
+Aggression                8.0   10.4
+Anticipation             10.8    6.6
+Bravery                   6.8    7.7
+Composure                 6.8    6.7
+Concentration             7.0    6.3
+Decisions                 6.6    8.8
+Determination             3.2   11.1
+Flair                    13.0    7.9
+Leadership                6.8    7.0
+Off the ball              6.0    6.8
+Positioning               6.0    6.0
+Teamwork                  6.6    8.6
+Vision                    8.0    6.3
+Work rate                10.0    9.2
+  [Physical]
+Acceleration             13.6   10.3
+Agility                  12.0    9.6
+Balance                  10.2    8.4
+Jumping reach             3.6    9.1
+Natural fitness           8.8   10.5
+Pace                     12.8   10.3
+Stamina                   7.6    7.6
+Strength                  5.8    5.7
+
+==============================================================================
+ARIAN ALLEN  -  19 Y  -  ENGLAND
+==============================================================================
+Position      : AML, ST, AMC
+Personality   : Balanced
+This season   : 6 starts, 36 sub, 1503 min, 9 goals, 1 assists, avg rating 6.78
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   4.8    4.0
+Crossing                  9.6    5.8
+Dribbling                11.2    6.9
+Finishing                12.2    5.4
+First touch              11.0    7.5
+Free kick taking          4.8    4.0
+Heading                   3.4    5.9
+Long shots                8.0    4.3
+Long throws               4.6    3.2
+Marking                   4.6    5.4
+Passing                   6.2    7.5
+Penalty taking            6.0    3.2
+Tackling                  4.4    5.6
+Technique                10.2    7.5
+  [Mental]
+Aggression                8.0   10.4
+Anticipation              7.6    6.6
+Bravery                   8.0    7.7
+Composure                 8.2    6.7
+Concentration             4.8    6.3
+Decisions                 8.4    8.8
+Determination             7.0   11.1
+Flair                    10.8    7.9
+Leadership               10.2    7.0
+Off the ball              6.6    6.8
+Positioning               3.4    6.0
+Teamwork                  7.4    8.6
+Vision                    7.2    6.3
+Work rate                 8.2    9.2
+  [Physical]
+Acceleration             12.4   10.3
+Agility                  12.6    9.6
+Balance                   7.8    8.4
+Jumping reach            10.0    9.1
+Natural fitness          11.0   10.5
+Pace                     13.8   10.3
+Stamina                   6.0    7.6
+Strength                  4.4    5.7
+
+==============================================================================
+DENIS MASTERSON  -  17 Y  -  REPUBLIC OF IRELAND
+==============================================================================
+Position      : AMC, ST, MC
+Personality   : Perfectionist
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   6.0    4.0
+Crossing                  5.6    5.8
+Dribbling                 6.6    6.9
+Finishing                 8.2    5.4
+First touch               9.6    7.5
+Free kick taking          5.0    4.0
+Heading                   9.4    5.9
+Long shots                5.2    4.3
+Long throws               3.0    3.2
+Marking                   5.4    5.4
+Passing                  11.0    7.5
+Penalty taking            6.6    3.2
+Tackling                  8.4    5.6
+Technique                11.4    7.5
+  [Mental]
+Aggression               11.0   10.4
+Anticipation              8.0    6.6
+Bravery                  10.8    7.7
+Composure                 6.8    6.7
+Concentration             9.0    6.3
+Decisions                13.4    8.8
+Determination            17.0   11.1
+Flair                    14.6    7.9
+Leadership                4.6    7.0
+Off the ball              6.0    6.8
+Positioning               6.2    6.0
+Teamwork                  8.0    8.6
+Vision                   14.0    6.3
+Work rate                10.4    9.2
+  [Physical]
+Acceleration             10.0   10.3
+Agility                   6.8    9.6
+Balance                   8.6    8.4
+Jumping reach             3.2    9.1
+Natural fitness          16.0   10.5
+Pace                     10.2   10.3
+Stamina                  10.2    7.6
+Strength                  5.2    5.7
+
+==============================================================================
+TOM MOORE  -  28 Y  -  ENGLAND
+==============================================================================
+Position      : DC
+Personality   : Balanced
+This season   : 7 starts, 27 sub, 1347 min, 0 goals, 1 assists, avg rating 6.74
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   2.2    4.0
+Crossing                  3.2    5.8
+Dribbling                 6.0    6.9
+Finishing                 4.6    5.4
+First touch               5.4    7.5
+Free kick taking          3.2    4.0
+Heading                  10.0    5.9
+Long shots                3.4    4.3
+Long throws               8.2    3.2
+Marking                   9.4    5.4
+Passing                   5.0    7.5
+Penalty taking            0.2    3.2
+Tackling                 10.6    5.6
+Technique                 3.2    7.5
+  [Mental]
+Aggression               15.0   10.4
+Anticipation              7.0    6.6
+Bravery                  10.8    7.7
+Composure                 6.6    6.7
+Concentration            10.2    6.3
+Decisions                12.4    8.8
+Determination             2.0   11.1
+Flair                     5.0    7.9
+Leadership                9.8    7.0
+Off the ball              2.2    6.8
+Positioning               7.6    6.0
+Teamwork                  5.2    8.6
+Vision                    4.4    6.3
+Work rate                 6.6    9.2
+  [Physical]
+Acceleration              7.8   10.3
+Agility                   7.6    9.6
+Balance                   5.8    8.4
+Jumping reach            14.2    9.1
+Natural fitness          10.4   10.5
+Pace                      7.6   10.3
+Stamina                   6.6    7.6
+Strength                  7.0    5.7
+
+==============================================================================
+TYLER HILL  -  21 Y  -  ENGLAND
+==============================================================================
+Position      : DL, DC
+Personality   : Balanced
+This season   : 1 starts, 3 sub, 183 min, 0 goals, 0 assists, avg rating 6.83
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   3.0    4.0
+Crossing                  6.8    5.8
+Dribbling                 6.6    6.9
+Finishing                 0.2    5.4
+First touch               6.4    7.5
+Free kick taking          1.0    4.0
+Heading                   5.4    5.9
+Long shots                0.2    4.3
+Long throws               4.2    3.2
+Marking                  12.4    5.4
+Passing                  11.2    7.5
+Penalty taking            1.4    3.2
+Tackling                  9.8    5.6
+Technique                 8.4    7.5
+  [Mental]
+Aggression                6.0   10.4
+Anticipation              5.4    6.6
+Bravery                   8.4    7.7
+Composure                 4.4    6.7
+Concentration             8.6    6.3
+Decisions                14.4    8.8
+Determination             8.0   11.1
+Flair                     5.2    7.9
+Leadership                2.8    7.0
+Off the ball              2.4    6.8
+Positioning               5.4    6.0
+Teamwork                 13.4    8.6
+Vision                    3.6    6.3
+Work rate                13.0    9.2
+  [Physical]
+Acceleration             10.6   10.3
+Agility                   8.4    9.6
+Balance                   7.4    8.4
+Jumping reach             8.8    9.1
+Natural fitness           9.0   10.5
+Pace                     10.8   10.3
+Stamina                  11.6    7.6
+Strength                  4.4    5.7
+
+==============================================================================
+TAYLOR ANDERSON  -  22 Y  -  ENGLAND
+==============================================================================
+Position      : DR, WBR
+Personality   : Balanced
+This season   : 14 starts, 18 sub, 1642 min, 0 goals, 5 assists, avg rating 6.89
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   3.6    4.0
+Crossing                  9.0    5.8
+Dribbling                 7.8    6.9
+Finishing                 1.6    5.4
+First touch               8.4    7.5
+Free kick taking          0.2    4.0
+Heading                   6.0    5.9
+Long shots                1.6    4.3
+Long throws               3.4    3.2
+Marking                   8.2    5.4
+Passing                   8.6    7.5
+Penalty taking            0.8    3.2
+Tackling                 10.6    5.6
+Technique                 4.0    7.5
+  [Mental]
+Aggression               10.0   10.4
+Anticipation              4.8    6.6
+Bravery                   5.8    7.7
+Composure                 6.8    6.7
+Concentration             7.8    6.3
+Decisions                11.6    8.8
+Determination            13.0   11.1
+Flair                     9.0    7.9
+Leadership                8.4    7.0
+Off the ball              6.6    6.8
+Positioning               8.0    6.0
+Teamwork                 11.6    8.6
+Vision                    2.8    6.3
+Work rate                12.4    9.2
+  [Physical]
+Acceleration             12.4   10.3
+Agility                  13.2    9.6
+Balance                  13.8    8.4
+Jumping reach            11.8    9.1
+Natural fitness          14.0   10.5
+Pace                     12.0   10.3
+Stamina                  10.4    7.6
+Strength                  4.2    5.7
+
+==============================================================================
+DENVER WEATHERSON  -  16 Y  -  ENGLAND
+==============================================================================
+Position      : ST, AML, AMC
+Personality   : Spirited
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   4.6    4.0
+Crossing                  7.6    5.8
+Dribbling                 9.4    6.9
+Finishing                 5.4    5.4
+First touch               7.6    7.5
+Free kick taking          4.4    4.0
+Heading                   4.6    5.9
+Long shots                5.4    4.3
+Long throws               4.6    3.2
+Marking                   4.0    5.4
+Passing                  10.4    7.5
+Penalty taking            2.4    3.2
+Tackling                  4.4    5.6
+Technique                11.4    7.5
+  [Mental]
+Aggression               12.0   10.4
+Anticipation              5.4    6.6
+Bravery                   8.0    7.7
+Composure                 3.8    6.7
+Concentration             5.8    6.3
+Decisions                 4.0    8.8
+Determination            12.0   11.1
+Flair                    11.0    7.9
+Leadership                7.2    7.0
+Off the ball              9.0    6.8
+Positioning               4.8    6.0
+Teamwork                  5.8    8.6
+Vision                    6.0    6.3
+Work rate                 8.4    9.2
+  [Physical]
+Acceleration             12.0   10.3
+Agility                  10.0    9.6
+Balance                  11.6    8.4
+Jumping reach             8.6    9.1
+Natural fitness          14.2   10.5
+Pace                     11.2   10.3
+Stamina                   7.6    7.6
+Strength                  5.4    5.7
+
+==============================================================================
+MATT NORTON  -  16 Y  -  ENGLAND
+==============================================================================
+Position      : ST, AML
+Personality   : Fairly Determined
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val  SqAvg
+  [Technical]
+Corners                   0.8    4.0
+Crossing                  3.8    5.8
+Dribbling                 7.8    6.9
+Finishing                10.8    5.4
+First touch              11.0    7.5
+Free kick taking          2.8    4.0
+Heading                   4.8    5.9
+Long shots                3.8    4.3
+Long throws               0.8    3.2
+Marking                   3.0    5.4
+Passing                   8.8    7.5
+Penalty taking            2.8    3.2
+Tackling                  0.8    5.6
+Technique                10.8    7.5
+  [Mental]
+Aggression               11.0   10.4
+Anticipation              6.0    6.6
+Bravery                   6.6    7.7
+Composure                 6.0    6.7
+Concentration             5.0    6.3
+Decisions                 3.8    8.8
+Determination            16.0   11.1
+Flair                    11.0    7.9
+Leadership               13.6    7.0
+Off the ball             10.8    6.8
+Positioning               2.0    6.0
+Teamwork                  6.8    8.6
+Vision                    3.2    6.3
+Work rate                10.8    9.2
+  [Physical]
+Acceleration             12.0   10.3
+Agility                  11.2    9.6
+Balance                   5.8    8.4
+Jumping reach            10.8    9.1
+Natural fitness           6.0   10.5
+Pace                      9.2   10.3
+Stamina                   5.8    7.6
+Strength                  1.8    5.7
+
+==============================================================================
+SQUAD SUMMARY - Spennymoor Town - 2027-04-27
+==============================================================================
+Name                     Picked    Age Pos          Nation                  Rating
+Fred Heath               GK         19 GK           England                   7.13
+Ben Beals                D (C)      23 DC           England                   7.20
+Rollin Menayese          D (C)      29 DC           Wales                     7.07
+Kieran Coates            WB (R)     25 DR/WBR       England                   6.99
+Deniche Hill             WB (L)     23 DL/WBL       Bermuda                   6.76
+Mike Calveley            DM         27 DM/MC        England                   6.74
+Archie Whitehall         M (C)      20 MC/DM        England                   7.17
+Jerome Richards          AM (R)     20 AMR/AML      England                   7.01
+Marshall Francis         AM (L)     22 ST/AML/AMR/AMC England                   6.90
+Dan Savage               ST (C)     21 AMR/ST/AML   England                   7.28
+Adriel Walker            ST (C)     21 ST           England                   7.20
+Lewis Pickering          S1         17 AMR/ST/MR    England                      -
+Hayden Pickard           S2         21 DL/WBL/ML    England                   6.96
+Finlay Wake              S3         19 DC/DR        England                   7.17
+Aidon Shehu              S4         20 AMC/MC/DM    Albania                   6.75
+Mackenzie Heaney         S5         28 AMR/AMC/AML/ML England                   6.80
+Max Howells              S6         22 AMR/AML/ST/WBL England                   6.97
+Arian Allen              S7         19 AML/ST/AMC   England                   6.78
+Denis Masterson          -          17 AMC/ST/MC    Republic of Ireland          -
+Tom Moore                -          28 DC           England                   6.74
+Tyler Hill               -          21 DL/DC        England                   6.83
+Taylor Anderson          -          22 DR/WBR       England                   6.89
+Denver Weatherson        -          16 ST/AML/AMC   England                      -
+Matt Norton              -          16 ST/AML       England                      -
+
+------------------------------------------------------------------------------
+Generated by FM26 Squad Lens. ASCII text only. Contains only data the game shows in its UI.
