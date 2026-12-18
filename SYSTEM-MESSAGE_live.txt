@@ -115,6 +115,7 @@ python/                         EVERY OTHER SCRIPT. Never create a .py anywhere 
 **Authoritative-source rule, restated because these are easy to get wrong:**
 | fact | source |
 |---|---|
+| **Any season's player attributes, positions and in-game profile data** | **the corresponding detailed game export** — primary authority; it is pulled directly from the game and overrides manual transcriptions or secondary summaries |
 | 2026/27 roster, every attribute, positions, personality | `uploads/Spennymoor2627detailed.txt` |
 | 2026/27 stats, Data Hub, records | `2026-27/2026-27-champions.md` |
 | the club: status, board, money, facilities, honours, records | `club.md` |
