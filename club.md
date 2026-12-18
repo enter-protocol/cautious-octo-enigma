@@ -119,8 +119,8 @@
 | Item | State |
 |---|---|
 | Stadium | **The Brewery Field** |
-| Capacity | **3,673** |
-| Stadium expansion | **PLANNED** — funded by a **€600k board loan** (see §4). **Not the user's decision: the board took the loan automatically.** |
+| Capacity | **5,250 seats** (updated 21/10/2027) |
+| Stadium expansion | **COMPLETED by 21/10/2027: +1,250 seats**, funded by the **€600k board loan** (see §4). **The board took the loan automatically; it was not the user's decision.** |
 | Training facilities | **BASIC — upgrade began 13/06/2027, completes OCTOBER 2027** (~€350k) |
 | Youth facilities | **BASIC** — upgrade **DENIED** by the board (27/04/2027) |
 | **Youth level** | **Level 4** |
@@ -184,6 +184,7 @@
 | 2026/27 | **D5 champions**, 106 pts. FA Cup R1 exit 1-2 at home to Gillingham (D4). FA Cup QR1 away at Merthyr (D6) 1-1, replayed four days later and won 1-0 at home (a replay draw offers no extra time). **The exit removed the congestion — do not propose extra bench bodies "because of the cup".** |
 | 27/04/2027 | **Professional status accepted.** The board had refused it after the previous promotion |
 | 13/06/2027 | Training facilities upgrade **began**, due **October 2027** |
+| By 21/10/2027 | The Brewery Field stadium expansion completed: **+1,250 seats, capacity 5,250** |
 | 2027 off-season | **Reputation moved LOCAL → REGIONAL** — see §1 |
 | 05/07/2027 | **Eleven players signed.** Both ESC places open. Squad finalised at 14 of 18 with four loan slots. Wage position −5k |
 
