@@ -347,9 +347,9 @@ TACKLING     [12-11- 9]       WORK-RATE    [13-12-10]
 
 **What was right in the first version:** Hill at 6.75 is a starter's wage and he is the better of the two left-backs we hold. That is an argument for **spending the 5.0 on the backup rather than the starter** — a cheap body behind Hill rather than a dear one in front of him — but it is a choice about *which* player the 5.0 buys, not about whether it is spent.
 
-#### 2.6 What the grid cannot show
+#### 2.6 Notes and tie-breakers — not bars
 
-**No noted attributes are set at the wing-backs (removed 27/04/2027).** I had listed Crossing, Passing, Technique, First Touch, Anticipation and Decisions myself; none was asked for. Crossing still matters — these two carry the only width in the shape — but that is an argument about the tactic, not a request for a number.
+**Crossing (user, 18/12/2026): record it and use it as a tie-breaker, not a floor.** The wing-backs supply all width and the tactic asks them to cross from the byline. No numeric threshold is set; the pack has no comparable crossing benchmark or player-level crossing outcome split.
 
 ### 3. DEFENSIVE MIDFIELDER — the cheapest starting slot, and the one the division cannot protect
 
@@ -517,11 +517,11 @@ None of these has a D4 MC par, so none is a bar and none gets an invented number
 
 #### 5.2 Where the value actually is: the three lowest pars in the division
 
-D4 wide attackers are set an unusually cheap bar in three places, and all three are things we can buy:
+D4 wide attackers have low pars in three useful dimensions. **Only Anticipation remains a scored attribute here; Concentration and Finishing are notes/tie-breakers, not bars.**
 
-- **Concentration 8.7** — **the lowest outfield par we hold anywhere in the division** (next lowest: DM Jumping Reach 9.3, full-back Marking 9.7). Concentration is nearly free at this level and it is the attribute the cautionary tale (Wake) was worst at.
-- **Anticipation 9.6** — how an inside forward arrives in the box a stride early.
-- **Finishing 10.0** — **a forward's finishing par of ten is the bargain of the division.** A wide forward at 12–13 is two to three above par for the price of a winger.
+- **Concentration 8.7** — the lowest outfield par we hold anywhere in the division (next: DM Jumping Reach 9.3, full-back Marking 9.7). Record it as a tie-breaker, not a required threshold.
+- **Anticipation 9.6** — remains bared; it helps an inside forward arrive in the box a stride early.
+- **Finishing 10.0** — useful context for a tie-break, not a floor. Same-tactic D5 wide players produced without meeting that par; see §5.6.
 
 **And we know exactly what the wrong profile looks like, because every wide player we released had it.** Against those pars:
 
@@ -533,7 +533,7 @@ D4 wide attackers are set an unusually cheap bar in three places, and all three 
 | Heaney 28 | −0.8 | — | **−4.2** | −1.8 | −2.2 | **−4.4** | — |
 | Savage 21 | −0.6 | −2.0 | +1.2 | +1.2 | −0.8 | — | +1.1 |
 
-**The pattern is in the right-hand columns.** Four of the five were at or near par on **Acceleration and Dribbling**; **every single one was below par on Work Rate**, three of five on Off The Ball, and all three we can measure on Concentration. They were fast, they were available, and **they did not know where to run or when to work** — which in a shape that generates its chances through movement is the whole job.
+**The pattern is in the right-hand columns.** Four of the five were at or near par on **Acceleration and Dribbling**; all five were below the D4 Work Rate par, three of five below Off The Ball par, and all three measurable Concentration values below par. These are useful comparison notes, not proof that those attributes caused the output: several of these same-tactic wide players produced strongly. Accordingly, Work Rate and Concentration are tie-breakers, not rejection bars (§5.6).
 
 #### 5.3 The bars — one card, two wages
 
@@ -557,12 +557,7 @@ TECHNIQUE    [12-11- 9]       WORK-RATE    [13-12-10]
 
 **Not a different standard — a scarcer commodity.** IF-R needs a fairly strong left foot, IF-L needs a fairly strong right foot, and **left-footed attacking players are a smaller pool in every market, at every level.** Same attributes, same card, higher price on the right. If that premium turns out to be larger than 2.5k in practice, say so and we shop the two slots in the order the market offers rather than the order we prefer.
 
-**The concession order if the left slot has to be filled at 5.0** — and it matters that it is this order, because it follows the evidence rather than convenience:
-
-1. **Finishing** first (par is 10.0, the cheapest thing in the market to replace).
-2. **Passing** second.
-3. **Technique** third.
-4. **Never** Off The Ball, Concentration or Work Rate. Those are the three that separated our successes from our failures, and conceding them is how you re-buy Richards.
+**At the left-side wage cap, the scored-bar concession order is Passing, then Technique; never Off The Ball.** Finishing, Concentration and Work Rate are tie-breaker notes, not scored floors, so they do not veto a candidate.
 
 #### 5.5 Pricing
 
@@ -574,9 +569,13 @@ TECHNIQUE    [12-11- 9]       WORK-RATE    [13-12-10]
 | OK only | ≤ **6.0** | ≤ **4.0** |
 | 1–2 below OK, compensated per §B | ≤ 5.0, **maybe list only** | ≤ 3.5, **maybe list only** |
 
-#### 5.6 Take note of, but not bars
+#### 5.6 Notes and tie-breakers — not bars (user, 18/12/2026)
 
-**No noted attributes are set at the inside forwards (removed 27/04/2027).** I had listed First Touch, Composure, Flair, Agility, Balance, Heading and Crossing myself; none was asked for.
+- **Finishing:** note it and use it as a tie-breaker, never a floor. The tactic makes IFs creators/disruptors first. Same-tactic evidence includes Richards (6G+14A in 3,091 minutes at Fin 5.6), Francis (10G+7A in 2,635 at Fin 9.0), Howells (7G+10A in 2,022 at Fin 8.4), and **Heaney (7G+3A in 1,339 at Fin 5.8)**. The card's old Finishing hard floor of 8 is withdrawn; the aspirational figures remain reference only, not rejection thresholds.
+- **Concentration and Work Rate:** note and use as tie-breakers, not floors or hard flags. They matter to execution and pressing, but low values did not prevent productive wide output in this shape; no numerical veto is supported by that evidence.
+- **Vision:** note and use as a tie-breaker for creative contribution; no floor.
+
+**Acceleration and Pace retain their existing hard floor of 12 (user, 18/12/2026).** The user has explicitly declined lowering it. First Touch, Composure, Flair, Agility, Balance, Heading and Crossing remain unbarred and unrequested at IF.
 
 ### 6. CHF — CHANNEL FORWARD, the value slot and the biggest mismatch in the squad
 
@@ -627,7 +626,7 @@ TECHNIQUE    [12-11- 8]       OFF-THE-BALL*[13-11- 9]       PACE         [15-14-
 
 **`*` — the D4 striker row carries no mental attributes at all.** Anticipation, Off The Ball and Work Rate are anchored on the **D4 wide-attacker row** (Ant 9.6 · OtB 10.6 · Wrk 12.2), which is the nearest attacking mental benchmark we hold. **Used as an indicative reference, not as a measured par** — said out loud so it is not mistaken for one.
 
-- **The number that carries the slot is Acceleration [15-13-10].** We will almost certainly sign at the OK number, **13 — which is still +3.2 above the D4 centre-back's 9.8**, the widest gap on the pitch. Fifteen is what solved looks like; thirteen is what we can afford and it still works.
+- **The number that carries the slot is Acceleration [15-14-13].** We will almost certainly sign at the OK number, **14 — which is still +4.2 above the D4 centre-back's 9.8**, the widest gap on the pitch. Fifteen is what solved looks like; fourteen is what we can afford and it still works.
 - **Strength and Heading are NOT bared at this slot — corrected 27/04/2027 against the card the user set.** Both have a D4 striker par (Str 12.0, Hea 10.8), so this is the one place on the pitch where we hold the number and deliberately do not use it: hold-up play and aerial threat are exactly what the CFD's 10.0 buys, and **paying for strength here is buying the wrong half of the pair.** They stay on the sheet as notes, §6.6.
 - **Finishing [12-11-9] sits at par and no higher.** Above par on finishing is the CFD's card and the CFD's wage.
 - **Acceleration and Pace are now [15-14-13] (user, 27/04/2027)** — the **absolute floor of 13 is above the D4 forward par of 11.3 and 3.2 above the D4 centre-back's 9.8. There is no compromise position at this slot: if he cannot run, he is not the CHF.** Compare the CFD card, whose floor is 7 — the two forward slots are now physically opposite by design, and that is the point of having two.
