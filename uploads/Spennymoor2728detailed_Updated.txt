@@ -1,0 +1,2486 @@
+==============================================================================
+FM26 SQUAD LENS EXPORT - SPENNYMOOR TOWN
+==============================================================================
+Snapshot date : 2028-04-29
+Generated     : 2026-12-20
+Scope         : selected players
+Players       : 22
+Tactic        : Positive 4-1-1-4 DM WB Wide - Custom Gegenpress (positive)
+Picked XI     : Fred Heath, Louie Dudley, Lewis Evans, Louie Annesley, Kian Best, Yussif Moro Owusu, Alfie Harrison, Logan White, Matty Warhurst, Finn Inglethorpe, Scott Hamilton
+Subs          : Marshall Francis, Andre Grey, Kieran Coates, Archie Whitehall, Freddie Lane, Nsemi Bassega, Elvi Zimuangana
+
+==============================================================================
+FRED HEATH  -  20 Y  -  ENGLAND
+==============================================================================
+Positions     : GK (Natural)
+Personality   : Determined
+This season   : 55 starts, 0 sub, 4950 min, 0 goals, 0 assists, avg rating 6.95
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2026-08-17
+Born          : 2007-09-25   Height: 198 cm
+Foot          : Right (L 9 / R 20)
+Contract      : 2026-08-17 to 2029-06-30  wage EUR 4,117/mo  Important player
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (06/10/26)
+  [Technical]
+Corners                   4.6             +0.0
+Crossing                  1.0             +0.0
+Dribbling                 2.0             +0.0
+Finishing                 2.0             +0.0
+First touch               2.6             -0.2
+Free kick taking          4.6             -0.6
+Heading                   0.4             +0.2
+Long shots                3.0             +0.0
+Long throws               1.0             +0.0
+Marking                   3.0             +0.0
+Passing                   8.8             +0.4
+Penalty taking            2.0             +0.0
+Tackling                  3.0             +0.0
+Technique                 6.8             +0.6
+  [Mental]
+Aggr                     13.0             +0.0
+Anticipation              6.8             +0.4
+Bravery                   9.4             +0.0
+Composure                 7.6             +2.0
+Concentration            12.8             +0.0
+Decisions                13.0             +0.2
+Determination            18.0             +0.0
+Flair                     3.0             +0.0
+Leadership                2.4             +0.2
+Off the ball              3.0             +0.0
+Positioning               6.4             -0.2
+Teamwork                  6.4             +0.0
+Vision                    6.0             +0.0
+Work rate                 5.0             -0.4
+  [Physical]
+Acceleration              7.2             -0.4
+Agility                  14.8             -0.6
+Balance                   6.6             -0.4
+Jumping reach            16.4             -0.4
+Natural fitness          14.6             -0.4
+Pace                      6.8             -0.6
+Stamina                   3.8             +0.0
+Strength                  8.0             -0.6
+  [Goalkeeping]
+Aerial reach             17.2             -0.2
+Command of area          12.0             +0.2
+Communication             7.8             +0.0
+Eccentricity              9.0             +0.0
+Handling                  7.2             +0.4
+Kicking                   5.2             +0.0
+One on ones              11.8             +0.0
+Punching                 10.0             +0.0
+Reflexes                 12.8             +0.2
+Rushing out              12.0             +0.0
+Throwing                  7.2             +0.0
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      GK    Started             90    0    0    6.50
+2028-01-15   Scunthorpe United      GK    Started             90    0    0    7.80
+2028-01-22   Walsall                GK    Started             90    0    0    6.90
+2028-01-26   Shrewsbury Town        GK    Started             90    0    0    7.30
+2028-01-29   Harrogate Town         GK    Started             90    0    0    6.30
+2028-02-01   Shrewsbury Town        GK    Started             90    0    0    6.40
+2028-02-05   Northampton Town       GK    Started             90    0    0    7.70
+2028-02-12   Stevenage              GK    Started             90    0    0    6.70
+2028-02-19   Rochdale               GK    Started             90    0    0    6.80
+2028-02-23   Sheffield Wednesday    GK    Started             90    0    0    6.70
+2028-02-26   Cheltenham Town        GK    Started             90    0    0    6.70
+2028-02-29   Notts County           GK    Started             90    0    0    6.20
+2028-03-07   Barnet                 GK    Started             90    0    0    6.40
+2028-03-11   York City              GK    Started             90    0    0    6.40
+2028-03-25   Gillingham             GK    Started             90    0    0    8.00
+2028-04-11   Bristol Rovers         GK    Started             90    0    0    6.60
+2028-04-14   Rotherham United       GK    Started             90    0    0    6.50
+2028-04-19   Burton Albion          GK    Started             90    0    0    6.00
+2028-04-22   Bromley                GK    Started             90    0    0    8.10
+2028-04-29   Grimsby Town           GK    Started             90    0    0    6.50
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Manchester United
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Manchester United
+    starts 1  goals 0  assists 0  avg rating 6.90  minutes 90
+  2026  league  Manchester United
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league  Spennymoor Town
+    starts 43  goals 0  assists 0  avg rating 7.15  minutes 3870
+  2026  cup  Spennymoor Town
+    starts 5  goals 0  assists 0  avg rating 6.96  minutes 450
+
+==============================================================================
+LEWIS EVANS  -  19 Y  -  ENGLAND
+==============================================================================
+Positions     : DC (Natural); DR (Accomplished)
+Personality   : Balanced
+This season   : 43 starts, 3 sub, 3548 min, 1 goals, 1 assists, avg rating 6.98
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2027-07-22
+Born          : 2009-04-02   Height: 184 cm
+Foot          : Right (L 12 / R 20)
+Contract      : 2027-07-22 to 2029-06-30  wage EUR 1,733/mo  Regular starter  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   1.8             -0.2
+Crossing                  3.4             -0.2
+Dribbling                 0.6             -0.2
+Finishing                 4.4             -0.2
+First touch               2.6             -0.2
+Free kick taking          0.2             +0.0
+Heading                  11.4             -0.2
+Long shots                2.2             +0.0
+Long throws               0.8             +0.0
+Marking                  12.8             +0.0
+Passing                   8.6             -0.2
+Penalty taking            4.0             -0.2
+Tackling                 12.6             -0.2
+Technique                 9.0             +0.0
+  [Mental]
+Aggr                     15.0             +0.0
+Anticipation             12.6             +0.0
+Bravery                  13.4             +0.0
+Composure                 3.0             +0.2
+Concentration            12.0             +0.6
+Decisions                11.8             +0.4
+Determination            14.0             +0.0
+Flair                     6.0             +0.2
+Leadership                7.0             +0.2
+Off the ball              2.2             +0.0
+Positioning              12.4             -0.2
+Teamwork                  6.6             +0.2
+Vision                    5.2             +0.6
+Work rate                 6.0             -0.2
+  [Physical]
+Acceleration             11.6             -0.2
+Agility                   9.2             -0.2
+Balance                   8.0             -0.2
+Jumping reach            12.8             -0.2
+Natural fitness          12.6             +0.0
+Pace                     10.6             +0.2
+Stamina                   8.0             +0.6
+Strength                 10.4             +0.6
+  [Goalkeeping]
+Aerial reach              1.0             +0.0
+Command of area           2.0             +0.0
+Communication            14.0             +0.0
+Eccentricity              3.0             +0.0
+Handling                  2.0             +0.0
+Kicking                   3.0             +0.0
+One on ones               1.0             +0.0
+Punching                  3.0             +0.0
+Reflexes                  3.0             +0.0
+Rushing out               2.0             +0.0
+Throwing                  3.0             +0.0
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     Started             90    0    0    6.60
+2028-01-15   Scunthorpe United      -     Started             90    0    0    7.30
+2028-01-22   Walsall                -     Started             90    0    0    6.90
+2028-01-26   Shrewsbury Town        -     Started  off 57     57    0    0    6.60
+2028-01-29   Harrogate Town         -     -                    -    0    0       -
+2028-02-01   Shrewsbury Town        -     Started             90    0    0    6.70
+2028-02-05   Northampton Town       -     -                    -    0    0       -
+2028-02-12   Stevenage              -     Started  off 64     64    0    0    6.70
+2028-02-19   Rochdale               -     Started  off 68     68    0    0    7.00
+2028-02-23   Sheffield Wednesday    -     Started  off 67     67    0    0    6.50
+2028-02-26   Cheltenham Town        -     Started             90    0    1    7.40
+2028-02-29   Notts County           -     Sub on 82            8    0    0       -
+2028-03-07   Barnet                 -     Started             90    0    0    6.50
+2028-03-11   York City              -     Started             90    0    0    6.50
+2028-03-25   Gillingham             -     Started             90    0    0    7.60
+2028-04-11   Bristol Rovers         -     Started             90    0    0    7.10
+2028-04-14   Rotherham United       -     Started  off 72     72    0    0    6.40
+2028-04-19   Burton Albion          -     Started             90    0    0    7.20
+2028-04-22   Bromley                -     Started             90    0    0    7.30
+2028-04-29   Grimsby Town           -     Started  off 66     66    0    0    6.50
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Everton
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Everton
+    starts 25  goals 0  assists 0  avg rating 6.57  minutes 2087
+  2026  league  Everton
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Everton
+    starts 29  goals 2  assists 0  avg rating 6.63  minutes 2637
+  2027  league  Everton
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive
+    starts 1  goals 0  assists 0  avg rating 6.90  minutes 80
+
+==============================================================================
+LOUIE ANNESLEY  -  27 Y  -  GIBRALTAR
+==============================================================================
+Positions     : DC (Natural); DM (Accomplished); DR (Accomplished); MC (Competent); DL (Unconvincing)
+Personality   : Balanced
+This season   : 35 starts, 4 sub, 3009 min, 0 goals, 1 assists, avg rating 7.13
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2027-07-03
+Born          : 2000-05-03   Height: 194 cm
+Foot          : Right (L 12 / R 20)
+Contract      : 2027-07-03 to 2029-06-30  wage EUR 9,967/mo  Star player  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   4.6             +0.0
+Crossing                  6.6             +0.0
+Dribbling                 7.8             +0.0
+Finishing                 4.6             +0.0
+First touch               9.0             +0.0
+Free kick taking          3.4             -0.2
+Heading                  11.4             +0.0
+Long shots                6.8             +0.0
+Long throws               3.6             +0.0
+Marking                  10.6             +0.6
+Passing                  10.6             +0.0
+Penalty taking            3.2             +0.0
+Tackling                 10.8             +0.0
+Technique                 7.8             +0.2
+  [Mental]
+Aggr                      7.0             +0.0
+Anticipation              8.0             +0.0
+Bravery                  11.0             +0.0
+Composure                11.0             +0.0
+Concentration             9.0             +0.0
+Decisions                 9.0             +0.8
+Determination            12.0             +0.0
+Flair                     5.0             +0.0
+Leadership               11.4             +0.0
+Off the ball              3.4             +0.0
+Positioning               8.2             +0.2
+Teamwork                 10.6             +0.0
+Vision                    9.8             +0.0
+Work rate                10.0             +0.0
+  [Physical]
+Acceleration             10.0             +0.0
+Agility                   9.0             +0.0
+Balance                  11.2             +0.0
+Jumping reach            15.0             +0.0
+Natural fitness          11.8             +0.0
+Pace                     12.2             +0.0
+Stamina                  11.2             +0.0
+Strength                 11.8             +0.0
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2027-06-11   -                      -     Started             90    0    0    6.40
+2027-06-15   -                      -     Started             90    0    0    6.30
+2027-09-23   -                      -     Started             90    0    0    6.50
+2027-09-26   -                      -     Started             90    0    0    7.20
+2027-09-30   -                      -     Started             90    0    0    6.70
+2027-10-03   -                      -     Started             90    0    0    6.30
+2027-11-15   -                      -     Started             90    0    0    6.40
+2028-01-04   Preston North End      -     Started             90    0    0    7.40
+2028-01-15   Scunthorpe United      -     Started             90    0    0    7.70
+2028-01-22   Walsall                -     Started             90    0    0    7.10
+2028-01-26   Shrewsbury Town        -     Started  off 45     45    0    0    6.50
+2028-01-29   Harrogate Town         -     Started             90    0    0    7.30
+2028-02-01   Shrewsbury Town        -     Started  off 45     45    0    0    6.70
+2028-02-05   Northampton Town       -     -                    -    0    0       -
+2028-02-12   Stevenage              -     Started             90    0    0    7.20
+2028-02-19   Rochdale               -     Started             90    0    0    6.60
+2028-02-23   Sheffield Wednesday    -     Started             90    0    0    7.20
+2028-02-26   Cheltenham Town        -     -                    -    0    0       -
+2028-02-29   Notts County           -     Started             90    0    0    7.60
+2028-03-07   Barnet                 -     Sub on 82            8    0    0       -
+2028-03-11   York City              -     Started             90    0    0    7.10
+2028-03-25   -                      -     Started             90    0    0    6.80
+2028-03-25   Gillingham             -     -                    -    0    0       -
+2028-03-28   -                      -     Started             90    0    0    6.60
+2028-04-11   Bristol Rovers         -     Started             90    0    0    6.90
+2028-04-14   Rotherham United       -     Started             90    0    0    6.60
+2028-04-19   Burton Albion          -     Started             90    0    0    7.60
+2028-04-22   Bromley                -     Started             90    0    0    7.70
+2028-04-29   Grimsby Town           -     Started             90    0    1    7.50
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Dorking Wanderers
+    starts 33  goals 1  assists 0  avg rating 7.07  minutes 3045
+  2025  non_competitive  Dorking Wanderers
+    starts 2  goals 0  assists 0  avg rating 6.78  minutes 258
+  2025  cup  Dorking Wanderers
+    starts 3  goals 0  assists 0  avg rating 6.87  minutes 375
+  2025  international  Dorking Wanderers
+    starts 9  goals 0  assists 0  avg rating 6.49  minutes 720
+  2026  league
+    starts 0  goals 0  assists 0  minutes 0
+  2026  international
+    starts 11  goals 0  assists 0  avg rating 6.55  minutes 900
+  2025  league  Bromley
+    starts 0  goals 0  assists 0  minutes 0
+  2025  international  Bromley
+    starts 11  goals 0  assists 0  avg rating 6.55  minutes 900
+  2026  league  Bromley
+    starts 0  goals 0  assists 0  avg rating 6.70  minutes 103
+  2026  non_competitive  Bromley
+    starts 3  goals 0  assists 0  avg rating 6.97  minutes 270
+  2026  cup  Bromley
+    starts 0  goals 0  assists 0  avg rating 6.77  minutes 90
+  2026  international  Bromley
+    starts 15  goals 0  assists 0  avg rating 6.65  minutes 1260
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  international
+    starts 17  goals 0  assists 0  avg rating 6.61  minutes 1440
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  international
+    starts 19  goals 0  assists 0  avg rating 6.58  minutes 1620
+
+==============================================================================
+LOUIE DUDLEY  -  20 Y  -  ENGLAND
+==============================================================================
+Positions     : DR (Natural); WBR (Natural)
+Personality   : Balanced
+This season   : 19 starts, 14 sub, 1909 min, 3 goals, 9 assists, avg rating 7.05
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2027-07-01
+Born          : 2007-11-13   Height: 175 cm
+Foot          : Right (L 9 / R 20)
+Contract      : 2027-07-01 to 2028-06-30  wage EUR 4,008/mo  Breakthrough prospect  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   5.4             -0.4
+Crossing                 10.0             +0.0
+Dribbling                 9.0             +0.0
+Finishing                 0.2             +0.0
+First touch               8.8             +0.2
+Free kick taking          1.8             +0.0
+Heading                   5.8             +0.4
+Long shots                2.8             +0.0
+Long throws               4.4             +0.0
+Marking                   9.8             +0.2
+Passing                  10.4             +0.0
+Penalty taking            3.0             +0.0
+Tackling                 11.4             +0.0
+Technique                 7.8             +0.2
+  [Mental]
+Aggr                      8.0             +0.0
+Anticipation             10.8             +0.2
+Bravery                   6.2             -0.8
+Composure                 7.0             +0.6
+Concentration            10.8             +0.2
+Decisions                 9.4             +0.0
+Determination            11.0             +0.0
+Flair                     6.2             +0.2
+Leadership               11.4             +0.0
+Off the ball              5.4             +0.0
+Positioning               7.0             +0.6
+Teamwork                 12.0             +0.0
+Vision                    8.2             +0.4
+Work rate                13.2             +1.0
+  [Physical]
+Acceleration             16.2             +0.0
+Agility                  12.2             +0.0
+Balance                   6.8             +0.6
+Jumping reach             5.0             -0.2
+Natural fitness           9.2             +0.0
+Pace                     15.8             +0.0
+Stamina                  11.0             +0.4
+Strength                  5.6             +0.2
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     Sub on 45           45    0    0    7.30
+2028-01-15   Scunthorpe United      -     Started  off 69     69    0    0    6.50
+2028-01-22   Walsall                -     Sub on 45           45    0    0    6.50
+2028-01-26   Shrewsbury Town        -     -                    -    0    0       -
+2028-01-29   Harrogate Town         -     Started  off 73     73    0    0    7.40
+2028-02-01   Shrewsbury Town        -     Started  off 45     45    0    0    6.60
+2028-02-05   Northampton Town       -     Sub on 70           20    0    1    7.50
+2028-02-12   Stevenage              -     Sub on 64           26    0    1    7.20
+2028-02-19   Rochdale               -     Sub on 55           35    0    0    6.70
+2028-02-23   Sheffield Wednesday    -     Started             90    1    0    6.80
+2028-02-26   Cheltenham Town        -     Sub on 45           45    0    0    6.90
+2028-02-29   Notts County           -     Sub on 55           35    0    0    6.80
+2028-03-07   Barnet                 -     Sub on 82            8    0    0       -
+2028-03-11   York City              -     Sub on 62           28    0    0    6.80
+2028-03-25   Gillingham             -     Started             90    1    1    8.70
+2028-04-11   Bristol Rovers         -     Started             90    0    0    6.20
+2028-04-14   Rotherham United       -     Sub on 43           47    0    0    6.90
+2028-04-19   Burton Albion          -     Started  off 89     89    0    0    7.20
+2028-04-22   Bromley                -     Started  off 62     62    0    1    8.10
+2028-04-29   Grimsby Town           -     Started  off 90     90    0    1    7.50
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Leeds United
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Leeds United
+    starts 32  goals 3  assists 3  avg rating 6.88  minutes 2817
+  2026  league  Leeds United
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Leeds United
+    starts 26  goals 3  assists 0  avg rating 6.72  minutes 2429
+  2026  league  Leeds United
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league  Leeds United
+    starts 0  goals 0  assists 0  minutes 0
+
+==============================================================================
+KIAN BEST  -  22 Y  -  ENGLAND
+==============================================================================
+Positions     : DC (Natural); DL (Natural); WBL (Natural)
+Personality   : Balanced
+This season   : 39 starts, 6 sub, 2862 min, 4 goals, 8 assists, avg rating 6.99
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2027-07-11
+Born          : 2005-08-27   Height: 181 cm
+Foot          : Left (L 20 / R 10)
+Contract      : 2027-07-11 to 2029-06-30  wage EUR 5,200/mo  Star player  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                  11.8             -1.0
+Crossing                 13.6             -0.2
+Dribbling                10.8             -0.2
+Finishing                 3.6             -0.2
+First touch               9.8             -0.2
+Free kick taking         13.4             -0.4
+Heading                   9.4             +0.0
+Long shots                9.8             -0.2
+Long throws               9.0             +0.0
+Marking                  10.6             +0.4
+Passing                  12.6             -0.2
+Penalty taking           10.0             -0.4
+Tackling                 11.8             -0.2
+Technique                12.0             +0.0
+  [Mental]
+Aggr                     13.0             +0.0
+Anticipation             10.2             +0.0
+Bravery                  11.0             +0.0
+Composure                10.6             -0.2
+Concentration             9.6             +0.2
+Decisions                 9.8             +0.2
+Determination            13.0             +0.0
+Flair                    10.4             +0.0
+Leadership                7.6             +0.2
+Off the ball              9.8             -0.2
+Positioning               9.4             +0.0
+Teamwork                 10.4             +0.2
+Vision                   12.0             +0.0
+Work rate                10.0             -0.2
+  [Physical]
+Acceleration             11.8             -0.2
+Agility                  11.8             -0.2
+Balance                  10.8             -0.2
+Jumping reach             9.2             +0.0
+Natural fitness          11.0             +0.0
+Pace                     11.0             -0.2
+Stamina                   9.6             +0.0
+Strength                 10.0             -0.2
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     Started             90    1    0    7.90
+2028-01-15   Scunthorpe United      -     Started  off 52     52    0    0    6.70
+2028-01-22   Walsall                -     Started  off 71     71    0    0    6.60
+2028-01-26   Shrewsbury Town        -     Started             90    0    0    7.10
+2028-01-29   Harrogate Town         -     -                    -    0    0       -
+2028-02-01   Shrewsbury Town        -     Started             90    0    0    6.50
+2028-02-05   Northampton Town       -     Sub on 76           14    0    0    7.10
+2028-02-12   Stevenage              -     Started             90    0    0    7.00
+2028-02-19   Rochdale               -     Started  off 55     55    0    1    6.90
+2028-02-23   Sheffield Wednesday    -     Started  off 61     61    0    0    7.10
+2028-02-26   Cheltenham Town        -     Started  off 45     45    0    0    6.20
+2028-02-29   Notts County           -     Started             90    0    0    6.30
+2028-03-07   Barnet                 -     Started             90    1    1    7.20
+2028-03-11   York City              -     Started             90    0    1    8.60
+2028-03-25   Gillingham             -     Started              5    0    0       -
+2028-04-11   Bristol Rovers         -     -                    -    0    0       -
+2028-04-14   Rotherham United       -     -                    -    0    0       -
+2028-04-19   Burton Albion          -     -                    -    0    0       -
+2028-04-22   Bromley                -     Started             90    0    1    7.30
+2028-04-29   Grimsby Town           -     Started             90    0    0    6.20
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Chelsea
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Chelsea
+    starts 18  goals 0  assists 3  avg rating 6.94  minutes 1703
+  2026  league  Chelsea
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Chelsea
+    starts 16  goals 1  assists 1  avg rating 6.77  minutes 1429
+  2027  league  Chelsea
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league  Spennymoor Town
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive  Spennymoor Town
+    starts 2  goals 0  assists 0  avg rating 7.60  minutes 140
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+
+==============================================================================
+YUSSIF MORO OWUSU  -  22 Y  -  GHANA
+==============================================================================
+Positions     : DM (Natural); MC (Natural); DC (Awkward)
+Personality   : Balanced
+This season   : 41 starts, 8 sub, 3430 min, 0 goals, 0 assists, avg rating 6.70
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2027-07-01
+Born          : 2006-02-14   Height: 190 cm
+Foot          : Right (L 9 / R 20)
+Contract      : 2027-07-01 to 2029-06-30  wage EUR 1,950/mo  Regular starter  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   6.6             -0.4
+Crossing                  4.6             +0.2
+Dribbling                 8.6             +0.0
+Finishing                 7.6             +0.2
+First touch              10.8             +0.0
+Free kick taking          6.6             -0.4
+Heading                   7.0             -0.2
+Long shots                8.0             +0.2
+Long throws               3.8             +0.0
+Marking                  10.4             +0.4
+Passing                  12.4             +0.0
+Penalty taking            2.6             +0.0
+Tackling                 13.8             -0.2
+Technique                 9.4             -0.2
+  [Mental]
+Aggr                     15.0             +0.0
+Anticipation             10.2             +0.2
+Bravery                   8.6             +0.0
+Composure                 6.8             +0.6
+Concentration             8.8             +0.6
+Decisions                14.4             +0.0
+Determination             5.0             +0.0
+Flair                     5.8             +0.4
+Leadership                5.4             +0.0
+Off the ball              6.4             +0.2
+Positioning              12.4             +0.2
+Teamwork                 12.2             +0.0
+Vision                   10.4             +0.4
+Work rate                 9.2             +1.0
+  [Physical]
+Acceleration             10.0             +0.0
+Agility                  10.0             +0.0
+Balance                  10.4             +0.6
+Jumping reach            14.2             +0.2
+Natural fitness          12.6             +0.0
+Pace                      9.6             +0.2
+Stamina                  13.8             +0.0
+Strength                  8.8             +0.0
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     Started             90    0    0    6.60
+2028-01-15   Scunthorpe United      -     Started  off 52     52    0    0    6.90
+2028-01-22   Walsall                -     Started  off 45     45    0    0    6.40
+2028-01-26   Shrewsbury Town        -     Sub on 57           33    0    0    6.80
+2028-01-29   Harrogate Town         -     Started  off 45     45    0    0    6.60
+2028-02-01   Shrewsbury Town        -     Sub on 45           45    0    0    6.60
+2028-02-05   Northampton Town       -     Started             90    0    0    7.20
+2028-02-12   Stevenage              -     Started  off 64     64    0    0    6.50
+2028-02-19   Rochdale               -     -                    -    0    0       -
+2028-02-23   Sheffield Wednesday    -     Started             90    0    0    6.80
+2028-02-26   Cheltenham Town        -     Sub on 60           30    0    0    7.00
+2028-02-29   Notts County           -     Started             90    0    0    6.80
+2028-03-07   Barnet                 -     Started             90    0    0    6.30
+2028-03-11   York City              -     Started             90    0    0    6.70
+2028-03-25   Gillingham             -     Started             90    0    0    7.10
+2028-04-11   Bristol Rovers         -     Started             90    0    0    6.40
+2028-04-14   Rotherham United       -     Started             90    0    0    6.40
+2028-04-19   Burton Albion          -     Started  off 89     89    0    0    6.20
+2028-04-22   Bromley                -     Started  off 73     73    0    0    7.00
+2028-04-29   Grimsby Town           -     Started             90    0    0    6.30
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Brighton & Hove Albion
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Brighton & Hove Albion
+    starts 15  goals 0  assists 0  avg rating 6.60  minutes 1619
+  2026  league  Brighton & Hove Albion
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Brighton & Hove Albion
+    starts 11  goals 0  assists 0  avg rating 6.72  minutes 1069
+  2026  league  Brighton & Hove Albion
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league  Brighton & Hove Albion
+    starts 0  goals 0  assists 0  minutes 0
+
+==============================================================================
+ALFIE HARRISON  -  22 Y  -  ENGLAND
+==============================================================================
+Positions     : MC (Natural); DM (Accomplished); AMC (Accomplished); ST (Competent)
+Personality   : Fairly Determined
+This season   : 33 starts, 9 sub, 2814 min, 5 goals, 7 assists, avg rating 7.05
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2027-07-17
+Born          : 2005-11-28   Height: 179 cm
+Foot          : Left (L 20 / R 8)
+Contract      : 2027-07-17 to 2029-06-30  wage EUR 4,983/mo  Important player  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   8.0             +0.6
+Crossing                  9.2             +0.6
+Dribbling                10.2             +0.0
+Finishing                 8.8             +0.2
+First touch              10.8             +0.4
+Free kick taking          8.0             -0.2
+Heading                   8.4             +0.2
+Long shots                9.0             +1.2
+Long throws               1.4             +0.2
+Marking                   8.8             +0.6
+Passing                   9.8             +0.0
+Penalty taking            4.4             +0.0
+Tackling                  7.6             +0.0
+Technique                13.0             +0.0
+  [Mental]
+Aggr                      8.0             +0.0
+Anticipation             11.2             +1.2
+Bravery                   9.0             +0.0
+Composure                12.4             +1.4
+Concentration            11.8             +0.4
+Decisions                12.2             +0.8
+Determination            15.0             +0.0
+Flair                    12.8             +0.2
+Leadership                9.8             +0.6
+Off the ball             10.6             +0.2
+Positioning               7.6             +1.2
+Teamwork                 10.6             +0.6
+Vision                   14.0             +0.4
+Work rate                12.6             +0.0
+  [Physical]
+Acceleration             12.6             +0.4
+Agility                  11.4             +0.4
+Balance                  11.2             +0.2
+Jumping reach             5.8             +0.0
+Natural fitness          10.8             +0.0
+Pace                     13.0             +0.4
+Stamina                  14.4             +0.2
+Strength                  9.6             +0.8
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     Started  off 34     34    0    0    6.80
+2028-01-15   Scunthorpe United      -     Started             90    0    0    6.90
+2028-01-22   Walsall                -     Started             90    0    0    7.10
+2028-01-26   Shrewsbury Town        -     Started  off 57     57    0    0    6.70
+2028-01-29   Harrogate Town         -     Started             90    0    0    7.20
+2028-02-01   Shrewsbury Town        -     Started  off 64     64    0    0    6.60
+2028-02-05   Northampton Town       -     -                    -    0    0       -
+2028-02-12   Stevenage              -     Started             90    0    0    7.20
+2028-02-19   Rochdale               -     Started             90    0    0    7.00
+2028-02-23   Sheffield Wednesday    -     -                    -    0    0       -
+2028-02-26   Cheltenham Town        -     Sub on 60           30    0    0    6.90
+2028-02-29   Notts County           -     Started             90    0    0    6.90
+2028-03-07   Barnet                 -     Started             90    0    1    7.30
+2028-03-11   York City              -     Started  off 62     62    0    0    6.90
+2028-03-25   Gillingham             -     Started  off 83     83    0    0    7.60
+2028-04-11   Bristol Rovers         -     Started  off 64     64    0    0    6.70
+2028-04-14   Rotherham United       -     Started             90    0    1    7.20
+2028-04-19   Burton Albion          -     Started             90    0    0    6.10
+2028-04-22   Bromley                -     Started             90    0    0    8.10
+2028-04-29   Grimsby Town           -     Started             90    0    0    6.80
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Newcastle United
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Newcastle United
+    starts 11  goals 1  assists 3  avg rating 6.62  minutes 993
+  2026  league  Newcastle United
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Newcastle United
+    starts 19  goals 1  assists 3  avg rating 6.59  minutes 1879
+  2027  league  Newcastle United
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive
+    starts 0  goals 0  assists 0  avg rating 6.85  minutes 51
+
+==============================================================================
+LOGAN WHITE  -  19 Y  -  ENGLAND
+==============================================================================
+Positions     : AML (Natural); AMR (Natural); ML (Competent); AMC (Unconvincing)
+Personality   : Balanced
+This season   : 33 starts, 9 sub, 2403 min, 8 goals, 13 assists, avg rating 7.09
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2022-10-10
+Born          : 2008-09-21   Height: 165 cm
+Foot          : Left (L 20 / R 3)
+Contract      : 2028-02-11 to 2030-06-30  wage EUR 11,375/mo  Future prospect  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   7.4             +0.2
+Crossing                 13.0             +0.4
+Dribbling                15.8             +0.2
+Finishing                11.2             +0.0
+First touch              14.4             +0.0
+Free kick taking          1.6             +0.0
+Heading                   5.6             +0.0
+Long shots                5.2             +0.0
+Long throws               4.0             -0.4
+Marking                   6.2             +0.4
+Passing                  10.8             +0.0
+Penalty taking            1.6             +0.0
+Tackling                  6.6             +0.2
+Technique                13.8             +0.0
+  [Mental]
+Aggr                     11.0             +0.0
+Anticipation              6.4             +0.6
+Bravery                   4.6             +0.2
+Composure                 8.2             +0.4
+Concentration             5.4             +0.8
+Decisions                 8.2             +0.2
+Determination             8.2             +0.0
+Flair                    14.0             +0.2
+Leadership                1.4             +0.6
+Off the ball             10.4             +0.6
+Positioning               6.6             +1.0
+Teamwork                  8.2             +0.2
+Vision                    7.6             +0.2
+Work rate                13.2             +2.0
+  [Physical]
+Acceleration             14.4             +0.2
+Agility                  15.8             +0.0
+Balance                  11.2             +0.4
+Jumping reach             3.4             +0.0
+Natural fitness          13.4             +0.0
+Pace                     14.6             +0.6
+Stamina                   7.6             +0.2
+Strength                  7.4             +0.6
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2027-08-02   Luton Town             -     Sub on 45           45    1    0    6.90
+2028-01-04   Preston North End      -     Started  off 74     74    0    0    6.60
+2028-01-15   Scunthorpe United      -     Started  off 52     52    0    0    6.90
+2028-01-22   Walsall                -     -                    -    0    0       -
+2028-01-26   Shrewsbury Town        -     Started             90    0    0    6.10
+2028-01-29   Harrogate Town         -     Started  off 45     45    0    0    6.30
+2028-02-01   Shrewsbury Town        -     Started             90    0    0    7.00
+2028-02-05   Northampton Town       -     -                    -    0    0       -
+2028-02-12   Stevenage              -     Started  off 64     64    0    1    7.60
+2028-02-19   Rochdale               -     Started  off 68     68    0    1    7.90
+2028-02-23   Sheffield Wednesday    -     Started  off 67     67    1    0    7.50
+2028-02-26   Cheltenham Town        -     Sub on 60           30    0    0    6.60
+2028-02-29   Notts County           -     Started  off 62     62    0    0    6.70
+2028-03-07   Barnet                 -     Started  off 20     20    0    0    6.50
+2028-03-11   York City              -     Sub on 62           28    0    1    7.50
+2028-03-25   Gillingham             -     Started  off 63     63    0    0    6.90
+2028-04-11   Bristol Rovers         -     Started  off 45     45    0    0    6.20
+2028-04-14   Rotherham United       -     Started  off 45     45    0    0    6.40
+2028-04-19   Burton Albion          -     Started  off 76     76    0    0    6.50
+2028-04-22   Bromley                -     Started  off 87     87    0    0    7.20
+2028-04-29   Grimsby Town           -     Started  off 90     90    1    0    7.60
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Leeds United
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Leeds United
+    starts 22  goals 3  assists 1  avg rating 6.59  minutes 1897
+  2026  league  Leeds United
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Leeds United
+    starts 22  goals 4  assists 1  avg rating 6.68  minutes 2218
+  2027  league  Leeds United
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive  Leeds United
+    starts 0  goals 1  assists 0  avg rating 6.73  minutes 124
+
+==============================================================================
+MATTY WARHURST  -  21 Y  -  ENGLAND
+==============================================================================
+Positions     : AML (Natural); ST (Natural); AMR (Accomplished); MR (Competent); ML (Unconvincing); AMC (Unconvincing)
+Personality   : Balanced
+This season   : 25 starts, 9 sub, 1885 min, 12 goals, 12 assists, avg rating 7.10
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2027-07-19
+Born          : 2006-09-25   Height: 181 cm
+Foot          : Right (L 8 / R 20)
+Contract      : 2027-07-19 to 2029-06-30  wage EUR 4,008/mo  Squad player  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   8.0             -0.2
+Crossing                 11.2             -0.2
+Dribbling                12.2             +0.0
+Finishing                11.8             +0.0
+First touch               7.6             +0.0
+Free kick taking          5.6             -0.6
+Heading                  11.6             -0.2
+Long shots                6.6             +0.2
+Long throws               0.4             -0.2
+Marking                   6.4             -0.2
+Passing                  10.2             +0.0
+Penalty taking            6.4             -0.6
+Tackling                  5.8             -0.2
+Technique                11.8             -0.2
+  [Mental]
+Aggr                      6.0             +0.0
+Anticipation             11.0             +0.6
+Bravery                   7.4             +0.2
+Composure                11.8             +0.8
+Concentration             5.8             +0.0
+Decisions                14.0             -0.2
+Determination             5.0             +0.0
+Flair                    12.0             +0.0
+Leadership                4.4             +0.6
+Off the ball              8.4             +0.6
+Positioning               4.8             +0.0
+Teamwork                 11.4             -0.2
+Vision                    8.8             -0.2
+Work rate                15.0             +0.8
+  [Physical]
+Acceleration             13.2             +0.4
+Agility                   9.6             +0.0
+Balance                   8.2             +0.4
+Jumping reach            11.4             -0.2
+Natural fitness          11.8             +0.0
+Pace                     12.8             +0.2
+Stamina                   9.2             +0.6
+Strength                  5.2             -0.2
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     Started  off 45     45    1    0    7.70
+2028-01-15   Scunthorpe United      -     -                    -    0    0       -
+2028-01-22   Walsall                -     Started  off 45     45    0    0    6.30
+2028-01-26   Shrewsbury Town        -     -                    -    0    0       -
+2028-01-29   Harrogate Town         -     -                    -    0    0       -
+2028-02-01   Shrewsbury Town        -     -                    -    0    0       -
+2028-02-05   Northampton Town       -     -                    -    0    0       -
+2028-02-12   Stevenage              -     -                    -    0    0       -
+2028-02-19   Rochdale               -     -                    -    0    0       -
+2028-02-23   Sheffield Wednesday    -     Sub on 55           35    1    0    7.40
+2028-02-26   Cheltenham Town        -     Sub on 45           45    0    1    7.20
+2028-02-29   Notts County           -     Started  off 55     55    0    0    6.40
+2028-03-07   Barnet                 -     Started  off 82     82    0    0    6.30
+2028-03-11   York City              -     Started  off 62     62    0    0    6.40
+2028-03-25   Gillingham             -     Started  off 83     83    0    0    6.30
+2028-04-11   Bristol Rovers         -     Started  off 52     52    0    0    6.30
+2028-04-14   Rotherham United       -     Sub on 45           45    0    0    6.60
+2028-04-19   Burton Albion          -     Started  off 65     65    0    0    6.30
+2028-04-22   Bromley                -     Started  off 73     73    0    1    8.20
+2028-04-29   Grimsby Town           -     Started  off 73     73    1    0    7.70
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Manchester City
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Manchester City
+    starts 10  goals 3  assists 3  avg rating 6.85  minutes 906
+  2025  continental  Manchester City
+    starts 0  goals 0  assists 0  avg rating 6.40  minutes 51
+  2026  league  Manchester City
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Manchester City
+    starts 6  goals 1  assists 0  avg rating 6.67  minutes 672
+  2027  league  Manchester City
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league  Spennymoor Town
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive  Spennymoor Town
+    starts 1  goals 1  assists 4  avg rating 10.00  minutes 90
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+
+==============================================================================
+FINN INGLETHORPE  -  19 Y  -  ENGLAND
+==============================================================================
+Positions     : ST (Natural); AMC (Accomplished); AMR (Accomplished); AML (Competent)
+Personality   : Balanced
+This season   : 45 starts, 3 sub, 3618 min, 21 goals, 8 assists, avg rating 7.19
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2027-07-09
+Born          : 2008-10-01   Height: 179 cm
+Foot          : Right (L 8 / R 20)
+Contract      : 2027-12-07 to 2031-06-30  wage EUR 6,825/mo  Important player  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (09/04/27)
+  [Technical]
+Corners                   5.6             +0.2
+Crossing                  8.6             +0.4
+Dribbling                12.8             +0.2
+Finishing                13.6             -0.2
+First touch              11.4             +0.4
+Free kick taking          2.4             -0.2
+Heading                  13.0             +0.2
+Long shots                5.4             +0.2
+Long throws               1.6             -0.2
+Marking                   4.0             +0.6
+Passing                  10.8             -0.2
+Penalty taking            4.6             -0.6
+Tackling                  3.6             +0.2
+Technique                12.4             -0.2
+  [Mental]
+Aggr                     10.0             +0.0
+Anticipation             10.4             +1.6
+Bravery                   5.2             +0.2
+Composure                10.4             +1.0
+Concentration             3.2             +0.0
+Decisions                12.4             +0.2
+Determination            12.0             +1.8
+Flair                    12.4             +0.0
+Leadership                5.0             +0.6
+Off the ball             12.2             +0.6
+Positioning               4.8             +0.8
+Teamwork                  7.0             +0.0
+Vision                    9.0             +1.2
+Work rate                10.0             +0.0
+  [Physical]
+Acceleration             15.8             +0.8
+Agility                  13.0             +0.2
+Balance                  15.0             +0.0
+Jumping reach             5.4             +0.0
+Natural fitness          14.6             +0.0
+Pace                     14.0             +0.0
+Stamina                   8.4             +0.8
+Strength                  6.2             +0.4
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     Started             90    1    0    7.30
+2028-01-15   Scunthorpe United      -     Started             90    0    1    8.20
+2028-01-22   Walsall                -     Started             90    0    0    6.30
+2028-01-26   Shrewsbury Town        -     Started  off 45     45    0    0    6.50
+2028-01-29   Harrogate Town         -     Started             90    0    0    5.90
+2028-02-01   Shrewsbury Town        -     Started  off 64     64    0    0    6.50
+2028-02-05   Northampton Town       -     -                    -    0    0       -
+2028-02-12   Stevenage              -     Started             90    2    1    9.60
+2028-02-19   Rochdale               -     Started             90    0    0    6.60
+2028-02-23   Sheffield Wednesday    -     Started  off 55     55    0    0    6.50
+2028-02-26   Cheltenham Town        -     Started  off 83     83    1    0    7.20
+2028-02-29   Notts County           -     -                    -    0    0       -
+2028-03-07   Barnet                 -     Started             90    0    0    6.50
+2028-03-11   York City              -     Started             90    1    1    8.40
+2028-03-25   Gillingham             -     Started  off 83     83    0    1    7.00
+2028-04-11   Bristol Rovers         -     Started  off 64     64    0    0    6.60
+2028-04-14   Rotherham United       -     Started             90    1    0    7.30
+2028-04-19   Burton Albion          -     Started             90    2    0    8.20
+2028-04-22   Bromley                -     Started  off 62     62    0    0    6.60
+2028-04-29   Grimsby Town           -     Started             90    0    0    6.50
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Liverpool
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Liverpool
+    starts 13  goals 4  assists 1  avg rating 6.72  minutes 1691
+  2026  league  Liverpool
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Liverpool
+    starts 21  goals 10  assists 4  avg rating 6.75  minutes 2367
+  2026  league  Liverpool
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Liverpool
+    starts 0  goals 1  assists 0  avg rating 6.60  minutes 102
+  2027  league  Liverpool
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+
+==============================================================================
+SCOTT HAMILTON  -  20 Y  -  NORTHERN IRELAND
+==============================================================================
+Positions     : ST (Natural)
+Personality   : Balanced
+This season   : 44 starts, 4 sub, 3576 min, 30 goals, 11 assists, avg rating 7.36
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2027-07-16
+Born          : 2008-03-06   Height: 190 cm
+Foot          : Right (L 13 / R 20)
+Contract      : 2027-07-16 to 2029-06-30  wage EUR 5,200/mo  Important player  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   2.6             -0.2
+Crossing                  4.4             -0.2
+Dribbling                11.4             +0.4
+Finishing                13.2             -0.2
+First touch              12.6             -0.2
+Free kick taking          2.6             -0.2
+Heading                  12.0             +0.0
+Long shots                5.4             -0.2
+Long throws               0.8             -0.2
+Marking                   0.4             -0.2
+Passing                   5.8             -0.2
+Penalty taking            2.4             -0.2
+Tackling                  0.2             +0.0
+Technique                 9.0             +0.0
+  [Mental]
+Aggr                     10.0             +0.0
+Anticipation              7.4             +0.0
+Bravery                   7.4             +0.0
+Composure                12.6             +0.2
+Concentration             4.4             +0.4
+Decisions                 9.4             +0.0
+Determination             7.0             +1.4
+Flair                     9.6             +0.2
+Leadership                7.8             +0.2
+Off the ball             12.6             +0.2
+Positioning               0.8             +0.0
+Teamwork                  2.6             +0.0
+Vision                    2.8             +0.2
+Work rate                 7.6             +0.8
+  [Physical]
+Acceleration             11.6             -0.2
+Agility                  11.6             +0.0
+Balance                   8.4             +0.2
+Jumping reach            15.6             +0.0
+Natural fitness          13.2             +0.0
+Pace                     12.2             -0.2
+Stamina                  12.2             -0.2
+Strength                  9.2             +0.4
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2027-11-11   -                      -     Started  off 86     86    1    0    7.40
+2027-11-15   -                      -     Started             90    0    0    6.50
+2028-01-04   Preston North End      -     Started  off 74     74    1    0    7.30
+2028-01-15   Scunthorpe United      -     Started  off 69     69    2    0    8.10
+2028-01-22   Walsall                -     Started  off 71     71    0    0    6.50
+2028-01-26   Shrewsbury Town        -     Started             90    1    0    7.40
+2028-01-29   Harrogate Town         -     Started  off 45     45    0    0    6.30
+2028-02-01   Shrewsbury Town        -     -                    -    0    0       -
+2028-02-05   Northampton Town       -     Started             90    0    1    7.60
+2028-02-12   Stevenage              -     Started             90    0    0    8.10
+2028-02-19   Rochdale               -     Started  off 55     55    1    0    7.60
+2028-02-23   Sheffield Wednesday    -     Started             90    1    2    9.20
+2028-02-26   Cheltenham Town        -     -                    -    0    0       -
+2028-02-29   Notts County           -     Started             90    0    0    6.30
+2028-03-07   Barnet                 -     Started  off 72     72    1    0    7.10
+2028-03-11   York City              -     -                    -    0    0       -
+2028-03-25   Gillingham             -     Started  off 63     63    1    0    7.20
+2028-04-11   Bristol Rovers         -     Started             90    0    0    6.40
+2028-04-14   Rotherham United       -     Started  off 57     57    0    0    6.40
+2028-04-19   Burton Albion          -     Started  off 76     76    0    1    6.90
+2028-04-22   Bromley                -     Started             90    3    0   10.00
+2028-04-29   Grimsby Town           -     Started  off 90     90    0    0    6.30
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Nottingham Forest
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Nottingham Forest
+    starts 11  goals 7  assists 0  avg rating 6.76  minutes 1263
+  2026  league  Nottingham Forest
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Nottingham Forest
+    starts 14  goals 5  assists 1  avg rating 6.77  minutes 1198
+  2026  continental  Nottingham Forest
+    starts 0  goals 0  assists 0  minutes 35
+  2027  league  Nottingham Forest
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league  Spennymoor Town
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive  Spennymoor Town
+    starts 2  goals 3  assists 1  avg rating 8.90  minutes 162
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+
+==============================================================================
+MARSHALL FRANCIS  -  23 Y  -  ENGLAND
+==============================================================================
+Positions     : ST (Natural); AML (Natural); AMR (Natural); AMC (Accomplished); ML (Competent); MR (Competent)
+Personality   : Fairly Determined
+This season   : 6 starts, 23 sub, 1076 min, 4 goals, 3 assists, avg rating 6.77
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2026-08-01
+Born          : 2005-02-10   Height: 170 cm
+Foot          : Right (L 9 / R 20)
+Contract      : 2026-08-01 to 2029-06-30  wage EUR 3,467/mo  Impact sub
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (06/10/26)
+  [Technical]
+Corners                   4.0             -1.0
+Crossing                  6.4             +0.0
+Dribbling                10.6             +1.2
+Finishing                 9.0             +0.0
+First touch               8.4             +1.0
+Free kick taking          3.8             -1.0
+Heading                   8.2             +0.4
+Long shots                5.4             +0.0
+Long throws               3.4             -0.2
+Marking                   5.4             +0.0
+Passing                  11.8             -0.2
+Penalty taking            7.0             -2.6
+Tackling                  2.6             +0.0
+Technique                 9.8             +0.4
+  [Mental]
+Aggr                      8.0             +0.0
+Anticipation              7.8             +0.2
+Bravery                   5.2             +0.0
+Composure                 8.8             +0.0
+Concentration             7.4             -0.4
+Decisions                12.4             +0.4
+Determination            16.0             +0.0
+Flair                    10.0             +0.0
+Leadership               10.2             +0.0
+Off the ball              9.0             +0.2
+Positioning               5.4             +0.0
+Teamwork                  7.0             +0.2
+Vision                    6.6             +0.6
+Work rate                 9.2             +1.0
+  [Physical]
+Acceleration             12.6             +0.0
+Agility                  12.2             -0.2
+Balance                   7.2             +0.0
+Jumping reach             6.2             -0.2
+Natural fitness          10.0             -0.2
+Pace                     12.2             -0.2
+Stamina                   7.4             -0.2
+Strength                  1.2             +0.0
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     Sub on 74           16    0    0    6.50
+2028-01-15   Scunthorpe United      -     -                    -    0    0       -
+2028-01-22   Walsall                -     -                    -    0    0       -
+2028-01-26   Shrewsbury Town        -     Sub on 57           33    0    0    6.70
+2028-01-29   Harrogate Town         -     Sub on 55           35    0    0    6.50
+2028-02-01   Shrewsbury Town        -     Sub on 45           45    0    1    7.60
+2028-02-05   Northampton Town       -     Started  off 56     56    0    0    6.50
+2028-02-12   Stevenage              -     Sub on 64           26    1    0    7.30
+2028-02-19   Rochdale               -     Sub on 55           35    0    0    6.50
+2028-02-23   Sheffield Wednesday    -     -                    -    0    0       -
+2028-02-26   Cheltenham Town        -     -                    -    0    0       -
+2028-02-29   Notts County           -     Sub on 55           35    0    0    6.40
+2028-03-07   Barnet                 -     -                    -    0    0       -
+2028-03-11   York City              -     -                    -    0    0       -
+2028-03-25   Gillingham             -     Sub on 83            7    0    0       -
+2028-04-11   Bristol Rovers         -     -                    -    0    0       -
+2028-04-14   Rotherham United       -     -                    -    0    0       -
+2028-04-19   Burton Albion          -     -                    -    0    0       -
+2028-04-22   Bromley                -     -                    -    0    0       -
+2028-04-29   Grimsby Town           -     -                    -    0    0       -
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Sheffield United
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Sheffield United
+    starts 2  goals 0  assists 0  avg rating 6.73  minutes 437
+  2025  league  Spennymoor Town
+    starts 13  goals 8  assists 7  avg rating 6.91  minutes 1859
+  2025  cup  Spennymoor Town
+    starts 7  goals 4  assists 0  avg rating 7.46  minutes 627
+  2026  league  Spennymoor Town
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league  Sheffield United
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league  Spennymoor Town
+    starts 27  goals 10  assists 7  avg rating 6.94  minutes 2375
+  2026  non_competitive  Spennymoor Town
+    starts 1  goals 0  assists 0  avg rating 6.90  minutes 90
+  2026  cup  Spennymoor Town
+    starts 3  goals 0  assists 0  avg rating 6.45  minutes 260
+
+==============================================================================
+ANDRE GREY  -  22 Y  -  ENGLAND
+==============================================================================
+Positions     : DM (Natural); DC (Accomplished); MC (Accomplished)
+Personality   : Balanced
+This season   : 24 starts, 19 sub, 2679 min, 4 goals, 3 assists, avg rating 7.07
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2027-07-16
+Born          : 2006-02-24   Height: 184 cm
+Foot          : Right (L 8 / R 20)
+Contract      : 2027-07-16 to 2029-06-30  wage EUR 4,658/mo  Star player  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   4.6             -0.4
+Crossing                  6.6             -0.2
+Dribbling                 7.6             -0.2
+Finishing                 7.4             -0.2
+First touch              10.2             +0.0
+Free kick taking          5.0             -0.4
+Heading                   9.2             +0.0
+Long shots                6.2             -0.2
+Long throws               5.6             -0.6
+Marking                  11.2             +0.6
+Passing                  10.2             +0.0
+Penalty taking            6.4             +0.0
+Tackling                 10.8             +0.0
+Technique                10.6             +0.0
+  [Mental]
+Aggr                     11.0             +0.0
+Anticipation             10.6             +0.0
+Bravery                  11.2             +0.0
+Composure                 8.6             +0.4
+Concentration            11.6             +0.2
+Decisions                12.0             +0.0
+Determination            14.0             +0.0
+Flair                     4.4             +0.0
+Leadership               10.6             +0.4
+Off the ball              6.2             +0.0
+Positioning              12.0             +0.2
+Teamwork                 11.2             -0.2
+Vision                    9.8             +0.2
+Work rate                12.6             +1.0
+  [Physical]
+Acceleration             12.2             -0.2
+Agility                   9.4             +0.2
+Balance                  11.0             -0.2
+Jumping reach            12.0             +0.0
+Natural fitness          12.2             +0.0
+Pace                     11.0             +0.0
+Stamina                  11.8             -0.2
+Strength                 12.6             -0.2
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     -                    -    0    0       -
+2028-01-15   Scunthorpe United      -     Sub on 52           38    0    0    7.40
+2028-01-22   Walsall                -     Sub on 45           45    0    0    6.80
+2028-01-26   Shrewsbury Town        -     Started             90    0    0    7.20
+2028-01-29   Harrogate Town         -     Sub on 45           45    0    0    6.90
+2028-02-01   Shrewsbury Town        -     Started             90    0    0    6.80
+2028-02-05   Northampton Town       -     Started             90    1    0    8.90
+2028-02-12   Stevenage              -     Sub on 64           26    0    0    7.00
+2028-02-19   Rochdale               -     Started             90    0    0    7.00
+2028-02-23   Sheffield Wednesday    -     Sub on 67           23    0    0    6.90
+2028-02-26   Cheltenham Town        -     Started  off 60     60    0    0    6.60
+2028-02-29   Notts County           -     Started  off 82     82    0    0    7.10
+2028-03-07   Barnet                 -     -                    -    0    0       -
+2028-03-11   York City              -     -                    -    0    0       -
+2028-03-25   Gillingham             -     -                    -    0    0       -
+2028-04-11   Bristol Rovers         -     -                    -    0    0       -
+2028-04-14   Rotherham United       -     -                    -    0    0       -
+2028-04-19   Burton Albion          -     -                    -    0    0       -
+2028-04-22   Bromley                -     -                    -    0    0       -
+2028-04-29   Grimsby Town           -     Sub on 66           24    0    0    6.80
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Brentford
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Brentford
+    starts 18  goals 2  assists 2  avg rating 7.00  minutes 1528
+  2025  league  Wealdstone
+    starts 15  goals 1  assists 1  avg rating 7.00  minutes 1344
+  2025  cup  Wealdstone
+    starts 4  goals 0  assists 0  avg rating 7.13  minutes 360
+  2026  league  Wealdstone
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league  Brentford
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Brentford
+    starts 19  goals 1  assists 2  avg rating 6.88  minutes 1850
+  2027  league  Brentford
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive
+    starts 0  goals 0  assists 0  avg rating 6.75  minutes 57
+
+==============================================================================
+KIERAN COATES  -  26 Y  -  ENGLAND
+==============================================================================
+Positions     : DR (Natural); WBR (Natural); MR (Competent); DL (Unconvincing)
+Personality   : Balanced
+This season   : 34 starts, 15 sub, 2762 min, 4 goals, 12 assists, avg rating 7.01
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2026-07-01
+Born          : 2002-01-14   Height: 179 cm
+Foot          : Right (L 4 / R 20)
+Contract      : 2027-06-29 to 2028-06-30  wage EUR 3,033/mo  Squad player  Full time
+Traits        : Runs with ball down right
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (06/10/26)
+  [Technical]
+Corners                   3.2             -0.4
+Crossing                 10.2             +1.4
+Dribbling                10.4             +0.2
+Finishing                 4.0             +0.2
+First touch              10.0             +0.0
+Free kick taking          4.4             -0.4
+Heading                   7.0             +0.2
+Long shots                5.4             +0.4
+Long throws              13.2             +0.8
+Marking                   7.2             -0.2
+Passing                   9.6             +0.4
+Penalty taking            4.0             -0.4
+Tackling                  8.2             +0.2
+Technique                10.2             +0.4
+  [Mental]
+Aggr                      9.0             +0.0
+Anticipation              9.2             +2.0
+Bravery                   8.0             +0.0
+Composure                 8.0             +0.8
+Concentration             8.2             +1.4
+Decisions                 9.6             +1.4
+Determination            13.0             +0.0
+Flair                    10.2             +0.2
+Leadership                4.4             +0.8
+Off the ball              9.0             +0.0
+Positioning               9.8             +1.0
+Teamwork                  7.4             +0.4
+Vision                    9.0             +0.8
+Work rate                12.4             +1.6
+  [Physical]
+Acceleration             14.0             +0.0
+Agility                  10.4             +0.2
+Balance                  11.2             -0.6
+Jumping reach             8.8             +0.0
+Natural fitness          12.8             -0.2
+Pace                     13.8             +0.0
+Stamina                  11.0             -0.2
+Strength                  8.8             -0.2
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     Started  off 45     45    0    2    8.00
+2028-01-15   Scunthorpe United      -     Sub on 69           21    0    0    6.70
+2028-01-22   Walsall                -     Started  off 45     45    0    0    6.40
+2028-01-26   Shrewsbury Town        -     Started             90    0    0    6.80
+2028-01-29   Harrogate Town         -     Sub on 73           17    0    0    6.70
+2028-02-01   Shrewsbury Town        -     Sub on 45           45    0    0    7.10
+2028-02-05   Northampton Town       -     Started  off 70     70    0    0    7.30
+2028-02-12   Stevenage              -     Started  off 64     64    0    0    6.70
+2028-02-19   Rochdale               -     Started  off 55     55    0    0    6.50
+2028-02-23   Sheffield Wednesday    -     Sub on 61           29    0    0    7.00
+2028-02-26   Cheltenham Town        -     Started             90    0    0    6.40
+2028-02-29   Notts County           -     Started  off 55     55    0    0    7.00
+2028-03-07   Barnet                 -     Started  off 82     82    0    1    7.20
+2028-03-11   York City              -     Started  off 62     62    0    0    6.70
+2028-03-25   Gillingham             -     -                    -    0    0       -
+2028-04-11   Bristol Rovers         -     Started             90    0    0    6.90
+2028-04-14   Rotherham United       -     Started  off 43     43    0    0    6.50
+2028-04-19   Burton Albion          -     Sub on 89            1    0    0       -
+2028-04-22   Bromley                -     Sub on 62           28    0    0    6.60
+2028-04-29   Grimsby Town           -     Sub on 90            0    0    0       -
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  AFC Fylde
+    starts 1  goals 0  assists 2  avg rating 6.82  minutes 1394
+  2025  non_competitive  AFC Fylde
+    starts 2  goals 1  assists 0  avg rating 6.92  minutes 202
+  2025  cup  AFC Fylde
+    starts 1  goals 0  assists 1  avg rating 6.97  minutes 242
+  2026  league  AFC Fylde
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league  Spennymoor Town
+    starts 36  goals 6  assists 6  avg rating 7.02  minutes 2813
+  2026  non_competitive  Spennymoor Town
+    starts 5  goals 1  assists 2  avg rating 7.48  minutes 430
+  2026  cup  Spennymoor Town
+    starts 1  goals 0  assists 0  avg rating 6.65  minutes 135
+
+==============================================================================
+ARCHIE WHITEHALL  -  21 Y  -  ENGLAND
+==============================================================================
+Positions     : MC (Natural); DM (Accomplished)
+Personality   : Fairly Sporting
+This season   : 20 starts, 17 sub, 1908 min, 2 goals, 8 assists, avg rating 6.99
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2026-07-21
+Born          : 2006-05-21   Height: 184 cm
+Foot          : Right (L 12 / R 20)
+Contract      : 2026-07-21 to 2029-06-30  wage EUR 5,200/mo  Regular starter
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (06/10/26)
+  [Technical]
+Corners                   6.6             -0.8
+Crossing                 10.2             -0.4
+Dribbling                 9.6             +0.0
+Finishing                 9.4             -0.2
+First touch              10.2             -0.2
+Free kick taking          5.2             -0.8
+Heading                   7.8             -0.2
+Long shots                8.2             +0.4
+Long throws               2.6             -0.2
+Marking                   6.0             -0.4
+Passing                  12.0             +0.4
+Penalty taking            6.0             -1.0
+Tackling                  5.8             +0.0
+Technique                11.2             +0.6
+  [Mental]
+Aggr                      8.0             +0.0
+Anticipation             10.0             +0.0
+Bravery                   9.0             +0.0
+Composure                11.2             -0.2
+Concentration            11.8             -0.2
+Decisions                10.0             +0.0
+Determination            13.0             +0.0
+Flair                     7.2             +0.0
+Leadership                8.8             +0.8
+Off the ball              9.6             +0.2
+Positioning              10.8             -0.2
+Teamwork                  8.0             -0.2
+Vision                    9.6             +0.6
+Work rate                13.0             +1.0
+  [Physical]
+Acceleration             11.6             +0.2
+Agility                  10.6             +0.0
+Balance                  11.0             -0.2
+Jumping reach            11.4             +0.0
+Natural fitness          11.4             +0.0
+Pace                     12.4             +0.2
+Stamina                  11.2             -0.2
+Strength                 10.8             +0.0
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2028-01-04   Preston North End      -     Sub on 34           56    0    0    7.60
+2028-01-15   Scunthorpe United      -     -                    -    0    0       -
+2028-01-22   Walsall                -     -                    -    0    0       -
+2028-01-26   Shrewsbury Town        -     Sub on 57           33    0    0    6.60
+2028-01-29   Harrogate Town         -     -                    -    0    0       -
+2028-02-01   Shrewsbury Town        -     Sub on 64           26    0    0    6.60
+2028-02-05   Northampton Town       -     Started             90    0    0    6.90
+2028-02-12   Stevenage              -     -                    -    0    0       -
+2028-02-19   Rochdale               -     -                    -    0    0       -
+2028-02-23   Sheffield Wednesday    -     Started             90    0    1    7.80
+2028-02-26   Cheltenham Town        -     Started  off 60     60    0    0    6.40
+2028-02-29   Notts County           -     -                    -    0    0       -
+2028-03-07   Barnet                 -     -                    -    0    0       -
+2028-03-11   York City              -     Sub on 62           28    0    0    6.90
+2028-03-25   Gillingham             -     Sub on 83            7    0    0       -
+2028-04-11   Bristol Rovers         -     Sub on 64           26    0    0    6.70
+2028-04-14   Rotherham United       -     -                    -    0    0       -
+2028-04-19   Burton Albion          -     Sub on 89            1    0    0       -
+2028-04-22   Bromley                -     Sub on 73           17    0    0    6.90
+2028-04-29   Grimsby Town           -     -                    -    0    0       -
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Nottingham Forest
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Nottingham Forest
+    starts 19  goals 2  assists 4  avg rating 6.74  minutes 1875
+  2025  league  Spennymoor Town
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league  Nottingham Forest
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league  Spennymoor Town
+    starts 44  goals 10  assists 8  avg rating 7.20  minutes 3210
+  2026  non_competitive  Spennymoor Town
+    starts 3  goals 1  assists 2  avg rating 7.37  minutes 198
+  2026  cup  Spennymoor Town
+    starts 2  goals 1  assists 0  avg rating 6.90  minutes 234
+
+==============================================================================
+FREDDIE LANE  -  20 Y  -  ENGLAND
+==============================================================================
+Positions     : AML (Natural); AMR (Natural); ST (Accomplished); AMC (Accomplished); ML (Competent); MR (Competent)
+Personality   : Balanced
+This season   : 25 starts, 24 sub, 2258 min, 6 goals, 2 assists, avg rating 6.72
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2024-07-01
+Born          : 2007-09-24   Height: 182 cm
+Foot          : Right (L 9 / R 20)
+Contract      : 2026-04-06 to 2029-06-30  wage EUR 10,075/mo  Youngster  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (05/10/27)
+  [Technical]
+Corners                   8.0             +0.0
+Crossing                  8.2             +0.0
+Dribbling                 9.6             +0.0
+Finishing                 9.6             +0.0
+First touch              14.6             +0.2
+Free kick taking          6.0             +0.0
+Heading                   8.2             +0.2
+Long shots                6.4             +0.2
+Long throws               2.2             -0.4
+Marking                   5.4             +0.2
+Passing                   7.6             +0.4
+Penalty taking            2.0             +0.0
+Tackling                  7.8             +0.0
+Technique                11.0             +0.0
+  [Mental]
+Aggr                     15.0             +0.0
+Anticipation              9.8             +0.6
+Bravery                   7.8             +0.2
+Composure                10.6             +1.4
+Concentration             8.8             +0.2
+Decisions                 9.0             +0.8
+Determination            13.0             +0.0
+Flair                    14.8             +0.2
+Leadership                9.6             +0.2
+Off the ball             11.4             +0.4
+Positioning               6.8             +0.4
+Teamwork                  8.2             +0.2
+Vision                    5.4             +0.4
+Work rate                 5.4             +0.0
+  [Physical]
+Acceleration             14.4             +0.6
+Agility                  12.2             +0.2
+Balance                  13.6             +0.4
+Jumping reach            10.0             -0.2
+Natural fitness           9.4             +0.2
+Pace                     11.8             +0.4
+Stamina                  10.4             +0.6
+Strength                  6.6             +0.0
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2027-08-17   LOSC Lille             -     -                    -    0    0       -
+2027-08-20   Bristol City           -     -                    -    0    0       -
+2028-01-04   Preston North End      -     Sub on 45           45    0    0    7.00
+2028-01-15   Scunthorpe United      -     Started             90    0    1    7.40
+2028-01-22   Walsall                -     Sub on 45           45    0    0    6.50
+2028-01-26   Shrewsbury Town        -     Started  off 57     57    0    0    6.40
+2028-01-29   Harrogate Town         -     Started  off 55     55    0    0    6.10
+2028-02-01   Shrewsbury Town        -     Started  off 45     45    0    0    6.40
+2028-02-05   Northampton Town       -     Sub on 56           34    1    0    7.60
+2028-02-12   Stevenage              -     Started  off 64     64    0    0    6.40
+2028-02-19   Rochdale               -     Started             90    1    0    7.50
+2028-02-23   Sheffield Wednesday    -     Started  off 55     55    0    0    6.70
+2028-02-26   Cheltenham Town        -     Started  off 45     45    0    0    6.50
+2028-02-29   Notts County           -     Started  off 55     55    0    0    6.40
+2028-03-07   Barnet                 -     Sub on 82            8    0    0       -
+2028-03-11   York City              -     Sub on 62           28    0    0    6.70
+2028-03-25   Gillingham             -     Sub on 63           27    0    0    6.60
+2028-04-11   Bristol Rovers         -     Sub on 52           38    0    0    6.20
+2028-04-14   Rotherham United       -     Started  off 45     45    0    0    6.20
+2028-04-19   Burton Albion          -     Sub on 65           25    0    1    7.40
+2028-04-22   Bromley                -     Sub on 73           17    0    0    6.60
+2028-04-29   Grimsby Town           -     Sub on 73           17    0    0    6.60
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Leeds United
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Leeds United
+    starts 27  goals 7  assists 2  avg rating 6.85  minutes 2181
+  2026  league  Leeds United
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Leeds United
+    starts 14  goals 1  assists 3  avg rating 6.75  minutes 1246
+  2027  league  Leeds United
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive  Leeds United
+    starts 2  goals 1  assists 0  avg rating 6.70  minutes 270
+
+==============================================================================
+NSEMI BASSEGA  -  20 Y  -  ENGLAND
+==============================================================================
+Positions     : AMR (Natural); MR (Accomplished); ST (Accomplished); AML (Competent); ML (Awkward)
+Personality   : Balanced
+This season   : 4 starts, 14 sub, 694 min, 3 goals, 0 assists, avg rating 6.72
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2025-07-01
+Born          : 2008-03-29   Height: 186 cm
+Foot          : Right (L 9 / R 20)
+Contract      : 2025-09-05 to 2028-06-30  wage EUR 4,658/mo  Breakthrough prospect  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (13/01/28)
+  [Technical]
+Corners                   1.2             +0.0
+Crossing                  9.4             +0.8
+Dribbling                11.8             +0.0
+Finishing                10.6             +0.0
+First touch              12.4             +0.2
+Free kick taking          3.6             +0.0
+Heading                   5.0             +0.0
+Long shots                6.6             +0.8
+Long throws               0.8             +0.0
+Marking                   6.8             +1.0
+Passing                   7.2             +0.6
+Penalty taking            0.2             +0.0
+Tackling                  5.8             +0.4
+Technique                 9.2             +0.0
+  [Mental]
+Aggr                      8.0             +0.0
+Anticipation              6.6             +0.6
+Bravery                   2.6             +0.0
+Composure                 5.6             +0.6
+Concentration             7.4             +0.2
+Decisions                12.4             +0.4
+Determination            14.0             +0.0
+Flair                    11.6             +0.2
+Leadership               12.4             +0.8
+Off the ball             11.0             +0.6
+Positioning               4.6             +0.8
+Teamwork                  6.6             +0.0
+Vision                    7.6             +1.6
+Work rate                 8.2             +0.4
+  [Physical]
+Acceleration             13.8             +1.0
+Agility                  13.8             +0.8
+Balance                   8.8             +0.0
+Jumping reach            10.0             +0.0
+Natural fitness          10.2             +0.2
+Pace                     13.6             +0.4
+Stamina                  11.8             +0.4
+Strength                  6.8             +0.6
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2027-09-03   Swansea City           -     Started             90    0    0    6.50
+2027-09-10   West Bromwich Albion   -     Started             90    0    0    7.50
+2027-09-17   Millwall               -     -                    -    0    0       -
+2027-09-24   Derby County           -     -                    -    0    0       -
+2027-09-28   Stoke City             -     -                    -    0    0       -
+2027-10-01   Ipswich Town           -     Started             90    0    0    6.40
+2027-10-05   Fulham                 -     Sub on 56           34    1    0    7.60
+2027-10-08   FCV Grace Dieu         -     -                    -    0    0       -
+2027-10-15   Bolton Wanderers       -     Started             90    1    0    6.90
+2027-10-29   Reading                -     Started  off 64     64    0    0    6.90
+2027-11-05   Queens Park Rangers    -     Sub on 64           26    0    0    6.50
+2027-11-12   Coventry City          -     Started             90    1    0    7.20
+2027-11-19   Wigan Athletic         -     Started             90    0    0    6.50
+2027-11-26   Charlton Athletic      -     -                    -    0    0       -
+2027-12-03   Barnsley               -     Sub on 31           59    0    0    6.20
+2027-12-10   Colchester United      -     Sub on 62           28    0    0    6.60
+2027-12-17   Watford                -     Started             90    0    0    7.40
+2027-12-22   Crewe Alexandra        -     -                    -    0    0       -
+2027-12-31   West Ham United        -     -                    -    0    0       -
+2028-01-07   Fleetwood Town         -     Started             90    0    0    7.00
+2028-01-15   Scunthorpe United      -     Sub on 52           38    0    0    6.40
+2028-01-22   Walsall                -     Started             90    0    0    6.10
+2028-01-26   Shrewsbury Town        -     -                    -    0    0       -
+2028-01-29   Harrogate Town         -     Sub on 45           45    0    0    6.90
+2028-02-01   Shrewsbury Town        -     Sub on 64           26    1    0    7.70
+2028-02-05   Northampton Town       -     Started             90    0    0    7.10
+2028-02-12   Stevenage              -     Sub on 64           26    1    0    7.30
+2028-02-19   Rochdale               -     Sub on 68           22    0    0    6.40
+2028-02-23   Sheffield Wednesday    -     Sub on 67           23    0    0    6.60
+2028-02-26   Cheltenham Town        -     Started  off 60     60    0    0    6.90
+2028-02-29   Notts County           -     Sub on 62           28    0    0    6.60
+2028-03-07   Barnet                 -     Sub on 20           70    1    0    7.20
+2028-03-11   York City              -     Started  off 62     62    0    0    6.30
+2028-03-25   Gillingham             -     Sub on 83            7    0    0       -
+2028-04-11   Bristol Rovers         -     Sub on 45           45    0    0    6.30
+2028-04-14   Rotherham United       -     Sub on 45           45    0    0    6.30
+2028-04-19   Burton Albion          -     Sub on 76           14    0    0       -
+2028-04-22   Bromley                -     Sub on 87            3    0    0       -
+2028-04-29   Grimsby Town           -     Sub on 90            0    0    0       -
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Wycombe Wanderers
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Wycombe Wanderers
+    starts 20  goals 5  assists 3  avg rating 6.87  minutes 1733
+  2025  cup  Wycombe Wanderers
+    starts 0  goals 0  assists 0  avg rating 6.60  minutes 113
+  2026  league  Wycombe Wanderers
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Wycombe Wanderers
+    starts 3  goals 1  assists 1  avg rating 6.50  minutes 251
+  2026  league  Weston-super-Mare
+    starts 38  goals 4  assists 17  avg rating 7.14  minutes 3117
+  2026  cup  Weston-super-Mare
+    starts 8  goals 2  assists 5  avg rating 7.31  minutes 705
+  2027  league  Weston-super-Mare
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league  Wycombe Wanderers
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive  Wycombe Wanderers
+    starts 13  goals 2  assists 1  avg rating 6.74  minutes 1254
+  2027  cup  Wycombe Wanderers
+    starts 0  goals 1  assists 0  avg rating 7.60  minutes 34
+
+==============================================================================
+ELVI ZIMUANGANA  -  19 Y  -  DR CONGO
+==============================================================================
+Positions     : ST (Natural); MC (Awkward)
+Personality   : Balanced
+This season   : 19 starts, 29 sub, 2398 min, 17 goals, 3 assists, avg rating 6.96
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2020-07-01
+Born          : 2008-06-26   Height: 186 cm
+Foot          : Right (L 8 / R 20)
+Contract      : 2025-06-02 to 2029-06-30  wage EUR 650/mo  Youngster  Youth
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   5.0             +0.0
+Crossing                  6.0             +0.4
+Dribbling                13.2             +0.0
+Finishing                13.4             +0.0
+First touch              10.6             +1.2
+Free kick taking          4.4             -0.2
+Heading                   7.4             +0.2
+Long shots                4.4             +0.2
+Long throws               2.4             +0.0
+Marking                   2.0             +0.4
+Passing                   7.8             +0.4
+Penalty taking            6.0             +0.2
+Tackling                  0.6             +0.4
+Technique                 6.6             +0.8
+  [Mental]
+Aggr                     10.0             +0.0
+Anticipation             12.0             +1.6
+Bravery                   4.6             +0.0
+Composure                12.2             +1.2
+Concentration             4.0             +0.2
+Decisions                10.4             +0.6
+Determination            12.0             +1.0
+Flair                    13.8             +0.2
+Leadership               11.0             +1.0
+Off the ball             11.6             +1.0
+Positioning               5.2             +0.4
+Teamwork                 11.2             +0.2
+Vision                    8.8             +0.8
+Work rate                 7.0             +0.0
+  [Physical]
+Acceleration             14.8             +0.4
+Agility                  10.2             +0.0
+Balance                  10.0             +0.2
+Jumping reach            10.8             +0.0
+Natural fitness          13.8             +0.0
+Pace                     12.8             +0.4
+Stamina                   8.2             +0.2
+Strength                  7.8             +0.2
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2027-07-28   KSK Heist              -     -                    -    0    0       -
+2027-07-31   KFC Hoger Op Kalken    -     -                    -    0    0       -
+2027-09-23   -                      -     Started  off 45     45    1    0    7.40
+2027-09-27   -                      -     Started  off 47     47    1    0    7.20
+2028-01-04   Preston North End      -     Sub on 74           16    0    0    6.60
+2028-01-15   Scunthorpe United      -     Sub on 69           21    0    0    6.60
+2028-01-22   Walsall                -     Sub on 71           19    0    0    6.50
+2028-01-26   Shrewsbury Town        -     Sub on 45           45    0    1    7.40
+2028-01-29   Harrogate Town         -     Sub on 45           45    0    0    6.40
+2028-02-01   Shrewsbury Town        -     Started             90    0    0    6.30
+2028-02-05   Northampton Town       -     Started             90    1    0    7.70
+2028-02-12   Stevenage              -     -                    -    0    0       -
+2028-02-19   Rochdale               -     Sub on 55           35    0    0    6.40
+2028-02-23   Sheffield Wednesday    -     Sub on 55           35    0    0    6.60
+2028-02-26   Cheltenham Town        -     Started             90    1    0    7.80
+2028-02-29   Notts County           -     Sub on 55           35    0    0    6.90
+2028-03-07   Barnet                 -     Sub on 72           18    0    0    6.50
+2028-03-11   York City              -     Started             90    2    0    8.30
+2028-03-25   Gillingham             -     Sub on 63           27    0    0    6.60
+2028-04-11   Bristol Rovers         -     Sub on 64           26    0    0    6.40
+2028-04-14   Rotherham United       -     Sub on 57           33    0    0    6.80
+2028-04-19   Burton Albion          -     Sub on 76           14    0    0    7.00
+2028-04-22   Bromley                -     Sub on 62           28    0    0    6.80
+2028-04-29   Grimsby Town           -     Sub on 90            0    0    0       -
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Helmond Sport
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Helmond Sport
+    starts 1  goals 0  assists 0  avg rating 6.67  minutes 188
+  2026  league  Helmond Sport
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Helmond Sport
+    starts 0  goals 0  assists 0  avg rating 6.93  minutes 246
+  2027  league  Helmond Sport
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive  Helmond Sport
+    starts 0  goals 0  assists 0  avg rating 6.40  minutes 24
+
+==============================================================================
+CHRISTY GROGAN  -  22 Y  -  REPUBLIC OF IRELAND
+==============================================================================
+Positions     : DC (Natural)
+Personality   : Balanced
+This season   : 21 starts, 8 sub, 2054 min, 1 goals, 0 assists, avg rating 6.90
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2025-07-01
+Born          : 2005-10-27   Height: 194 cm
+Foot          : Right (L 9 / R 20)
+Contract      : 2026-05-22 to 2028-06-30  wage EUR 4,550/mo  Surplus to requirements  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (21/08/27)
+  [Technical]
+Corners                   2.2             -0.2
+Crossing                  0.2             -0.2
+Dribbling                 2.2             +0.0
+Finishing                 1.6             -0.2
+First touch               5.8             -0.2
+Free kick taking          0.2             +0.0
+Heading                  11.4             +0.0
+Long shots                2.6             -0.2
+Long throws               0.8             -0.2
+Marking                  13.2             -0.2
+Passing                   5.6             -0.2
+Penalty taking            3.0             +0.0
+Tackling                  9.0             -0.2
+Technique                 3.0             +0.0
+  [Mental]
+Aggr                     15.0             +0.0
+Anticipation              8.4             +0.0
+Bravery                  11.6             +0.0
+Composure                 3.8             -0.2
+Concentration             9.2             +0.2
+Decisions                13.8             +0.0
+Determination             2.6             +0.0
+Flair                     5.2             +0.2
+Leadership                9.8             +0.2
+Off the ball              2.8             -0.2
+Positioning              12.6             -0.2
+Teamwork                  6.2             +0.2
+Vision                    5.0             +0.0
+Work rate                 6.6             -0.2
+  [Physical]
+Acceleration              8.2             +0.2
+Agility                   7.6             -0.2
+Balance                   7.6             -0.2
+Jumping reach            13.4             -0.2
+Natural fitness           9.0             +0.0
+Pace                     10.0             +0.4
+Stamina                   4.8             -0.2
+Strength                 10.8             -0.2
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2027-08-02   Stockton Town          -     Started             90    0    0    6.50
+2028-01-04   Preston North End      -     -                    -    0    0       -
+2028-01-15   Scunthorpe United      -     -                    -    0    0       -
+2028-01-22   Walsall                -     -                    -    0    0       -
+2028-01-26   Shrewsbury Town        -     Sub on 45           45    0    0    6.80
+2028-01-29   Harrogate Town         -     Started             90    0    0    6.80
+2028-02-01   Shrewsbury Town        -     -                    -    0    0       -
+2028-02-05   Northampton Town       -     Started             90    0    0    7.00
+2028-02-12   Stevenage              -     Sub on 64           26    0    0    6.80
+2028-02-19   Rochdale               -     Sub on 68           22    0    0    6.60
+2028-02-23   Sheffield Wednesday    -     -                    -    0    0       -
+2028-02-26   Cheltenham Town        -     Started             90    0    0    6.80
+2028-02-29   Notts County           -     -                    -    0    0       -
+2028-03-07   Barnet                 -     Started  off 82     82    0    0    7.20
+2028-03-11   York City              -     -                    -    0    0       -
+2028-03-25   Gillingham             -     Started             90    0    0    7.30
+2028-04-11   Bristol Rovers         -     -                    -    0    0       -
+2028-04-14   Rotherham United       -     Sub on 72           18    0    0    6.70
+2028-04-19   Burton Albion          -     -                    -    0    0       -
+2028-04-22   Bromley                -     -                    -    0    0       -
+2028-04-29   Grimsby Town           -     -                    -    0    0       -
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Stockport County
+    starts 0  goals 0  assists 0  minutes 0
+  2025  league  Aldershot Town
+    starts 6  goals 0  assists 0  avg rating 6.82  minutes 676
+  2025  non_competitive  Aldershot Town
+    starts 3  goals 0  assists 0  avg rating 7.00  minutes 244
+  2025  cup  Aldershot Town
+    starts 0  goals 0  assists 0  avg rating 6.60  minutes 46
+  2025  league  Stockport County
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league  Stockport County
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Stockport County
+    starts 2  goals 1  assists 0  avg rating 6.97  minutes 214
+  2026  league  Tranmere Rovers
+    starts 23  goals 0  assists 0  avg rating 6.60  minutes 1959
+  2026  cup  Tranmere Rovers
+    starts 5  goals 0  assists 0  avg rating 6.52  minutes 416
+  2026  league  Stockport County
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Stockport County
+    starts 2  goals 1  assists 0  avg rating 6.97  minutes 214
+  2027  league  Stockport County
+    starts 0  goals 0  assists 0  minutes 0
+  2027  non_competitive  Stockport County
+    starts 2  goals 0  assists 0  avg rating 6.95  minutes 175
+
+==============================================================================
+DENICHE HILL  -  24 Y  -  BERMUDA
+==============================================================================
+Positions     : DL (Natural); WBL (Natural); ML (Competent); AML (Competent); MC (Awkward); AMC (Awkward)
+Personality   : Fairly Determined
+This season   : 16 starts, 20 sub, 1939 min, 1 goals, 5 assists, avg rating 6.84
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2026-07-17
+Born          : 2004-03-11   Height: 174 cm
+Foot          : Left (L 20 / R 9)
+Contract      : 2026-07-17 to 2028-06-30  wage EUR 10,292/mo  Squad player
+Traits        : Knocks ball past opponent
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (06/10/26)
+  [Technical]
+Corners                   5.6             -1.2
+Crossing                  9.8             +0.8
+Dribbling                 9.2             -0.2
+Finishing                 0.2             +0.0
+First touch               7.2             -0.2
+Free kick taking          6.4             -1.4
+Heading                   8.0             -0.2
+Long shots                2.0             +0.6
+Long throws               7.4             -1.2
+Marking                  10.0             +0.0
+Passing                   7.4             -0.2
+Penalty taking            3.4             -0.6
+Tackling                  8.4             +0.0
+Technique                 7.2             -0.2
+  [Mental]
+Aggr                     14.0             +0.0
+Anticipation              9.0             +0.8
+Bravery                   9.8             +0.0
+Composure                 6.8             +0.0
+Concentration             9.8             +0.0
+Decisions                 8.4             +0.4
+Determination            16.0             +0.0
+Flair                     7.2             +0.2
+Leadership                3.8             +0.4
+Off the ball              9.4             +0.2
+Positioning               8.6             +0.6
+Teamwork                 14.0             -0.2
+Vision                    6.4             +0.2
+Work rate                11.4             -0.2
+  [Physical]
+Acceleration             13.6             -0.2
+Agility                  11.0             -0.2
+Balance                   7.0             +0.0
+Jumping reach             5.8             -0.4
+Natural fitness          11.0             +0.0
+Pace                     14.0             -0.2
+Stamina                  10.8             +0.0
+Strength                  7.8             -0.2
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2026-09-25   -                      -     Started             90    1    1    8.30
+2026-09-29   -                      -     Started             90    0    0    7.00
+2026-10-02   -                      -     Started             90    0    1    7.60
+2026-10-06   -                      -     Started             90    0    0    6.90
+2026-11-13   -                      -     Started             90    0    0    7.70
+2026-11-17   -                      -     Started             90    0    0    6.40
+2027-03-27   -                      -     Started             90    0    0    6.80
+2027-03-30   -                      -     Started             90    0    0    7.40
+2027-06-11   -                      -     Started             90    0    0    6.70
+2027-06-21   -                      -     Started             90    0    0    5.20
+2027-06-25   -                      -     Started             90    0    0    5.40
+2027-06-29   -                      -     Started             90    0    0    6.30
+2027-11-12   -                      -     Started             90    0    0    7.10
+2027-11-16   -                      -     Started             90    1    1    8.90
+2028-01-04   Preston North End      -     -                    -    0    0       -
+2028-01-15   Scunthorpe United      -     Sub on 52           38    0    0    6.60
+2028-01-22   Walsall                -     Sub on 71           19    0    0    6.70
+2028-01-26   Shrewsbury Town        -     -                    -    0    0       -
+2028-01-29   Harrogate Town         -     Started             90    0    0    6.80
+2028-02-01   Shrewsbury Town        -     -                    -    0    0       -
+2028-02-05   Northampton Town       -     Started  off 76     76    0    1    7.30
+2028-02-12   Stevenage              -     -                    -    0    0       -
+2028-02-19   Rochdale               -     -                    -    0    0       -
+2028-02-23   Sheffield Wednesday    -     -                    -    0    0       -
+2028-02-26   Cheltenham Town        -     -                    -    0    0       -
+2028-02-29   Notts County           -     -                    -    0    0       -
+2028-03-07   Barnet                 -     -                    -    0    0       -
+2028-03-11   York City              -     -                    -    0    0       -
+2028-03-25   Gillingham             -     -                    -    0    0       -
+2028-04-11   Bristol Rovers         -     -                    -    0    0       -
+2028-04-14   Rotherham United       -     Started             90    0    0    6.50
+2028-04-19   Burton Albion          -     Started             90    0    0    6.30
+2028-04-22   Bromley                -     -                    -    0    0       -
+2028-04-29   Grimsby Town           -     -                    -    0    0       -
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Buxton
+    starts 20  goals 0  assists 4  avg rating 6.89  minutes 2040
+  2025  non_competitive  Buxton
+    starts 3  goals 0  assists 0  avg rating 6.72  minutes 259
+  2025  cup  Buxton
+    starts 5  goals 1  assists 0  avg rating 7.10  minutes 450
+  2025  international  Buxton
+    starts 12  goals 0  assists 1  avg rating 6.83  minutes 1047
+  2026  league  Buxton
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league  Spennymoor Town
+    starts 26  goals 2  assists 5  avg rating 6.78  minutes 1970
+  2026  non_competitive  Spennymoor Town
+    starts 4  goals 1  assists 1  avg rating 7.65  minutes 267
+  2026  cup  Spennymoor Town
+    starts 4  goals 0  assists 2  avg rating 6.63  minutes 290
+  2026  international  Spennymoor Town
+    starts 10  goals 1  assists 2  avg rating 7.00  minutes 900
+
+==============================================================================
+DENIS MASTERSON  -  18 Y  -  REPUBLIC OF IRELAND
+==============================================================================
+Positions     : MC (Natural); AMC (Natural); ST (Natural)
+Personality   : Perfectionist
+This season   : 2 starts, 3 sub, 216 min, 2 goals, 0 assists, avg rating 7.00
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : -
+Born          : 2009-10-04   Height: 157 cm
+Foot          : Right (L 12 / R 20)
+Contract      : 2027-08-17 to 2029-06-30  wage EUR 1,842/mo  Breakthrough prospect  Full time
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (06/10/26)
+  [Technical]
+Corners                   6.2             +0.4
+Crossing                  5.6             +0.2
+Dribbling                 8.0             +2.0
+Finishing                 8.6             +0.4
+First touch              10.0             +1.0
+Free kick taking          5.4             +0.8
+Heading                  10.0             +1.0
+Long shots                6.4             +1.4
+Long throws               2.8             -0.2
+Marking                   5.2             -0.2
+Passing                  11.2             +1.2
+Penalty taking            8.6             +2.8
+Tackling                  8.2             +0.2
+Technique                11.0             +0.0
+  [Mental]
+Aggr                     11.0             +0.0
+Anticipation              8.0             +1.4
+Bravery                  10.8             +0.0
+Composure                 8.0             +2.4
+Concentration             9.2             +0.2
+Decisions                14.0             +0.8
+Determination            17.0             +0.0
+Flair                    14.6             +0.4
+Leadership                4.8             +0.6
+Off the ball              6.6             +1.2
+Positioning               7.0             +1.0
+Teamwork                  8.6             +1.0
+Vision                   14.4             +0.6
+Work rate                11.0             +0.6
+  [Physical]
+Acceleration             11.2             +2.6
+Agility                   8.0             +2.0
+Balance                  10.6             +4.4
+Jumping reach             3.0             +0.0
+Natural fitness          16.0             +0.0
+Pace                     11.4             +3.6
+Stamina                  11.2             +2.6
+Strength                  8.4             +4.2
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2026-11-11   -                      -     Started             90    0    2    6.80
+2026-11-14   -                      -     Started  off 72     72    0    0    6.40
+2026-11-17   -                      -     Started  off 77     77    0    0    6.40
+2027-03-24   -                      -     Started             90    0    0    6.70
+2027-03-27   -                      -     Started  off 64     64    0    0    6.90
+2027-03-30   -                      -     Started  off 62     62    0    0    6.60
+2027-10-16   Chesterfield           -     Started             90    0    0    6.30
+2027-10-23   Stockport County       -     Started             90    0    0    6.70
+2027-10-27   Rochdale               -     Started             90    0    0    6.50
+2027-11-06   Grimsby Town           -     Started             90    0    0    6.80
+2027-11-10   -                      -     Started             90    2    0    8.30
+2027-11-13   -                      -     Started             90    2    1    9.00
+2027-11-16   -                      -     Started             90    1    0    8.60
+2027-11-20   Bradford City          -     Started             90    1    1    8.70
+2027-11-23   AFC Newbiggin          -     Started             90    0    1    7.60
+2027-12-04   South Shields          -     Started             90    1    0    7.60
+2028-01-01   Morecambe              -     Started             90    0    0    6.60
+2028-01-04   Preston North End      -     -                    -    0    0       -
+2028-01-15   Scunthorpe United      -     -                    -    0    0       -
+2028-01-15   Carlisle United        -     Started             90    0    0    6.60
+2028-01-18   Stockton Town          -     Started             90    2    0    9.90
+2028-01-22   Walsall                -     -                    -    0    0       -
+2028-01-24   AFC Newbiggin          -     Started             90    0    0    7.00
+2028-01-26   Shrewsbury Town        -     -                    -    0    0       -
+2028-01-29   Harrogate Town         -     -                    -    0    0       -
+2028-01-29   Hull City              -     Started             90    0    0    6.30
+2028-02-01   Shrewsbury Town        -     -                    -    0    0       -
+2028-02-03   Durham United          -     Started             90    1    2    8.80
+2028-02-05   Northampton Town       -     -                    -    0    0       -
+2028-02-07   Dunbar United          -     Started             90    0    0    6.90
+2028-02-12   Stevenage              -     -                    -    0    0       -
+2028-02-19   Rochdale               -     -                    -    0    0       -
+2028-02-23   Sheffield Wednesday    -     -                    -    0    0       -
+2028-02-26   Cheltenham Town        -     -                    -    0    0       -
+2028-02-26   Blyth Spartans         -     Started             90    0    0    6.60
+2028-02-29   Notts County           -     -                    -    0    0       -
+2028-03-04   Crook Town             -     Started             90    1    0    7.60
+2028-03-07   Barnet                 -     -                    -    0    0       -
+2028-03-11   York City              -     -                    -    0    0       -
+2028-03-11   AFC Fylde              -     Started             90    0    0    6.50
+2028-03-15   Esh Winning            -     Started  off 86     86    0    2    8.80
+2028-03-22   -                      -     Started             90    0    1    6.90
+2028-03-25   Gillingham             -     -                    -    0    0       -
+2028-03-25   -                      -     Started             90    0    0    6.40
+2028-03-28   -                      -     Started             90    0    0    6.70
+2028-04-08   Bamber Bridge          -     Started             90    0    0    7.70
+2028-04-11   Bristol Rovers         -     -                    -    0    0       -
+2028-04-14   Rotherham United       -     -                    -    0    0       -
+2028-04-19   Burton Albion          -     -                    -    0    0       -
+2028-04-22   Bromley                -     -                    -    0    0       -
+2028-04-22   Blackpool              -     Started             90    0    0    7.40
+2028-04-29   Grimsby Town           -     -                    -    0    0       -
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2026  league
+    starts 0  goals 0  assists 0  minutes 0
+  2025  league  Spennymoor Town
+    starts 0  goals 0  assists 0  minutes 0
+  2025  non_competitive  Spennymoor Town
+    starts 1  goals 0  assists 2  avg rating 8.50  minutes 90
+  2026  league  Spennymoor Town
+    starts 0  goals 0  assists 0  minutes 0
+  2026  non_competitive  Spennymoor Town
+    starts 42  goals 28  assists 28  avg rating 7.85  minutes 3760
+
+==============================================================================
+DENVER WEATHERSON  -  17 Y  -  ENGLAND
+==============================================================================
+Positions     : ST (Natural); AML (Accomplished); AMC (Accomplished); AMR (Awkward)
+Personality   : Fairly Professional
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : -
+Born          : 2011-03-06   Height: 182 cm
+Foot          : Left (L 20 / R 10)
+Contract      : 2028-03-06 to ?  wage EUR 0/mo  Future prospect
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val vs First (27/04/27)
+  [Technical]
+Corners                   3.6             -1.0
+Crossing                  7.8             +0.2
+Dribbling                 9.4             +0.0
+Finishing                 5.2             -0.2
+First touch               7.8             +0.2
+Free kick taking          3.8             -0.6
+Heading                   4.8             +0.2
+Long shots                5.2             -0.2
+Long throws               4.0             -0.6
+Marking                   4.0             +0.0
+Passing                  10.4             +0.0
+Penalty taking            2.6             +0.2
+Tackling                  4.2             -0.2
+Technique                11.8             +0.4
+  [Mental]
+Aggr                     12.0             +0.0
+Anticipation              5.2             -0.2
+Bravery                   8.0             +0.0
+Composure                 5.2             +1.4
+Concentration             5.8             +0.0
+Decisions                 3.8             -0.2
+Determination            12.0             +0.0
+Flair                    11.2             +0.2
+Leadership                7.6             +0.4
+Off the ball              9.2             +0.2
+Positioning               5.6             +0.8
+Teamwork                  6.4             +0.6
+Vision                    6.0             +0.0
+Work rate                 8.6             +0.2
+  [Physical]
+Acceleration             12.8             +0.8
+Agility                  11.0             +1.0
+Balance                  12.6             +1.0
+Jumping reach             8.4             -0.2
+Natural fitness          14.6             +0.4
+Pace                     13.2             +2.0
+Stamina                   8.2             +0.6
+Strength                  7.4             +2.0
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2027-11-13   Lincoln City           -     Started             90    0    1    7.00
+2027-11-20   Bradford City          -     Started             90    0    0    6.20
+2027-11-23   AFC Newbiggin          -     Started             90    4    0   10.00
+2027-12-04   South Shields          -     Started             90    1    0    7.40
+2027-12-18   Huddersfield Town      -     Started             90    0    0    6.20
+2028-01-01   Morecambe              -     Started             90    1    0    8.20
+2028-01-04   Preston North End      -     -                    -    0    0       -
+2028-01-15   Scunthorpe United      -     -                    -    0    0       -
+2028-01-15   Carlisle United        -     Started             90    0    1    7.10
+2028-01-18   Stockton Town          -     Started             90    2    2    9.70
+2028-01-22   Walsall                -     -                    -    0    0       -
+2028-01-24   AFC Newbiggin          -     Started             90    0    0    7.50
+2028-01-26   Shrewsbury Town        -     -                    -    0    0       -
+2028-01-29   Harrogate Town         -     -                    -    0    0       -
+2028-01-29   Hull City              -     Started             90    0    0    6.60
+2028-02-01   Shrewsbury Town        -     -                    -    0    0       -
+2028-02-03   Durham United          -     Started             90    1    0    8.50
+2028-02-05   Northampton Town       -     -                    -    0    0       -
+2028-02-07   Dunbar United          -     Started             90    0    0    6.60
+2028-02-12   Stevenage              -     -                    -    0    0       -
+2028-02-12   Salford City           -     Started             90    1    0    7.00
+2028-02-19   Rochdale               -     -                    -    0    0       -
+2028-02-23   Sheffield Wednesday    -     -                    -    0    0       -
+2028-02-26   Cheltenham Town        -     -                    -    0    0       -
+2028-02-26   Blyth Spartans         -     Started             90    1    2   10.00
+2028-02-29   Notts County           -     -                    -    0    0       -
+2028-03-04   Crook Town             -     Started             90    1    1    9.00
+2028-03-07   Barnet                 -     -                    -    0    0       -
+2028-03-11   York City              -     -                    -    0    0       -
+2028-03-11   AFC Fylde              -     Started             90    0    0    7.10
+2028-03-15   Esh Winning            -     Started             90    2    1    9.40
+2028-03-25   Gillingham             -     -                    -    0    0       -
+2028-03-25   Preston North End      -     Started             90    1    0    7.40
+2028-04-08   Bamber Bridge          -     Started             90    0    1    7.50
+2028-04-11   Bristol Rovers         -     -                    -    0    0       -
+2028-04-14   Rotherham United       -     -                    -    0    0       -
+2028-04-19   Burton Albion          -     -                    -    0    0       -
+2028-04-22   Bromley                -     -                    -    0    0       -
+2028-04-22   Blackpool              -     Started             90    0    0    6.60
+2028-04-29   Grimsby Town           -     -                    -    0    0       -
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2027  league
+    starts 0  goals 0  assists 0  minutes 0
+  2026  league  Spennymoor Town
+    starts 0  goals 0  assists 0  minutes 0
+
+------------------------------------------------------------------------------
+Generated by FM26 Squad Lens. ASCII text only. Contains only data the game shows in its UI.
+
+==============================================================================
+FM26 SQUAD LENS EXPORT - SPENNYMOOR TOWN
+==============================================================================
+Snapshot date : 2027-12-01
+Generated     : 2026-12-20
+Scope         : single player
+Players       : 1
+
+==============================================================================
+PEDRO ZENATTI  -  21 Y  -  BRAZIL
+==============================================================================
+Positions     : AMR (Natural); AML (Accomplished); MR (Competent); ST (Competent); AMC (Unconvincing)
+Personality   : Balanced
+This season   : 12 starts, 10 sub, 1228 min, 6 goals, 5 assists, avg rating 7.06
+
+PROFILE
+------------------------------------------------------------------------------
+Club          : Spennymoor Town
+Joined        : 2024-03-21
+Born          : 2006-07-18   Height: 170 cm
+Foot          : Left (L 20 / R 9)
+Contract      : 2025-01-17 to 2028-01-17  wage EUR 542/mo  Breakthrough prospect  Full time
+Traits        : Runs with ball down left
+
+ATTRIBUTES (1-20, one decimal, raw 1-100 / 5)
+------------------------------------------------------------------------------
+Attribute                 Val      vs 21/10/27    vs First (21/08/27)
+  [Technical]
+Corners                   4.6             +0.0                   +0.0
+Crossing                 13.0             +0.0                   +0.2
+Dribbling                12.6             +0.0                   +0.4
+Finishing                11.6             +0.0                   +0.2
+First touch              11.8             +0.0                   +0.2
+Free kick taking          3.0             +0.0                   +0.0
+Heading                   6.2             +0.0                   +0.0
+Long shots                7.6             +0.0                   +0.0
+Long throws               4.4             +0.0                   +0.0
+Marking                   6.4             +0.0                   +0.4
+Passing                   7.4             +0.0                   +0.0
+Penalty taking            5.2             +0.0                   +0.0
+Tackling                  5.6             +0.0                   +0.0
+Technique                 9.8             +0.0                   +0.2
+  [Mental]
+Aggr                     12.0             +0.0                   +0.0
+Anticipation             10.2             +0.0                   +0.6
+Bravery                   5.0             +0.0                   +0.0
+Composure                 8.4             +0.0                   +0.6
+Concentration             4.6             +0.0                   +0.2
+Decisions                 8.4             +0.0                   +0.4
+Determination            12.0             +1.0                   +1.0
+Flair                     8.8             +0.0                   +0.0
+Leadership                4.4             +0.0                   +0.0
+Off the ball              8.8             +0.0                   +0.0
+Positioning               5.6             +0.0                   +0.2
+Teamwork                  7.4             +0.0                   +0.0
+Vision                    8.4             +0.2                   +0.2
+Work rate                 8.8             +0.0                   +0.0
+  [Physical]
+Acceleration             14.2             +0.0                   +0.2
+Agility                  13.6             +0.0                   +0.0
+Balance                   9.4             +0.0                   +0.4
+Jumping reach             6.6             +0.0                   +0.0
+Natural fitness          10.0             +0.0                   +0.0
+Pace                     12.8             +0.0                   +0.0
+Stamina                  12.6             +0.0                   +0.0
+Strength                  3.4             +0.0                   +0.2
+
+MATCH LOG
+------------------------------------------------------------------------------
+Date         Opponent               Pos   Appearance         Min    G    A  Rating
+2027-07-31   Atletico Clube Goianiense SAF -     -                    -    0    0       -
+2027-09-04   Harrogate Town         -     Started             22    1    0    7.90
+2027-09-08   Sheffield Wednesday    -     Started             90    2    1    9.40
+2027-09-11   Northampton Town       -     Started             21    0    0    6.50
+2027-09-18   Stevenage              -     Started             53    0    0    6.70
+2027-10-05   Everton                -     Started             45    0    0    6.20
+2027-10-09   Fleetwood Town         -     Started             23    0    0    6.70
+2027-10-13   Barrow AFC             -     -                    -    0    0       -
+2027-10-16   Swindon Town           -     Started             37    0    0    6.80
+2027-10-20   Scunthorpe United      -     Started             90    0    1    7.80
+2027-10-23   Walsall                -     Started             25    0    0    7.00
+2027-10-26   Rochdale               -     -                    -    0    0       -
+2027-10-30   Salisbury              -     Started             62    0    0    6.90
+2027-11-03   Sheffield Wednesday    -     Started             25    2    0    8.50
+2027-11-06   Cheltenham Town        -     Started             90    0    1    8.00
+2027-11-09   Grimsby Town           -     Started             90    0    0    6.20
+2027-11-16   Newport County         -     Started             45    1    0    7.10
+2027-11-20   Bromley                -     Started             26    0    0    6.60
+2027-11-24   Doncaster Rovers       -     Started             75    0    1    7.40
+2027-11-27   Rotherham United       -     -                    -    0    0       -
+2027-11-30   Lincoln City           -     Started             90    0    0    6.70
+
+SEASON ARCHIVE
+------------------------------------------------------------------------------
+  2025  league  Gremio Novorizontino SAF
+    starts 0  goals 0  assists 0  avg rating 6.57  minutes 113
+  2025  non_competitive  Gremio Novorizontino SAF
+    starts 11  goals 2  assists 2  avg rating 7.03  minutes 924
+  2025  cup  Gremio Novorizontino SAF
+    starts 0  goals 0  assists 0  avg rating 6.80  minutes 45
+  2026  league  Gremio Novorizontino SAF
+    starts 0  goals 0  assists 0  minutes 0
+  2027  league  Gremio Novorizontino SAF
+    starts 0  goals 0  assists 0  minutes 13
+
+------------------------------------------------------------------------------
+Generated by FM26 Squad Lens. ASCII text only. Contains only data the game shows in its UI.

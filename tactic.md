@@ -1,12 +1,14 @@
 # Our tactic — "Aggressive Belgian Gegenpress 4-2-4" (custom, FM26.3)
 
-Stored 27/04/2027, **promoted 05/07/2027 to the SOLE tactic reference** — `SYSTEM-MESSAGE_live.txt` §4 was deleted and everything in it that was not already here was ported in (the four items marked *ported 05/07/2027*). `lookup.py --map` points here for anything tactical.
+Stored 27/04/2027, **promoted 05/07/2027 to the SOLE tactic reference** — `SYSTEM-MESSAGE.txt` §4 was deleted and everything in it that was not already here was ported in (the four items marked *ported 05/07/2027*). `lookup.py --map` points here for anything tactical.
 
 **Provenance:** built by the user, tuned by trial and error. Polished over 2 seasons at **Sampdoria**: won Serie B season 1; season 2 finished **6th in Serie A** plus a Coppa Italia run.
 
 *(ported 05/07/2027)* **The Sampdoria benchmark for the front pair: Nteka, Strength 15, 18 Serie A goals at CFD, paired with a fast CHF on 27.** It is a worked example of the split — a strong holder plus a runner — **not a set of standards.** Do not turn those numbers into bars. Designed to overwhelm with numbers in the attacking phase; accepts semi-open counter-wingplay risk.
 
 **Results in this save:** D6 champion 2025/26 (103 pts), D5 champion 2026/27 (106 pts), plus the U18 validation below.
+
+**⚑ THE TRACK RECORD IS THE STRONGEST EVIDENCE IN THE FILE, AND IT IS FIVE SEASONS LONG (user, 25/10/2027): two seasons at Sampdoria (Serie B title, then 6th in Serie A), then 2025/26 D6, 2026/27 D5, 2027/28 D4 — this is the fifth season on the tactic and the third at Spennymoor.** Three different squads across two clubs, three titles, **103 and 106 points** in the last two. **Consequence for how it is assessed: a system with this record is validated, so a single-season metric that says the squad is weak does not overturn it — the metric is measuring something the system doesn't need.** Do not re-open the tactic on attribute grounds.
 
 ---
 
@@ -142,3 +144,7 @@ The U18s run the **same formation and PIs**, with a bottom-tier D6 youth squad, 
 - **The CB pair is one plain CB + one covering CB. The plain one is the former Stopping CB (SCB); a switch back to SCB is possible in future.** If SCB returns it **locks TWO instructions** (Trigger Press More Often + Make Fewer Runs), and a stepping CB behind a **Lower** defensive line is a **coherence question, not a formality.**
 - **A screening CB was replaced by the plain CB for a reported +0.2 rating over 20 games** — attribution uncertain.
 - **Do not assume any of these settings or their evidence carry unchanged to another division.**
+
+---
+
+**Dated note (manager, 02/09/2028):** in-season trial of **Ball-Playing Centre-Back on Pinnington's slot** — not a validated-instruction change; plain CB remains the standing instruction. Prior BCB was replaced on poor passing/vision (§6). Verdict needs a match sample; the trial and its verdict are the manager's to run. Do not generalise to Lucky's slot or the OOP cover role.

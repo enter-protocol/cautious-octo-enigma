@@ -2,7 +2,7 @@
 
 **Created 27/04/2027. This file is a working surface, not a record. When the 18 is locked it gets deleted in one action and nothing else is touched.**
 
-**Authority:** the bars live in `2027-28-roster.md` PART 2 and that file always wins. What is below is a **decision extract** — the OK number for each bared attribute, which is the line a candidate is judged against. If a card changes in the roster, this extract is stale until updated; check the roster before acting on a marginal call.
+**Authority:** the bars live in `2027-28/2027-28-roster.md` PART 2 and that file always wins. What is below is a **decision extract** — the OK number for each bared attribute, which is the line a candidate is judged against. If a card changes in the roster, this extract is stale until updated; check the roster before acting on a marginal call.
 
 **Why a separate file and not the bottom of the roster:** the roster is the permanent rulebook and will outlive this window. Candidates are ephemeral, they churn weekly, and most of them will end up discarded. Keeping them apart means **disposal is one `rm`** instead of a surgical edit inside the file that holds every bar we have ever agreed. Nothing permanent is ever put at risk by a cleaning job.
 
@@ -83,7 +83,7 @@ Otchere C18 — REINSTATED as MAYBE on the user's ruling (a one-point Work Rate 
 
 **STAMINA is bared only at the DM** — everywhere else you have it noted, or you have not asked for it. **NATURAL FITNESS appears only where we argued it: the two centre-backs and the DM**, because those are the slots whose cover is a bench body.
 
-**The actual numbers are not on this page** — they live in `2027-28-roster.md` PART 2 and that file wins. This page only tells you *what to type*.
+**The actual numbers are not on this page** — they live in `2027-28/2027-28-roster.md` PART 2 and that file wins. This page only tells you *what to type*.
 
 ```
 ────────────────────────────────────────────────────────────────────────
@@ -1148,7 +1148,7 @@ con        10-9-7                   5-8      NOT BARED AT FORWARDS
 below floor 0 · on floor 0 · UNDER OK 0 · FIVE at or above ideal · 0 flags
 ```
 
-**⚠ DISPUTED 21/08/2027 — the card below claimed "zero anywhere", and the full read shows 2 below floor (Con 5.8, OtB 7.8), 2 under OK. LOGGED, NOT CONFIRMED: the user's ruling is that Off the Ball was typed as 12 in error, that this was a TRIAL rather than a scout report, and that trials have never been wrong when the value came as a single number. Treat the 12 as a data-entry artefact, not as a scouting miss. See `2027-28-roster.md` for the corrected reads and for the over-learning note.**
+**⚠ DISPUTED 21/08/2027 — the card below claimed "zero anywhere", and the full read shows 2 below floor (Con 5.8, OtB 7.8), 2 under OK. LOGGED, NOT CONFIRMED: the user's ruling is that Off the Ball was typed as 12 in error, that this was a TRIAL rather than a scout report, and that trials have never been wrong when the value came as a single number. Treat the 12 as a data-entry artefact, not as a scouting miss. See `2027-28/2027-28-roster.md` for the corrected reads and for the over-learning note.**
 
 **The bared holds:** Fin 12, Tec 12, OtB 12, Wr 14 are all **at or above ideal**; Work Rate 14 is **+1 over ideal and the best on any forward card in the file**. That is the attribute a pressing inside forward is bought for.
 

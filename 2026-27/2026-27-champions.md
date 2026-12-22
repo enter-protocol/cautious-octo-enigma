@@ -38,7 +38,7 @@ S7     Arian Allen        19   6 (36)  9    1   1503  6.78
 **Minutes:** Savage 3,732 (most outfield), Heath 4,320 (every minute), Menayese 3,860 in a 29-year-old season.
 
 ## Hidden-trait flags (supplied by the user 27/04/2027)
-**R = bad, G = good. Blank = none stated — NOT the same as "average" for consistency; see the rules in `SYSTEM-MESSAGE_live.txt`. The old `squad.csv` columns `cons` / `bm` / `inj` were deleted 05/07/2027; **this table is now the only machine-readable home of the flags.**
+**R = bad, G = good. Blank = none stated — NOT the same as "average" for consistency; see the rules in `SYSTEM-MESSAGE.txt`. The old `squad.csv` columns `cons` / `bm` / `inj` were deleted 05/07/2027; **this table is now the only machine-readable home of the flags.**
 
 | Player | Cons | Big matches | Injury proneness |
 |---|---|---|---|
@@ -68,12 +68,14 @@ Also on file from the same source, for the four held youngsters and the two who 
 ## Held young players (stored separately from the senior squad — we intend to keep them)
 
 **Denis Masterson** — AMC/ST/MC, 17, Republic of Ireland. Personality **Perfectionist**. No senior apps.
-Aerial Reach 12.6 · Vision **14.0** · Decisions **13.4** · Determination **17.0** · Technique 11.4 · Passing 11.0 · Composure 16.0 · Teamwork 14.6 · Crossing 9.4 · Anticipation 8.0 · Concentration 9.0 · First touch 9.6.
-Weak: Dribbling 6.6 · Off the ball 6.0 · Pace 10.2 · Acceleration 10.0 · Jumping reach 3.2 · Flair 4.6 · Aggression 8.6.
+Aerial Reach 12.6 · Vision **14.0** · Decisions **13.4** · Determination **17.0** · Technique 11.4 · Passing 11.0 · **Composure 6.8** · **Teamwork 8.0** · Crossing 9.4 · Anticipation 8.0 · Concentration 9.0 · First touch 9.6 · Off the ball 6.0 · Jumping reach 3.2.
+Weak: Dribbling 6.6 · Pace 10.2 · Acceleration 10.0 · Aggression 11.0 · Positioning 6.2 · Marking 5.4. **Flair 14.6 and Natural Fitness 16.0 are strengths, not weaknesses.**
+**⚠ THIS PROSE CARD WAS COLUMN-SHIFTED AFTER DETERMINATION AND IS CORRECTED 21/10/2027 AGAINST THE MACHINE TABLE BELOW.** It had read **Composure 16.0** (that is his Natural Fitness), **Teamwork 14.6** (that is his Flair), and had listed **Flair 4.6** as weak (that is his Leadership). **The attribute matrix row for him in this file is the authoritative copy; the prose summary is the one that was wrong.**
+**Four attributes the prose card never carried at all: Balance 9.8 · Leadership 4.6 · Long shots 5.2 · Stamina 10.2.**
 Read: a **perfectionist passer/recycler** — vision and decisions are already above D4 AM averages at 17. Not a carrier and not fast. First international call-up of a produced player (Ireland U18, Nov 2026). **Contract: option triggered 27/04/2027 → to 2028 at €825/month** (current terms in the live file, not here).
 
 **Denver Weatherson** — ST/AML/AMC, 16, England. Personality **Spirited**. No senior apps.
-Acceleration 12.0 · Pace 11.2 · Technique 11.4 · Determination 14.2 · Stamina 11.6 · Natural fitness 12.0 · Dribbling 9.4 · Passing 10.4 · Jumping reach 8.6 · Bravery 8.0 · Anticipation 5.4 · Finishing 5.4 · Strength 5.4 · Heading 4.6.
+Acceleration 12.0 · Pace 11.2 · Technique 11.4 · Determination 12.0 · Stamina 7.6 · Natural fitness 14.2 · Balance 11.6 · Dribbling 9.4 · Passing 10.4 · Jumping reach 8.6 · Bravery 8.0 · Anticipation 5.4 · Finishing 5.4 · Strength 5.4 · Heading 4.6.
 Read: **movement and technique, no end product yet** — Finishing 5.4 and Heading 4.6 at 16 is normal, Acceleration 12.0 is the asset.
 
 **Matt Norton** — ST/AML, 16, England. Personality **Fairly Determined**. No senior apps.
@@ -96,32 +98,48 @@ Strength 4.6   Work rate 4.4   Concentration 3.6   Decisions 6.8   Anticipation 
 **This is exactly the user's point about sterile research:** a 15.8 jumping reach looks excellent on a spreadsheet and did show up in the numbers, but a defender with **Concentration 3.6, Decisions 6.8, Anticipation 5.8, Work rate 4.4 and Bravery 14.6** is a mistimed-challenge machine. High bravery and aggression with no reading of the game is how you give away penalties. **Rating 7.17 is the proof that FM match ratings do not capture penalties conceded** — a lesson to carry into every future selection call.
 
 ## Attribute matrix, snapshot 27/04/2027 (Val column only)
-| Player | Age | Pos | Acc | Pac | Str | Agi | Fin | Dri | Hea | Tec | Ant | Con | OtB | Wrk | Pas | Dec | Vis | FT | Jum | Bra | Pos | Mar | Tac | Det | Cmp | Tea | Nat | Sta | Agg | Fla | Lea | LSh |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Fred Heath | 19 | GK | 7.6 | 7.2 | 8.4 | 15.2 | 2 | 2 | 0.2 | 6.2 | 6.4 | 12.6 | 3 | 5.4 | 8.2 | 12.8 | 5.8 | 2.6 | 16.8 | 9.4 | 6.4 | 3 | 3 | 18 | 6 | 6.4 | 15 | 3.6 | 13 | 3 | 2.2 | 3 |
-| Ben Beals | 23 | DC | 9.8 | 9.6 | 11.8 | 6.6 | 0.8 | 3.8 | 10.8 | 6.8 | 11.4 | 10.6 | 12.2 | 6.8 | 7.6 | 10.8 | 5 | 6.8 | 12.2 | 10.4 | 11.6 | 11.6 | 11 | 15 | 10.2 | 11.8 | 10 | 10.2 | 10 | 1 | 15.6 | 1.8 |
-| Rollin Menayese | 29 | DC | 9 | 10.2 | 13.2 | 7.8 | 4.2 | 6.8 | 10.4 | 6.8 | 10.2 | 8.6 | 6 | 9.8 | 6.8 | 9.2 | 5.8 | 6.8 | 14 | 10 | 11.8 | 11.4 | 10.4 | 11 | 8 | 10 | 13 | 11 | 9 | 4.2 | 7.2 | 4.2 |
-| Kieran Coates | 25 | DR,/WBR | 14 | 13.6 | 8.8 | 10 | 3.8 | 10.2 | 6.6 | 9.6 | 7.8 | 6.8 | 8.8 | 10.8 | 9.2 | 8.2 | 8.4 | 9.8 | 8.8 | 8 | 8.8 | 7.2 | 8 | 13 | 7.2 | 6.8 | 13 | 11 | 9 | 10 | 3.8 | 5.2 |
-| Deniche Hill | 23 | DL,/WBL | 13.6 | 14 | 7.8 | 11 | 0.2 | 9.2 | 8 | 7.2 | 8.8 | 9.8 | 9 | 11.4 | 7.4 | 8.2 | 6.2 | 7.2 | 6 | 9.8 | 8.4 | 9.8 | 8.4 | 16 | 6.6 | 14 | 11 | 10.6 | 14 | 7 | 3.6 | 1.6 |
-| Mike Calveley | 27 | DM,/MC | 8.8 | 8.8 | 10.8 | 7.8 | 8.4 | 7.8 | 10.4 | 10 | 10 | 7.4 | 11.2 | 13 | 9.8 | 9.8 | 8.8 | 8 | 11.8 | 11 | 9.6 | 10.6 | 12.6 | 10 | 9 | 9.8 | 12 | 11.8 | 10 | 6 | 11 | 7.8 |
-| Archie Whitehall | 20 | MC,/DM | 11.6 | 12.2 | 10.6 | 10.4 | 9.4 | 9.6 | 7.8 | 10.4 | 10 | 11.8 | 9.6 | 12 | 11.4 | 10 | 9.4 | 10.2 | 11.2 | 9 | 11 | 6.2 | 5.6 | 13 | 11.2 | 8 | 11.4 | 11.2 | 8 | 7.2 | 8.2 | 8 |
-| Jerome Richards | 20 | AMR,/AML | 14.4 | 10.6 | 5.2 | 13.2 | 5.6 | 12.2 | 5.4 | 10.6 | 6.8 | 6.2 | 12 | 8.6 | 13.2 | 4.8 | 8.4 | 12.2 | 6.4 | 4.2 | 4.4 | 4.6 | 3 | 12 | 9.4 | 12.2 | 14 | 7.4 | 10 | 11.4 | 9 | 5 |
-| Marshall Francis | 22 | ST,/AML,/AMR,/AMC | 12.6 | 12.4 | 1.2 | 12.4 | 9 | 9.4 | 8.2 | 9.4 | 7.8 | 7.6 | 9 | 8.2 | 11.8 | 12.2 | 6.2 | 7.6 | 6.4 | 5.2 | 5.4 | 5.4 | 2.6 | 16 | 8.8 | 6.8 | 10.2 | 7.6 | 8 | 10 | 10.2 | 5.4 |
-| Dan Savage | 21 | AMR,/ST,/AML | 12 | 12.6 | 10.8 | 9.8 | 11.2 | 9.8 | 6.2 | 9.8 | 9.2 | 9.8 | 11.8 | 11.4 | 8 | 11.4 | 10.2 | 9.8 | 4.4 | 5.4 | 3 | 2.4 | 1.4 | 17 | 11.2 | 7.6 | 16 | 10.4 | 11 | 12.4 | 9.2 | 4.4 |
-| Adriel Walker | 21 | ST | 14.6 | 13 | 10.8 | 11.2 | 10.2 | 12.4 | 7.8 | 10.4 | 9.4 | 1.8 | 13.8 | 12.8 | 8 | 8.2 | 8.4 | 11 | 5.6 | 10.6 | 4.2 | 4.4 | 4.2 | 17 | 11.2 | 9.2 | 9 | 7.4 | 14 | 12 | 4.6 | 8.6 |
-| Lewis Pickering | 17 | AMR,/ST,/MR | 14.2 | 13 | 4.6 | 9.6 | 12.6 | 13 | 3.4 | 6 | 3.2 | 1 | 2.2 | 6 | 10 | 2.2 | 3 | 6 | 8 | 10.4 | 2 | 0.2 | 0.2 | 10 | 3 | 11 | 14 | 6 | 17 | 14 | 13.4 | 3.2 |
-| Hayden Pickard | 21 | DL,/WBL,/ML | 12.6 | 13.2 | 7 | 13 | 3 | 9.8 | 6.4 | 7.4 | 10.2 | 5.6 | 7.6 | 8.4 | 8.2 | 13.2 | 8.2 | 8 | 8.6 | 7.8 | 5 | 8 | 6.6 | 16 | 8 | 7.4 | 12.8 | 9.6 | 7 | 7.2 | 13.6 | 1 |
-| Finlay Wake | 19 | DC,/DR | 9 | 10.6 | 4.6 | 5.4 | 0.2 | 0.2 | 7 | 5.2 | 5.8 | 3.6 | 0.2 | 4.4 | 4.8 | 6.8 | 6.4 | 5 | 15.8 | 14.6 | 9.8 | 9.4 | 8.2 | 9 | 4.2 | 3.8 | 12 | 3 | 15 | 5 | 10.2 | 1.2 |
-| Aidon Shehu | 20 | AMC,/MC,/DM | 11.4 | 11.4 | 6 | 10.4 | 8.6 | 10.4 | 5.4 | 9.6 | 9.6 | 7.4 | 10.8 | 13.4 | 9.6 | 13.6 | 9 | 9.4 | 8.4 | 8.2 | 8.6 | 5.4 | 4.4 | 9 | 8.8 | 8.4 | 12 | 7.6 | 5 | 15 | 6.2 | 9.4 |
-| Mackenzie Heaney | 28 | AMR,/AMC,/AML,/ML | 11.8 | 11.8 | 6.8 | 10.8 | 5.8 | 11 | 3 | 10.6 | 5.2 | 8 | 8.8 | 10 | 8.4 | 5.8 | 8.6 | 9 | 6 | 8 | 7.2 | 3.8 | 3.8 | 15 | 7.2 | 7.8 | 5.2 | 8.2 | 6 | 11 | 5.2 | 8.8 |
-| Max Howells | 22 | AMR,/AML,/ST,/WBL | 13.6 | 12.8 | 5.8 | 12 | 8.4 | 11.8 | 1.6 | 8.6 | 10.8 | 7 | 6 | 10 | 7.8 | 6.6 | 8 | 7.6 | 3.6 | 6.8 | 6 | 3 | 2.6 | 3.2 | 6.8 | 6.6 | 8.8 | 7.6 | 8 | 13 | 6.8 | 3.4 |
-| Arian Allen | 19 | AML,/ST,/AMC | 12.4 | 13.8 | 4.4 | 12.6 | 12.2 | 11.2 | 3.4 | 10.2 | 7.6 | 4.8 | 6.6 | 8.2 | 6.2 | 8.4 | 7.2 | 11 | 10 | 8 | 3.4 | 4.6 | 4.4 | 7 | 8.2 | 7.4 | 11 | 6 | 8 | 10.8 | 10.2 | 8 |
-| Denis Masterson | 17 | AMC,/ST,/MC | 10 | 10.2 | 5.2 | 6.8 | 8.2 | 6.6 | 9.4 | 11.4 | 8 | 9 | 6 | 10.4 | 11 | 13.4 | 14 | 9.6 | 3.2 | 10.8 | 6.2 | 5.4 | 8.4 | 17 | 6.8 | 8 | 16 | 10.2 | 11 | 14.6 | 4.6 | 5.2 |
-| Tom Moore | 28 | DC | 7.8 | 7.6 | 7 | 7.6 | 4.6 | 6 | 10 | 3.2 | 7 | 10.2 | 2.2 | 6.6 | 5 | 12.4 | 4.4 | 5.4 | 14.2 | 10.8 | 7.6 | 9.4 | 10.6 | 2 | 6.6 | 5.2 | 10.4 | 6.6 | 15 | 5 | 9.8 | 3.4 |
-| Tyler Hill | 21 | DL,/DC | 10.6 | 10.8 | 4.4 | 8.4 | 0.2 | 6.6 | 5.4 | 8.4 | 5.4 | 8.6 | 2.4 | 13 | 11.2 | 14.4 | 3.6 | 6.4 | 8.8 | 8.4 | 5.4 | 12.4 | 9.8 | 8 | 4.4 | 13.4 | 9 | 11.6 | 6 | 5.2 | 2.8 | 0.2 |
-| Taylor Anderson | 22 | DR,/WBR | 12.4 | 12 | 4.2 | 13.2 | 1.6 | 7.8 | 6 | 4 | 4.8 | 7.8 | 6.6 | 12.4 | 8.6 | 11.6 | 2.8 | 8.4 | 11.8 | 5.8 | 8 | 8.2 | 10.6 | 13 | 6.8 | 11.6 | 14 | 10.4 | 10 | 9 | 8.4 | 1.6 |
-| Denver Weatherson | 16 | ST,/AML,/AMC | 12 | 11.2 | 5.4 | 10 | 5.4 | 9.4 | 4.6 | 11.4 | 5.4 | 5.8 | 9 | 8.4 | 10.4 | 4 | 6 | 7.6 | 8.6 | 8 | 4.8 | 4 | 4.4 | 12 | 3.8 | 5.8 | 14.2 | 7.6 | 12 | 11 | 7.2 | 5.4 |
-| Matt Norton | 16 | ST,/AML | 12 | 9.2 | 1.8 | 11.2 | 10.8 | 7.8 | 4.8 | 10.8 | 6 | 5 | 10.8 | 10.8 | 8.8 | 3.8 | 3.2 | 11 | 10.8 | 6.6 | 2 | 3 | 0.8 | 16 | 6 | 6.8 | 6 | 5.8 | 11 | 11 | 13.6 | 3.8 |
+| Player | Age | Pos | Acc | Pac | Str | Agi | Fin | Dri | Hea | Tec | Ant | Con | OtB | Wrk | Pas | Dec | Vis | FT | Jum | Bra | Pos | Mar | Tac | Det | Cmp | Tea | Nat | Sta | Agg | Fla | Lea | LSh | Cro |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fred Heath | 19 | GK | 7.6 | 7.2 | 8.4 | 15.2 | 2 | 2 | 0.2 | 6.2 | 6.4 | 12.6 | 3 | 5.4 | 8.2 | 12.8 | 5.8 | 2.6 | 16.8 | 9.4 | 6.4 | 3 | 3 | 18 | 6 | 6.4 | 15 | 3.6 | 13 | 3 | 2.2 | 3 | 1.0 |
+| Ben Beals | 23 | DC | 9.8 | 9.6 | 11.8 | 6.6 | 0.8 | 3.8 | 10.8 | 6.8 | 11.4 | 10.6 | 12.2 | 6.8 | 7.6 | 10.8 | 5 | 6.8 | 12.2 | 10.4 | 11.6 | 11.6 | 11 | 15 | 10.2 | 11.8 | 10 | 10.2 | 10 | 1 | 15.6 | 1.8 | 1.8 |
+| Rollin Menayese | 29 | DC | 9 | 10.2 | 13.2 | 7.8 | 4.2 | 6.8 | 10.4 | 6.8 | 10.2 | 8.6 | 6 | 9.8 | 6.8 | 9.2 | 5.8 | 6.8 | 14 | 10 | 11.8 | 11.4 | 10.4 | 11 | 8 | 10 | 13 | 11 | 9 | 4.2 | 7.2 | 4.2 | 1.8 |
+| Kieran Coates | 25 | DR,/WBR | 14 | 13.6 | 8.8 | 10 | 3.8 | 10.2 | 6.6 | 9.6 | 7.8 | 6.8 | 8.8 | 10.8 | 9.2 | 8.2 | 8.4 | 9.8 | 8.8 | 8 | 8.8 | 7.2 | 8 | 13 | 7.2 | 6.8 | 13 | 11 | 9 | 10 | 3.8 | 5.2 | 8.8 |
+| Deniche Hill | 23 | DL,/WBL | 13.6 | 14 | 7.8 | 11 | 0.2 | 9.2 | 8 | 7.2 | 8.8 | 9.8 | 9 | 11.4 | 7.4 | 8.2 | 6.2 | 7.2 | 6 | 9.8 | 8.4 | 9.8 | 8.4 | 16 | 6.6 | 14 | 11 | 10.6 | 14 | 7 | 3.6 | 1.6 | 8.8 |
+| Mike Calveley | 27 | DM,/MC | 8.8 | 8.8 | 10.8 | 7.8 | 8.4 | 7.8 | 10.4 | 10 | 10 | 7.4 | 11.2 | 13 | 9.8 | 9.8 | 8.8 | 8 | 11.8 | 11 | 9.6 | 10.6 | 12.6 | 10 | 9 | 9.8 | 12 | 11.8 | 10 | 6 | 11 | 7.8 | 7.0 |
+| Archie Whitehall | 20 | MC,/DM | 11.6 | 12.2 | 10.6 | 10.4 | 9.4 | 9.6 | 7.8 | 10.4 | 10 | 11.8 | 9.6 | 12 | 11.4 | 10 | 9.4 | 10.2 | 11.2 | 9 | 11 | 6.2 | 5.6 | 13 | 11.2 | 8 | 11.4 | 11.2 | 8 | 7.2 | 8.2 | 8 | 10.4 |
+| Jerome Richards | 20 | AMR,/AML | 14.4 | 10.6 | 5.2 | 13.2 | 5.6 | 12.2 | 5.4 | 10.6 | 6.8 | 6.2 | 12 | 8.6 | 13.2 | 4.8 | 8.4 | 12.2 | 6.4 | 4.2 | 4.4 | 4.6 | 3 | 12 | 9.4 | 12.2 | 14 | 7.4 | 10 | 11.4 | 9 | 5 | 10.4 |
+| Marshall Francis | 22 | ST,/AML,/AMR,/AMC | 12.6 | 12.4 | 1.2 | 12.4 | 9 | 9.4 | 8.2 | 9.4 | 7.8 | 7.6 | 9 | 8.2 | 11.8 | 12.2 | 6.2 | 7.6 | 6.4 | 5.2 | 5.4 | 5.4 | 2.6 | 16 | 8.8 | 6.8 | 10.2 | 7.6 | 8 | 10 | 10.2 | 5.4 | 6.4 |
+| Dan Savage | 21 | AMR,/ST,/AML | 12 | 12.6 | 10.8 | 9.8 | 11.2 | 9.8 | 6.2 | 9.8 | 9.2 | 9.8 | 11.8 | 11.4 | 8 | 11.4 | 10.2 | 9.8 | 4.4 | 5.4 | 3 | 2.4 | 1.4 | 17 | 11.2 | 7.6 | 16 | 10.4 | 11 | 12.4 | 9.2 | 4.4 | 6.0 |
+| Adriel Walker | 21 | ST | 14.6 | 13 | 10.8 | 11.2 | 10.2 | 12.4 | 7.8 | 10.4 | 9.4 | 1.8 | 13.8 | 12.8 | 8 | 8.2 | 8.4 | 11 | 5.6 | 10.6 | 4.2 | 4.4 | 4.2 | 17 | 11.2 | 9.2 | 9 | 7.4 | 14 | 12 | 4.6 | 8.6 | 9.6 |
+| Lewis Pickering | 17 | AMR,/ST,/MR | 14.2 | 13 | 4.6 | 9.6 | 12.6 | 13 | 3.4 | 6 | 3.2 | 1 | 2.2 | 6 | 10 | 2.2 | 3 | 6 | 8 | 10.4 | 2 | 0.2 | 0.2 | 10 | 3 | 11 | 14 | 6 | 17 | 14 | 13.4 | 3.2 | 3.8 |
+| Hayden Pickard | 21 | DL,/WBL,/ML | 12.6 | 13.2 | 7 | 13 | 3 | 9.8 | 6.4 | 7.4 | 10.2 | 5.6 | 7.6 | 8.4 | 8.2 | 13.2 | 8.2 | 8 | 8.6 | 7.8 | 5 | 8 | 6.6 | 16 | 8 | 7.4 | 12.8 | 9.6 | 7 | 7.2 | 13.6 | 1 | 8.8 |
+| Finlay Wake | 19 | DC,/DR | 9 | 10.6 | 4.6 | 5.4 | 0.2 | 0.2 | 7 | 5.2 | 5.8 | 3.6 | 0.2 | 4.4 | 4.8 | 6.8 | 6.4 | 5 | 15.8 | 14.6 | 9.8 | 9.4 | 8.2 | 9 | 4.2 | 3.8 | 12 | 3 | 15 | 5 | 10.2 | 1.2 | 3.6 |
+| Aidon Shehu | 20 | AMC,/MC,/DM | 11.4 | 11.4 | 6 | 10.4 | 8.6 | 10.4 | 5.4 | 9.6 | 9.6 | 7.4 | 10.8 | 13.4 | 9.6 | 13.6 | 9 | 9.4 | 8.4 | 8.2 | 8.6 | 5.4 | 4.4 | 9 | 8.8 | 8.4 | 12 | 7.6 | 5 | 15 | 6.2 | 9.4 | 6.6 |
+| Mackenzie Heaney | 28 | AMR,/AMC,/AML,/ML | 11.8 | 11.8 | 6.8 | 10.8 | 5.8 | 11 | 3 | 10.6 | 5.2 | 8 | 8.8 | 10 | 8.4 | 5.8 | 8.6 | 9 | 6 | 8 | 7.2 | 3.8 | 3.8 | 15 | 7.2 | 7.8 | 5.2 | 8.2 | 6 | 11 | 5.2 | 8.8 | 8.6 |
+| Max Howells | 22 | AMR,/AML,/ST,/WBL | 13.6 | 12.8 | 5.8 | 12 | 8.4 | 11.8 | 1.6 | 8.6 | 10.8 | 7 | 6 | 10 | 7.8 | 6.6 | 8 | 7.6 | 3.6 | 6.8 | 6 | 3 | 2.6 | 3.2 | 6.8 | 6.6 | 8.8 | 7.6 | 8 | 13 | 6.8 | 3.4 | 9.8 |
+| Arian Allen | 19 | AML,/ST,/AMC | 12.4 | 13.8 | 4.4 | 12.6 | 12.2 | 11.2 | 3.4 | 10.2 | 7.6 | 4.8 | 6.6 | 8.2 | 6.2 | 8.4 | 7.2 | 11 | 10 | 8 | 3.4 | 4.6 | 4.4 | 7 | 8.2 | 7.4 | 11 | 6 | 8 | 10.8 | 10.2 | 8 | 9.6 |
+| Denis Masterson | 17 | AMC,/ST,/MC | 10 | 10.2 | 5.2 | 6.8 | 8.2 | 6.6 | 9.4 | 11.4 | 8 | 9 | 6 | 10.4 | 11 | 13.4 | 14 | 9.6 | 3.2 | 10.8 | 6.2 | 5.4 | 8.4 | 17 | 6.8 | 8 | 16 | 10.2 | 11 | 14.6 | 4.6 | 5.2 | 5.6 |
+| Tom Moore | 28 | DC | 7.8 | 7.6 | 7 | 7.6 | 4.6 | 6 | 10 | 3.2 | 7 | 10.2 | 2.2 | 6.6 | 5 | 12.4 | 4.4 | 5.4 | 14.2 | 10.8 | 7.6 | 9.4 | 10.6 | 2 | 6.6 | 5.2 | 10.4 | 6.6 | 15 | 5 | 9.8 | 3.4 | 3.2 |
+| Tyler Hill | 21 | DL,/DC | 10.6 | 10.8 | 4.4 | 8.4 | 0.2 | 6.6 | 5.4 | 8.4 | 5.4 | 8.6 | 2.4 | 13 | 11.2 | 14.4 | 3.6 | 6.4 | 8.8 | 8.4 | 5.4 | 12.4 | 9.8 | 8 | 4.4 | 13.4 | 9 | 11.6 | 6 | 5.2 | 2.8 | 0.2 | 6.8 |
+| Taylor Anderson | 22 | DR,/WBR | 12.4 | 12 | 4.2 | 13.2 | 1.6 | 7.8 | 6 | 4 | 4.8 | 7.8 | 6.6 | 12.4 | 8.6 | 11.6 | 2.8 | 8.4 | 11.8 | 5.8 | 8 | 8.2 | 10.6 | 13 | 6.8 | 11.6 | 14 | 10.4 | 10 | 9 | 8.4 | 1.6 | 9.0 |
+| Denver Weatherson | 16 | ST,/AML,/AMC | 12 | 11.2 | 5.4 | 10 | 5.4 | 9.4 | 4.6 | 11.4 | 5.4 | 5.8 | 9 | 8.4 | 10.4 | 4 | 6 | 7.6 | 8.6 | 8 | 4.8 | 4 | 4.4 | 12 | 3.8 | 5.8 | 14.2 | 7.6 | 12 | 11 | 7.2 | 5.4 | 7.6 |
+| Matt Norton | 16 | ST,/AML | 12 | 9.2 | 1.8 | 11.2 | 10.8 | 7.8 | 4.8 | 10.8 | 6 | 5 | 10.8 | 10.8 | 8.8 | 3.8 | 3.2 | 11 | 10.8 | 6.6 | 2 | 3 | 0.8 | 16 | 6 | 6.8 | 6 | 5.8 | 11 | 11 | 13.6 | 3.8 | 3.8 |
+
+**✅ CROSSING WAS WIRED IN AS COLUMN 31 ON 21/10/2027, ON THE USER'S INSTRUCTION — it is a main attribute at four slots (WBL, WBR, IF-L, IF-R) and a relevant one at CM.** The note below records why it was absent until then.
+
+**⚠ THE MATRIX ABOVE ORIGINALLY CARRIED 30 COLUMNS, AND THAT WAS A COLUMN-SET DECISION, NOT A DELETION — checked 21/10/2027 after the user challenged it.** The matrix is **30 columns: Acc Pac Str Agi Fin Dri Hea Tec Ant Con OtB Wrk Pas Dec Vis FT Jum Bra Pos Mar Tac Det Cmp Tea Nat Sta Agg Fla Lea LSh.** **The header counts 30, every row carries 30 values, and the six attributes it omits are a coherent set — Corners, Crossing, Free kick taking, Long throws, Penalty taking and Balance.** Ten fields, ten matches: nothing is truncated. **No version control exists in this workspace, so this cannot be proved from history; it is proved from the arithmetic.**
+
+**It is still a bad omission for our purposes** — Crossing is the attribute that decides WBL, WBR and both IF slots, and it was absent every time a wide player was judged from this table. **Recovered below from the authoritative export, `uploads/Spennymoor2627detailed.txt` (snapshot 27/04/2027, "Crossing / SqAvg" line of each block). Additive only — the 30-column matrix above is untouched.**
+
+```
+CROSSING, 2026/27 — all 24 players, parsed from the export
+Heath 1.0 · Beals 1.8 · Menayese 1.8 · Coates 8.8 · D.Hill 8.8 · Calveley 7.0
+Whitehall 10.4 · Richards 10.4 · Francis 6.4 · Savage 6.0 · Walker 9.6 · Pickering 3.8
+Pickard 8.8 · Wake 3.6 · Shehu 6.6 · Heaney 8.6 · Howells 9.8 · Allen 9.6
+Masterson 5.6 · Moore 3.2 · T.Hill 6.8 · Anderson 9.0 · Weatherson 7.6 · Norton 3.8
+```
+
+**Cross-check that the recovery is sound:** `2026-27/2026-27-overperformance.md` quotes "Hill Crossing 8.8" independently — the parse returns **8.8** for Deniche Hill. Two sources agree.
 
 
 ---
@@ -206,9 +224,9 @@ headers won                   ?      40%    Pickard unknown
 
 ---
 
-## Preferred foot — the three departed players (migrated 05/07/2027 from the deleted `squad.csv` and `SYSTEM-MESSAGE_live.txt` §5)
+## Preferred foot — the three departed players (migrated 05/07/2027 from the deleted `squad.csv` and `SYSTEM-MESSAGE.txt` §5)
 
-**Foot is a HARD rule at the wing-backs and the inside forwards** (`WBR` right · `WBL` left · `IF-R` fairly strong LEFT · `IF-L` fairly strong RIGHT), so these are kept even though all three have left the club. **Howells (right) and Francis (right) transferred to `2027-28-roster.md` because they are still here.**
+**Foot is a HARD rule at the wing-backs and the inside forwards** (`WBR` right · `WBL` left · `IF-R` fairly strong LEFT · `IF-L` fairly strong RIGHT), so these are kept even though all three have left the club. **Howells (right) and Francis (right) transferred to `2027-28/2027-28-roster.md` because they are still here.**
 - **Jerome Richards — left, fairly strong.** Fitted IF-R; two-footed and covered both wings.
 - **Mackenzie Heaney — left.** IF-R profile.
 - **Mondal — left.** IF-R profile.

@@ -1,5 +1,20 @@
 # D5 National League benchmarks — 2026/27
 
+## Opponent-context comparison — mandatory (user)
+
+For every positional assessment, compare the player both with relevant same-position peers **and** the opponents he is likely to meet in our actual in- and out-of-possession roles. This is a required part of the verdict, not an optional extra; identify the relevant opponent group and matchup attributes. Do not treat a positional average as a target, a hard floor, proof of head-to-head superiority or a substitute for performance and tactical context.
+
+- Our wing-backs: opposing wide attackers as well as full-backs; consider pace, dribbling versus defending and the transition/overlap context.
+- Our inside forwards: opposing full-backs; consider pace, dribbling, positioning and defending in context, as well as same-position peers. Support and switches can bring other defenders into the matchup.
+- Our centre-backs: opposing strikers and AMCs; assess relevant speed, strength, aerial and movement/defending attributes, with cover and tactical context.
+- Our strikers: opposing centre-backs; consider pace, strength and aerial duels as relevant to CFD versus CHF, alongside movement and technical demands.
+- Our CM: opposing CMs and DMs, most often; consider passing/decisions, pressure, mobility and defending relevant to both phases.
+- Our DM: opposing AMCs and CMs, and strikers dropping into the area where relevant; consider protection, mobility, passing and defending.
+- Goalkeeper: consider opposition finishing and chance type alongside goalkeeper peers and our defensive context; no naive attribute-equality threshold.
+
+Matchups are tendencies, not fixed marking assignments: formations, overloads and transitions change the actual opponents. Comparisons of different attributes (e.g. dribbling and tackling) are contextual, not directly equivalent numbers. `-` means unavailable; do not invent or treat absent data as zero. Cross-division and cross-source changes are directional only.
+
+
 **THIS FILE IS PERMANENT — it is a measurement, not a current standard, and it is never deleted or overwritten when we change level (standing rule, §1).**
 
 **PRIMARY DATA: user-supplied full Best-XI sweep, 24/11/2026.** Every D5 Best-XI player at each slot was averaged. n is in brackets. The FMInside 3-club pilot further down is now secondary and **wrong on two points** (see corrections).

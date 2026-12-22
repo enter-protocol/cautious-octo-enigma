@@ -1,0 +1,261 @@
+> **ROLLED OUT BY PERMANENT USER RULING (Dec 2026):** the line "No traits typed = zero traits." below is void. The export trait reader is broken; a blank means nothing; only the manager's in-game check resolves traits. Kept verbatim below as history and must not be applied.
+
+ARCHIVED / INACTIVE AS OF 01/09/2028 — historical reference only; manager may choose to revive if promotion fails.
+
+SPENNYMOOR 2028/29 - QUICK RECRUITMENT REFERENCE
+
+[Ideal / OK / review below]. Unbracketed attributes are notes, not bars.
+Wages are flexible guides in EUR/month, not guaranteed market prices.
+Presented bench cards approved; B4 deferred to Whitehall review.
+No traits typed = zero traits. Omitted injury history = deemed irrelevant.
+External CA/PA hidden until fully scouted or fully trialled.
+bala mf = Balanced / Media-friendly.
+Double red: hard starter penalty; bench needs strongly justified attributes.
+DOB matters; at 22 check Big Matches and the last hidden potential star.
+CA/PA stars are staff opinions, particularly uncertain for outside players.
+GK: red injury warning = DQ. Outfield: red warning + heavy injury history = DQ.
+Neither alone is an outfield DQ; unchecked/incomplete remains unknown.
+
+=================================================================================================
+FIRST-CHOICE GK
+Wage: 9-13k
+
+Name / DOB / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL / GK                  | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+Aerial Reach [15/13/11]         | Concentration [14/12/10]      | Agility [15/14/12]
+Handling [13/11/9]              | Decisions                     | 
+One on Ones [14/13/11]          |                               | 
+Passing                         |                               | 
+Reflexes [15/14/12]             |                               | 
+
+GK: red injury-proneness warning = disqualify.
+
+=================================================================================================
+STARTER CB - COVER
+Wage: 8-13k
+
+Name / DOB / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+First Touch                     | Anticipation                  | Acceleration [13/11/9]
+Heading                         | Bravery                       | Jumping Reach [15/14/12]
+Marking [14/12/10]              | Composure                     | Pace [13/12/10]
+Passing                         | Concentration                 | Stamina
+Tackling [14/12/10]             | Decisions                     | Strength [15/13/11]
+                                | Positioning [14/12/9]         | 
+                                | Work Rate                     | 
+
+=================================================================================================
+STARTER CB - PARTNER
+Wage: 7-12k
+
+Name / DOB / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+First Touch                     | Anticipation                  | Acceleration [11/10/8]
+Heading                         | Bravery                       | Jumping Reach [15/14/12]
+Marking [14/12/10]              | Composure                     | Pace [11/10/8]
+Passing                         | Concentration                 | Stamina
+Tackling [14/12/10]             | Decisions                     | Strength [15/13/11]
+                                | Positioning [14/12/9]         | 
+                                | Work Rate                     | 
+
+=================================================================================================
+STARTER RWB - CONDITIONAL
+Wage: 7-11k
+
+Name / DOB / Foot! / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+Crossing [13/11/9]              | Anticipation                  | Acceleration [15/14/13]
+Dribbling [12/10/8]             | Bravery                       | Jumping Reach
+First Touch                     | Decisions                     | Pace [15/14/13]
+Marking [12/10/8]               | Positioning [12/10/8]         | Stamina
+Passing                         | Work Rate [14/12/10]          | 
+Tackling [13/11/9]              |                               | 
+
+Strong RIGHT foot; Acceleration and Pace 13+ minimum. Jumping Reach: first tiebreaker.
+
+=================================================================================================
+STARTER IF-L
+Wage: 9-15k
+
+Name / DOB / Foot! / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+Dribbling [15/13/10]            | Anticipation [12/10/7]        | Acceleration [16/14/12]
+Finishing [12/10/8]             | Concentration [11/9/6]        | Jumping Reach
+Passing [13/11/8]               | Off the Ball [13/11/8]        | Pace [16/14/12]
+Technique [13/11/9]             | Work Rate [14/12/9]           | 
+
+Strong RIGHT foot. Normal pair speed 14/14 each; at most one
+12/12+ with Jumping Reach 10+, other 14/14+, manager approval.
+
+=================================================================================================
+STARTER IF-R
+Wage: 9-15k
+
+Name / DOB / Foot! / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+Dribbling [15/13/10]            | Anticipation [12/10/7]        | Acceleration [16/14/12]
+Finishing [12/10/8]             | Concentration [11/9/6]        | Jumping Reach
+Passing [13/11/8]               | Off the Ball [13/11/8]        | Pace [16/14/12]
+Technique [13/11/9]             | Work Rate [14/12/9]           | 
+
+Strong LEFT foot. Normal pair speed 14/14 each; at most one
+12/12+ with Jumping Reach 10+, other 14/14+, manager approval.
+
+=================================================================================================
+STARTER CFD - CONDITIONAL
+Wage: 10-16k
+
+Name / DOB / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+Dribbling [12/10/7]             | Composure [13/11/8]           | Acceleration [13/11/9]
+Finishing [15/13/11]            | Off the Ball [14/12/9]        | Jumping Reach [16/14/12]
+Heading [14/12/10]              | Work Rate                     | Pace [13/11/9]
+Technique [12/10/8]             |                               | Strength [14/12/9]
+
+=================================================================================================
+B1 - LWB BACKUP - APPROVED
+Wage: 2-6k
+
+Name / DOB / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+Crossing [12/10/8]              | Anticipation                  | Acceleration [15/14/13]
+Dribbling [11/9/7]              | Bravery                       | Jumping Reach
+First Touch                     | Decisions                     | Natural Fitness
+Marking [11/9/7]                | Positioning [11/9/7]          | Pace [15/14/13]
+Passing                         | Work Rate [13/11/9]           | Stamina
+Tackling [12/10/8]              |                               | 
+
+Strong LEFT foot. Jumping Reach: first tiebreaker.
+13/13 speed minimum for bench WBs is PROPOSED, not yet approved.
+
+=================================================================================================
+B2 - RWB BACKUP - APPROVED
+Wage: 2-5k
+
+Name / DOB / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+Crossing [12/10/8]              | Anticipation                  | Acceleration [15/14/13]
+Dribbling [11/9/7]              | Bravery                       | Jumping Reach
+First Touch                     | Decisions                     | Natural Fitness
+Marking [11/9/7]                | Positioning [11/9/7]          | Pace [15/14/13]
+Passing                         | Work Rate [13/11/9]           | Stamina
+Tackling [12/10/8]              |                               | 
+
+Strong RIGHT foot. Jumping Reach: first tiebreaker.
+13/13 speed minimum for bench WBs is PROPOSED, not yet approved.
+
+=================================================================================================
+B5 - IF-L BACKUP - APPROVED
+Wage: 3-7k
+
+Name / DOB / Foot! / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+Dribbling [14/12/9]             | Anticipation [11/9/6]         | Acceleration [16/14/12]
+Finishing [11/9/7]              | Concentration [10/8/5]        | Jumping Reach
+Passing [11/9/6]                | Off the Ball [12/10/7]        | Natural Fitness
+Technique [12/10/8]             | Work Rate [13/11/8]           | Pace [16/14/12]
+
+Strong RIGHT foot. Applying starting-pair rule after substitutions
+is PROPOSED, not yet approved.
+
+=================================================================================================
+B6 - IF-R BACKUP - APPROVED
+Wage: 3-7k
+
+Name / DOB / Foot! / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+Dribbling [14/12/9]             | Anticipation [11/9/6]         | Acceleration [16/14/12]
+Finishing [11/9/7]              | Concentration [10/8/5]        | Jumping Reach
+Passing [11/9/6]                | Off the Ball [12/10/7]        | Natural Fitness
+Technique [12/10/8]             | Work Rate [13/11/8]           | Pace [16/14/12]
+
+Strong LEFT foot. Applying starting-pair rule after substitutions
+is PROPOSED, not yet approved.
+
+=================================================================================================
+B7 TWEENER ST - APPROVED
+Wage: 2-6k
+
+Name / DOB / ESC?
+Personality / Media / FLAGS!
+Injury History
+CA/PA / Traits
+Current wage?
+
+TECHNICAL                       | MENTAL                        | PHYSICAL
+-------------------------------------------------------------------------------------------------
+Dribbling [11/9/6]              | Anticipation                  | Acceleration [14/12/11]
+Finishing [14/13/12]            | Composure                     | Agility
+Heading [13/11/9]               | Off the Ball                  | Jumping Reach
+Passing                         | Work Rate                     | Natural Fitness
+Technique                       |                               | Pace [14/12/11]
+                                |                               | Strength [13/11/8]
+
+CFD/CHF tweener. Dribbling, Heading and Strength bars approved. Passing, Technique, Composure, OTB and JR are notes.
+

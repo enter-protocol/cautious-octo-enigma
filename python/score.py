@@ -1,3 +1,4 @@
+# DISABLED / UNFUNCTIONAL FOR NOW — D3 REBUILD REQUIRED. Do not use for verdicts.
 """score.py — score a candidate card against a PART 2 slot card.
 
 usage:
@@ -22,8 +23,8 @@ CARDS = {
             ("jr",12,10,10),("pace",11,10,8),("sta",13,12,11),("str",13,11,10)],
     "CM":  [("dri",11,10,8),("ft",12,11,9),("pas",13,12,9),("tec",12,11,9),
             ("dec",11,10,8),("vis",12,11,8),("wr",14,12,11),("acc",11,10,8),("pace",11,10,8)],
-    "IF":  [("dri",13,12,9),("pas",11,10,8),("tec",12,11,9),
-            ("ant",11,10,7),("otb",12,11,9),
+    "IF":  [("dri",13,12,9),("fin",12,11,8),("pas",11,10,8),("tec",12,11,9),
+            ("ant",11,10,7),("con",10,9,7),("otb",12,11,9),("wr",13,12,10),
             ("acc",15,13,12),("pace",15,13,12)],
     "CHF": [("dri",12,11,8),("fin",12,11,9),("tec",12,11,8),("ant",11,10,7),
             ("cmp",13,11,8),("otb",13,11,9),("wr",13,12,10),("acc",15,14,13),
@@ -33,19 +34,12 @@ CARDS = {
             ("pace",12,10,9),("str",14,13,12)],
 }
 
-# Optional tie-breakers, deliberately excluded from scoring and all floors.
-NOTES = {
-    "CCB": ["pas", "dec"], "CB": ["pas", "dec"],
-    "WB": ["cross"], "IF": ["fin", "con", "wr", "vis"],
-}
 
 ALIASES = {"pac": "pace", "accel": "acc", "tech": "tec", "tack": "tac", "tackl": "tac",
            "mark": "mar", "posi": "pos", "posit": "pos", "brav": "bra", "drib": "dri",
-           "finish": "fin", "finishing": "fin", "head": "hea", "pass": "pas", "passing": "pas",
-           "stama": "sta", "stam": "sta", "natfit": "natfit", "cons": "cons", "visi": "vis",
-           "vision": "vis", "deci": "dec", "decision": "dec", "anti": "ant", "comp": "cmp",
-           "otb": "otb", "agil": "agi", "agi": "agi", "strength": "str", "workrate": "wr",
-           "concentration": "con", "crossing": "cross"}
+           "finish": "fin", "head": "hea", "pass": "pas", "stama": "sta", "stam": "sta",
+           "natfit": "natfit", "cons": "cons", "visi": "vis", "deci": "dec", "anti": "ant",
+           "comp": "cmp", "otb": "otb", "agil": "agi", "agi": "agi", "strength": "str"}
 
 
 def parse(arg):
@@ -87,11 +81,6 @@ def score(slot, vals):
         rows.append(f"  {a:5} {v:5.1f}   {state}")
     print(f"{slot} card")
     print("\n".join(rows))
-    if slot in NOTES:
-        noted = NOTES[slot]
-        supplied_notes = [f"{a}={vals[a]:g}" for a in noted if a in vals]
-        print("\n  NOT SCORED — optional tie-breakers (no floors): "
-              + (", ".join(supplied_notes) if supplied_notes else "none supplied"))
     if missing:
         print("  NOT SUPPLIED:", ", ".join(missing))
     print(f"\n  below floor {len(under_floor)} · on floor {len(at_floor)} · under OK {len(under_ok)}")
@@ -132,6 +121,7 @@ def score(slot, vals):
 
 
 if __name__ == "__main__":
+    raise SystemExit("DISABLED: score.py requires a D3 redesign; old D4 cards are historical only.")
     if len(sys.argv) < 2 or sys.argv[1] in ("--cards", "-c"):
         print("slots:", ", ".join(CARDS))
         raise SystemExit
